@@ -64,7 +64,7 @@ The map above shows a cast housing checked for shape and size: every face is com
 A common case is a cast or machined part that must be both sound and in tolerance. The NDT lab confirms there are no cracks or voids. We then scan or measure the part to confirm it matches the drawing, or to find out why it does not fit. Another common case is a worn part that has to be rebuilt: NDT checks the old part for cracks, and scan-to-CAD captures the shape for the new one.
 
 ### What do we offer in India and the UAE?
-VShark Solutions Pvt Ltd offers 3D scan inspection, CMM arm inspection, reverse engineering and scan-to-CAD in India and the UAE. Parts can be scanned at your site or sent to our workshop in Coimbatore. If what you describe needs NDT instead, we say so in the reply, so you do not pay for the wrong test.
+VShark Solutions Pvt Ltd offers 3D scan inspection, CMM arm inspection, reverse engineering and scan-to-CAD in India and the UAE, and our service areas include Chennai, Coimbatore and Dubai. Parts can be scanned at your site or sent to our workshop in Coimbatore. If what you describe needs NDT instead, we say so in the reply, so you do not pay for the wrong test.
 
 For method details see our [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94) page, our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94) page, and the related guide [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94). To get a quote, see [what to send](/blog/what-to-send-for-a-quote?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94).
 
@@ -92,4 +92,4 @@ We can tell you whether your question is about shape and size, which we measure,
 Usually after the NDT confirms the part is sound, and before you spend money rebuilding or machining it. If the part has failed, NDT first helps to find why; scanning then records the shape for repair or replacement.
 
 **Do you offer these services in India and the UAE?**
-Yes. We offer 3D scan inspection and CMM arm inspection in India and the UAE, at your site or ours. Quotes are given per job after we see the part and what you need checked.
+Yes. We offer 3D scan inspection and CMM arm inspection in India and the UAE, and our service areas include Chennai, Coimbatore and Dubai. We inspect at your site, or you send the part to our workshop in Coimbatore. Quotes are given per job after we see the part and what you need checked.
