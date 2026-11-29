@@ -414,7 +414,7 @@ def cta(P, title='Have a part, a building or an idea?', text='Tell us what you n
 
 def quote_checklist():
     """'What to send for a quote' block, shown above the contact CTA on the ad landing pages. No prices."""
-    items = [('Photos', '3 photos of the part, taken from different sides.'),
+    items = [('Photos', 'Clear photos of the part from every side, with a coin or ruler for scale.'),
              ('Size', 'The approximate size of the part.'),
              ('Material', 'The material, if you know it.'),
              ('What you want at the end', 'A CAD file, a drawing or an inspection report.')]
