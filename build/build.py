@@ -275,11 +275,19 @@ def header(P, active=''):
   </div>
   <!-- /@header -->'''
 
-def footer(P, msg=WA_DEFAULT):
+def footer(P, msg=WA_DEFAULT, direct_call=False):
+    '''direct_call: ad landing pages get a one-tap Call link in the phone action bar (no number chooser).'''
     phones_f = ''.join(f'<a href="tel:{p["tel"]}">{ICON["phone"]}{E(p["display"])} <small class="mono">{E(p["label"])}</small></a>' for p in C['phones'])
     phones_r = ''.join(f'<a href="tel:{p["tel"]}"><small class="mono">{E(p["label"])}</small>{E(p["display"])}</a>' for p in C['phones'])
     S = C['social']
     svc_links = ''.join(f'<a href="{P}services/{s["slug"]}.html">{E(s["name"])}</a>' for s in D['services'])
+    if direct_call:
+        mbar_call = f'<a class="mbar__btn" href="tel:{C["phones"][0]["tel"]}">{ICON["phone"]}<span>Call</span></a>'
+    else:
+        mbar_call = f'''<div class="mbar__call">
+      <button type="button" class="mbar__btn" aria-expanded="false" aria-controls="mbarPhones">{ICON['phone']}<span>Call</span></button>
+      <div class="mbar__sheet" id="mbarPhones">{phones_r}</div>
+    </div>'''
     return f'''<!-- @footer -->
   <footer class="footer" id="contact">
     <div class="footer__top">
@@ -333,16 +341,13 @@ def footer(P, msg=WA_DEFAULT):
 
   <!-- MOBILE ACTION BAR — phones only; replaces the rail -->
   <nav class="mbar" aria-label="Quick contact">
-    <div class="mbar__call">
-      <button type="button" class="mbar__btn" aria-expanded="false" aria-controls="mbarPhones">{ICON['phone']}<span>Call</span></button>
-      <div class="mbar__sheet" id="mbarPhones">{phones_r}</div>
-    </div>
+    {mbar_call}
     <a class="mbar__btn" href="{wa_link(msg)}" target="_blank" rel="noopener">{ICON['wa']}<span>WhatsApp</span></a>
     <a class="mbar__btn mbar__btn--accent" href="{P}contact.html"><span>Get a quote</span>{A}</a>
   </nav>
   <!-- /@footer -->'''
 
-def page(P, rel, active, body, scripts=(), wa_msg=WA_DEFAULT, view=None):
+def page(P, rel, active, body, scripts=(), wa_msg=WA_DEFAULT, view=None, ad_landing=False):
     '''view = (content_name, content_category): js/consent.js sends Meta ViewContent + GA4 view_content for it.'''
     js = '\n'.join(f'  <script src="{asset(s, P)}"></script>' for s in ('vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'vendor/lenis.min.js', *scripts, 'js/main.js'))
     view_attr = f' data-view-content="{E(view[0])}" data-view-category="{E(view[1])}"' if view else ''
@@ -371,7 +376,7 @@ def page(P, rel, active, body, scripts=(), wa_msg=WA_DEFAULT, view=None):
 {body}
   </main>
 
-  {footer(P, wa_msg)}
+  {footer(P, wa_msg, ad_landing)}
 
 {js}
 </body>
@@ -384,7 +389,7 @@ def crumbs(P, items):
     return '<nav class="crumbs mono" aria-label="Breadcrumb">' + ' <i>/</i> '.join(parts) + '</nav>'
 
 def page_hero(P, crumb_items, tag, title_html, lead, image=None, side='', alt=''):
-    img = f'<figure class="page-hero__media" data-in><img src="{P}{image}" alt="{E(alt)}" loading="eager"><i class="page-hero__slash" aria-hidden="true"></i></figure>' if image else side
+    img = f'<figure class="page-hero__media" data-in><img src="{P}{image}" alt="{E(alt)}" loading="eager" fetchpriority="high"><i class="page-hero__slash" aria-hidden="true"></i></figure>' if image else side
     return f'''    <section class="page-hero{' page-hero--media' if (image or side) else ''}">
       <div class="page-hero__text">
         <div data-in>{crumbs(P, crumb_items)}</div>
@@ -404,6 +409,20 @@ def cta(P, title='Have a part, a building or an idea?', text='Tell us what you n
           <a class="btn btn--light magnetic" href="{P}contact.html"><span>Send an enquiry</span>{A}</a>
           <a class="btn btn--outline-light magnetic" href="{wa_link(msg)}" target="_blank" rel="noopener">{ICON['wa']}<span>WhatsApp us</span></a>
         </div>
+      </div>
+    </section>'''
+
+def quote_checklist():
+    """'What to send for a quote' block, shown above the contact CTA on the ad landing pages. No prices."""
+    items = [('Photos', '3 photos of the part, taken from different sides.'),
+             ('Size', 'The approximate size of the part.'),
+             ('Material', 'The material, if you know it.'),
+             ('What you want at the end', 'A CAD file, a drawing or an inspection report.')]
+    feats = '\n'.join(f'        <div class="feat" data-reveal><i class="mono">{k+1:02d}</i><h3>{E(t)}</h3><p>{E(d)}</p></div>' for k, (t, d) in enumerate(items))
+    return f'''    <section class="section blk" id="what-to-send">
+      <div class="sec-head"><div><span class="tag mono">Quote checklist</span><h2 class="h2" data-reveal>What to send <em>for a quote.</em></h2></div></div>
+      <div class="feat-grid">
+{feats}
       </div>
     </section>'''
 
@@ -832,7 +851,7 @@ def about_page():
     stats = [('2019', 'In business since'), ('7', 'Countries served'), (str(len(D['services'])), 'Services under one roof'), ('IN · AE', 'On-site service')]
     stat_html = ''.join(f'<div class="astat" data-reveal><b>{E(a)}</b><span class="mono">{E(l)}</span></div>' for a, l in stats)
     body = f"""{page_hero(P, [("About", None)], "( 05 ) — About", "We capture reality. <em>Then we engineer it.</em>",
-        "VShark Solutions Private Limited is a 3D scanning and engineering design company based in Coimbatore, India, with a presence in Dubai, UAE. Since 2019, we have helped manufacturers, engineers, designers and builders turn physical objects into accurate, usable digital data, and turn digital designs back into real parts.",
+        "VShark Solutions Private Limited is a 3D scanning and engineering design company based in Coimbatore, India, with on-site scanning in India and the UAE. Since 2019, we have helped manufacturers, engineers, designers and builders turn physical objects into accurate, usable digital data, and turn digital designs back into real parts.",
         PH + 'vshark-engineer-3d-scanning-a-car-boot-floor-with-a-jinuosh-vertex-handheld-scanner.webp', alt='VShark engineer 3D scanning a car boot floor with a JINUOSH Vertex handheld scanner')}
 
     <section class="section blk">
@@ -881,7 +900,7 @@ def about_page():
     </section>
 
     <section class="section blk blk--alt">
-      <div class="sec-head"><div><span class="tag mono">Our locations</span><h2 class="h2" data-reveal>Coimbatore <em>&amp; Dubai.</em></h2></div></div>
+      <div class="sec-head"><div><span class="tag mono">Where we are</span><h2 class="h2" data-reveal>Based in <em>Coimbatore.</em></h2></div></div>
       <div class="aloc" data-reveal>{offices}{phones}<a class="ccard" href="mailto:{C['email']}">{ICON['mail']}<span><small class="mono">Email</small>{C['email']}</span></a></div>
     </section>
 {cta(P, 'Have a part, a building or an idea?', 'Send us photos or drawings for a free quote — we usually reply within one working day.')}"""
@@ -1070,9 +1089,10 @@ def coimbatore_page():
       <p class="lead-lg" data-reveal>Rajiv Gandhi Nagar, Neelambur, Coimbatore, Tamil Nadu 641062. WhatsApp or call {E(C['phones'][0]['display'])}, or email {E(C['email'])}.</p>
     </section>
     <script type="application/ld+json">{svc_ld}</script>
+{quote_checklist()}
 {cta(P, msg="Hi VShark, I need 3D scanning in Coimbatore for: ")}"""
     return page(P, '3d-scanning-services-coimbatore.html', 'services', body, wa_msg="Hi VShark, I need 3D scanning in Coimbatore for: ",
-                view=('3D Scanning Services in Coimbatore', 'Service'))
+                view=('3D Scanning Services in Coimbatore', 'Service'), ad_landing=True)
 
 
 def notfound_page():
@@ -1106,7 +1126,7 @@ def links_page():
       <div class="blinks__head" data-in>
         <img class="blinks__logo" src="img/emblem-512.png" alt="VShark Solutions emblem">
         <h1 class="h2">VShark <em>Solutions</em></h1>
-        <p class="muted">3D scanning, reverse engineering and Vertex 3D scanners · Coimbatore, India &amp; Dubai, UAE</p>
+        <p class="muted">3D scanning, reverse engineering and Vertex 3D scanners · Coimbatore · Scanning in India and the UAE</p>
       </div>
       <nav class="blinks__list" aria-label="VShark links">
 {rows}
@@ -1120,13 +1140,13 @@ def llms_txt():
     S = C['social']
     svc = '\n'.join(f'- [{s["name"]}]({u("services/" + s["slug"] + ".html")}): {META["services/" + s["slug"] + ".html"][1]}' for s in D['services'])
     ind = '\n'.join(f'- [{i["name"]}]({u("industries/" + i["slug"] + ".html")}): {i["line"]}' for i in D['industries'])
-    prod = '\n'.join(f'- [{p["name"]}]({u("products/index.html")}#{p["slug"]}): {p["type"]}. {p["summary"]}' for p in D['products'])
+    prod = '\n'.join(f'- [{p["name"]}]({u("products/index.html")}): {p["type"]}. {p["summary"]}' for p in D['products'])
     phones = ' · '.join(f'{p["display"]} ({p["label"]})' for p in C['phones'])
     txt = f'''# VShark Solutions
 
-> VShark Solutions Private Limited is a 3D scanning, reverse engineering and 3D design company based in Coimbatore, Tamil Nadu, India, with a presence in Dubai, United Arab Emirates. Since 2019 it has served manufacturers, engineers, builders, jewellers and research labs across India, the UAE and worldwide, and it is the India distributor of JINUOSH Vertex 3D scanners in India.
+> VShark Solutions Private Limited is a 3D scanning, reverse engineering and 3D design company based in Coimbatore, Tamil Nadu, India, with on-site scanning in India and the UAE. Since 2019 it has served manufacturers, engineers, builders, jewellers and research labs across India, the UAE and worldwide, and it is the India distributor of JINUOSH Vertex 3D scanners in India.
 
-- Locations: Coimbatore, Tamil Nadu, India (head office: {C['offices'][0]['street']}, {C['offices'][0]['city']} {C['offices'][0]['postcode']}) and Dubai, UAE. On-site service across India and the UAE.
+- Location: Coimbatore, Tamil Nadu, India ({C['offices'][0]['street']}, {C['offices'][0]['city']} {C['offices'][0]['postcode']}). On-site scanning in India and the UAE, including Chennai, Coimbatore and Dubai.
 - Contact: {C['email']} · {phones} · WhatsApp +91 95142 48525
 - Free quotes: send part photos, drawings or scan data through {u('contact.html')}
 
@@ -1147,7 +1167,7 @@ def llms_txt():
 - [Home]({u('')}): overview of services, scanners and industries
 - [About]({u('about.html')}): company background, how we work, locations
 - [Portfolio]({u('portfolio/index.html')}): completed scanning, CAD and inspection projects
-- [Contact]({u('contact.html')}): enquiry form, phone, WhatsApp and office addresses
+- [Contact]({u('contact.html')}): enquiry form, phone, WhatsApp and office address
 - [Vertex3D and Vertex3D Pro in India]({u('jinuosh-vertex-3d-scanner-india.html')}): specifications, what is included, FAQs
 - [Vertex Tracker in India]({u('vertex-tracker.html')}): optical-tracking scanner specifications and FAQs
 - [3D scanning services in Coimbatore]({u('3d-scanning-services-coimbatore.html')}): on-site scanning, reverse engineering and inspection
@@ -1439,10 +1459,15 @@ def _date_nice(d):
     import datetime
     return datetime.date.fromisoformat(d).strftime('%d %b %Y').lstrip('0')
 
+def featured_alt(p):
+    '''Alt text of the featured image, taken from the post body; the post title if the body does not show it.'''
+    m = re.search(r'!\[([^\]]*)\]\(' + re.escape(p['featured']) + r'\)', p['body'])
+    return m.group(1).strip() if m and m.group(1).strip() else p['title']
+
 def post_card(P, p):
     img = p['featured']
     return f'''        <article class="bcard" data-reveal>
-          <a class="bcard__media" href="{P}blog/{p['slug']}/" tabindex="-1" aria-hidden="true"><img src="{P}{img}" alt="" loading="lazy"></a>
+          <a class="bcard__media" href="{P}blog/{p['slug']}/" tabindex="-1" aria-hidden="true"><img src="{P}{img}" alt="{E(featured_alt(p))}" loading="lazy"></a>
           <div class="bcard__body">
             <span class="mono bcard__meta">{E(p['category'])} · {p['mins']} min read</span>
             <h3 class="bcard__title"><a href="{P}blog/{p['slug']}/">{E(p['title'])}</a></h3>
@@ -1597,6 +1622,7 @@ def build_product_pages():
         faq_txt, body = body[faq_at + 7:], body[:faq_at]
         faqs = [(q.strip(), re.sub(r'\s+', ' ', a.strip())) for q, a in re.findall(r'\*\*(.+?)\*\*\n(.+?)(?=\n\n\*\*|\Z)', faq_txt.strip(), re.S)]
         hero = page_hero(P, [(m.get('crumb_label', 'Products'), P + m.get('crumb_href', 'products/index.html')), (re.sub('<[^>]+>', '', m['h1']), None)], m['tag'], m['h1'], E(m['lead']), m['image'], alt=m['image_alt'])
+        ad_landing = m.get('ad_landing', '').strip() == 'true'
         html_page = f'''{hero}
     <article class="section blk">
       <div class="prose prose--post">
@@ -1604,7 +1630,7 @@ def build_product_pages():
       </div>
     </article>
 {faq_section(faqs, 'Common <em>questions.</em>')}
-    <section class="cta-band">
+{quote_checklist() + chr(10) if ad_landing else ''}    <section class="cta-band">
       <div class="cta-band__inner">
         <h2 class="h2">{m.get('cta_title', 'See it scan your part.')}</h2>
         <p>{E(m['cta_text']) if 'cta_text' in m else 'Request a quote, a free demo or a free sample scan. Send a photo of your part on WhatsApp.'}</p>
@@ -1618,7 +1644,7 @@ def build_product_pages():
         # Meta ViewContent / GA4 view_content: name = page title, category from front matter (view_category) or the section
         view = (m['title_tag'].split(' | ')[0].strip(),
                 m.get('view_category') or ('Product' if m.get('active', 'products') == 'products' else 'Service'))
-        out.append(write(rel, page(P, rel, m.get('active', 'products'), html_page, wa_msg=m['wa_msg'] if 'wa_msg' in m else WA_DEFAULT, view=view)))
+        out.append(write(rel, page(P, rel, m.get('active', 'products'), html_page, wa_msg=m['wa_msg'] if 'wa_msg' in m else WA_DEFAULT, view=view, ad_landing=ad_landing)))
     return out
 
 # ---------------------------------------------------------------- final pass (S05/S07 technical SEO)

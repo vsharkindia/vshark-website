@@ -18,6 +18,7 @@ service_ld: CMM inspection services in Coimbatore
 service_type: CMM arm inspection
 area_cities: 
 reviewed: 2026-11-08
+ad_landing: true
 ---
 ### What do we inspect?
 
