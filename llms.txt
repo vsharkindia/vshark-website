@@ -1,8 +1,8 @@
 # VShark Solutions
 
-> VShark Solutions Private Limited is a 3D scanning, reverse engineering and 3D design company based in Coimbatore, Tamil Nadu, India, with a presence in Dubai, United Arab Emirates. Since 2019 it has served manufacturers, engineers, builders, jewellers and research labs across India, the UAE and worldwide, and it is the India distributor of JINUOSH Vertex 3D scanners in India.
+> VShark Solutions Private Limited is a 3D scanning, reverse engineering and 3D design company based in Coimbatore, Tamil Nadu, India, with on-site scanning in India and the UAE. Since 2019 it has served manufacturers, engineers, builders, jewellers and research labs across India, the UAE and worldwide, and it is the India distributor of JINUOSH Vertex 3D scanners in India.
 
-- Locations: Coimbatore, Tamil Nadu, India (head office: Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062) and Dubai, UAE. On-site service across India and the UAE.
+- Location: Coimbatore, Tamil Nadu, India (Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062). On-site scanning in India and the UAE, including Chennai, Coimbatore and Dubai.
 - Contact: info@vsharksolutions.com · +91 95142 48525 (India) · +971 52 248 6238 (UAE) · WhatsApp +91 95142 48525
 - Free quotes: send part photos, drawings or scan data through https://www.vsharksolutions.com/contact.html
 
@@ -18,9 +18,9 @@
 
 ## Products (JINUOSH Vertex 3D scanners, sold, installed and supported in India)
 
-- [Vertex3D](https://www.vsharksolutions.com/products/#vertex3d): Handheld blue-laser 3D scanner. A fast, lightweight handheld scanner with 26 crossed blue laser lines for everyday industrial scanning.
-- [Vertex3D Pro](https://www.vsharksolutions.com/products/#vertex3d-pro): Handheld blue-laser 3D scanner. 50 crossed blue laser lines and 7.1 million measurements per second for large parts and demanding production work.
-- [Vertex Tracker](https://www.vsharksolutions.com/products/#vertex-tracker): Optical-tracking 3D scanning system. Optical tracking with a 1100 × 800 mm field for large objects up to 8 m — no markers on the part.
+- [Vertex3D](https://www.vsharksolutions.com/products/): Handheld blue-laser 3D scanner. A fast, lightweight handheld scanner with 26 crossed blue laser lines for everyday industrial scanning.
+- [Vertex3D Pro](https://www.vsharksolutions.com/products/): Handheld blue-laser 3D scanner. 50 crossed blue laser lines and 7.1 million measurements per second for large parts and demanding production work.
+- [Vertex Tracker](https://www.vsharksolutions.com/products/): Optical-tracking 3D scanning system. Optical tracking with a 1100 × 800 mm field for large objects up to 8 m — no markers on the part.
 
 ## Industries
 
@@ -36,7 +36,7 @@
 - [Home](https://www.vsharksolutions.com/): overview of services, scanners and industries
 - [About](https://www.vsharksolutions.com/about.html): company background, how we work, locations
 - [Portfolio](https://www.vsharksolutions.com/portfolio/): completed scanning, CAD and inspection projects
-- [Contact](https://www.vsharksolutions.com/contact.html): enquiry form, phone, WhatsApp and office addresses
+- [Contact](https://www.vsharksolutions.com/contact.html): enquiry form, phone, WhatsApp and office address
 - [Vertex3D and Vertex3D Pro in India](https://www.vsharksolutions.com/jinuosh-vertex-3d-scanner-india.html): specifications, what is included, FAQs
 - [Vertex Tracker in India](https://www.vsharksolutions.com/vertex-tracker.html): optical-tracking scanner specifications and FAQs
 - [3D scanning services in Coimbatore](https://www.vsharksolutions.com/3d-scanning-services-coimbatore.html): on-site scanning, reverse engineering and inspection

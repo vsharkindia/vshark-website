@@ -18,6 +18,7 @@ service_ld: Spare part reverse engineering with no drawing
 service_type: Reverse engineering
 area_cities: 
 reviewed: 2026-11-08
+ad_landing: true
 ---
 ### Spare part not available, no drawing or supplier not responding?
 

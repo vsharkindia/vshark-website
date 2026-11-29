@@ -1,7 +1,7 @@
 <!-- Privacy Policy text from the dev handoff (part H2), written for India's DPDP Act 2023 and the UAE PDPL.
      Have a lawyer review before relying on it. Section 6 describes the cookie banner (js/consent.js).
      Rendered into privacy-policy.html by build/build.py — edit here, then run the build. -->
-Last updated: 14 November 2026
+Last updated: 30 November 2026
 
 VShark Solutions Private Limited ("**VShark**", "**we**", "**us**") respects your privacy. This policy explains what personal data we collect when you use **www.vsharksolutions.com** (the "**Website**") or contact us, why we collect it, and how we protect it.
 
@@ -97,5 +97,5 @@ We may update this policy from time to time. The latest version will always be o
 ## 12. Contact us
 
 **VShark Solutions Private Limited**
-Rajiv Gandhi Nagar, Neelambur, Coimbatore, Tamil Nadu 641062, India · Dubai, UAE
+Rajiv Gandhi Nagar, Neelambur, Coimbatore, Tamil Nadu 641062, India
 Email: info@vsharksolutions.com · Phone: +91 95142 48525 / +971 52 248 6238
