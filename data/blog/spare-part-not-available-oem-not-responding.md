@@ -83,7 +83,7 @@ For a spare part, send this:
 - The tolerance or fit, if you know it.
 - How many pieces, and whether you will reorder.
 - Your deadline: what the machine costs you per day stopped is a good number to share, in your own words.
-Small parts can be sent to our Coimbatore facility; larger parts are scanned where they stand.
+Small parts can be sent to our Coimbatore facility; larger parts are scanned where they stand, in India and the UAE, and our service areas include Chennai, Coimbatore and Dubai.
 
 ### Part of a wider service
 This is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=blog-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=blog-re).
