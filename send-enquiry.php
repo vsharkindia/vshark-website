@@ -18,6 +18,31 @@ declare(strict_types=1);
 const MAX_BYTES = 3 * 1024 * 1024;                       // matches the "max 3 MB" on the form (and the Netlify function)
 const ALLOWED_EXT = ['pdf', 'doc', 'docx', 'jpg', 'jpeg', 'png', 'webp', 'heic', 'stl', 'step', 'stp', 'igs', 'iges', 'obj', 'ply', 'zip'];
 
+/** Real file types, so webmail can preview attachments (PDF, images, Word) instead of showing a bare download. */
+const MIME = ['pdf' => 'application/pdf', 'doc' => 'application/msword',
+    'docx' => 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+    'jpg' => 'image/jpeg', 'jpeg' => 'image/jpeg', 'png' => 'image/png', 'webp' => 'image/webp', 'heic' => 'image/heic',
+    'stl' => 'model/stl', 'step' => 'model/step', 'stp' => 'model/step', 'igs' => 'model/iges', 'iges' => 'model/iges',
+    'obj' => 'model/obj', 'ply' => 'application/octet-stream', 'zip' => 'application/zip'];
+
+/** Time check: js/contact.js sends how long the form was open (form_ms). People need more than a few seconds;
+    bots post instantly or never run the script. REQUIRE_FORM_MS = true once every live contact page sends the
+    field (pages built from 1 Dec 2026 on); until then a missing field is let through, a too-fast one is not. */
+const MIN_FORM_MS = 4000;
+const REQUIRE_FORM_MS = false;
+
+/** Links in an enquiry are almost always spam (the 30 Nov bot sent a telegra.ph link). Real visitors get a
+    message asking them to remove the link; files can be attached or emailed instead. */
+function has_link(string $s): bool {
+    return (bool)preg_match('~(https?:|ftp:)//|www\.|\[url|<a\s|\b[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}/[^\s]~i', $s);
+}
+
+/** Spam is answered with the plain thank-you page (no ?sent=1, so no conversion) and nothing is emailed. */
+function spam(string $why): void {
+    error_log('send-enquiry: spam dropped (' . $why . ')');
+    go('/thanks.html');
+}
+
 /** When the form is posted from another of our sites (e.g. the pages on the vendor's server post here),
     send the visitor back to that site. Only these origins are trusted. */
 const RETURN_ORIGINS = ['https://www.vsharksolutions.com', 'https://vsharksolutions.com', 'https://vsharksolutions.org', 'https://www.vsharksolutions.org'];
@@ -124,8 +149,10 @@ if (!$cfgFile) {
 $cfg = require $cfgFile;
 
 // Spam trap: real visitors never see this field. Pretend success so bots learn nothing.
-if (field('company_url') !== '') {
-    go('/thanks.html');
+if (field('company_url') !== '') spam('hidden field filled');
+$formMs = field('form_ms', 20);
+if ($formMs === '' ? REQUIRE_FORM_MS : (!ctype_digit($formMs) || (int)$formMs < MIN_FORM_MS)) {
+    spam($formMs === '' ? 'no time check' : "sent after {$formMs} ms");
 }
 
 $name     = one_line(field('name', 120));
@@ -138,6 +165,7 @@ $consent  = field('consent', 10);
 
 if ($name === '' || $interest === '' || $message === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) back('missing');
 if ($consent !== 'yes') back('consent');
+if (has_link($name . ' ' . $company . ' ' . $message)) { error_log('send-enquiry: link in enquiry, sent back'); back('links'); }
 
 $ip = (string)($_SERVER['REMOTE_ADDR'] ?? '');         // the visitor's address (Hostinger's CDN passes it through)
 if (!turnstile_ok($cfg['turnstile'] ?? [], $ip)) back('captcha');
@@ -153,7 +181,7 @@ if (!empty($_FILES['attachment']) && ($_FILES['attachment']['error'] ?? UPLOAD_E
     $ext = strtolower(pathinfo($orig, PATHINFO_EXTENSION));
     if (!in_array($ext, ALLOWED_EXT, true)) back('type');
     $safeName = preg_replace('/[^A-Za-z0-9._-]+/', '_', $orig) ?: ('attachment.' . $ext);
-    $attach = ['name' => $safeName, 'data' => (string)file_get_contents($f['tmp_name'])];
+    $attach = ['name' => $safeName, 'type' => MIME[$ext] ?? 'application/octet-stream', 'data' => (string)file_get_contents($f['tmp_name'])];
     if (!content_ok($ext, $attach['data'])) { error_log("send-enquiry: content does not match .$ext"); back('type'); }
 }
 
@@ -197,7 +225,7 @@ $headers = [
 $body  = "--$boundary\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n"
        . chunk_split(base64_encode($text)) . "\r\n";
 if ($attach) {
-    $body .= "--$boundary\r\nContent-Type: application/octet-stream; name=\"{$attach['name']}\"\r\n"
+    $body .= "--$boundary\r\nContent-Type: {$attach['type']}; name=\"{$attach['name']}\"\r\n"
            . "Content-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename=\"{$attach['name']}\"\r\n\r\n"
            . chunk_split(base64_encode($attach['data'])) . "\r\n";
 }
@@ -269,7 +297,7 @@ function graph_send(array $g, string $from, array $to, string $subject, string $
     ];
     if ($attach) {
         $msg['attachments'] = [['@odata.type' => '#microsoft.graph.fileAttachment', 'name' => $attach['name'],
-            'contentType' => 'application/octet-stream', 'contentBytes' => base64_encode($attach['data'])]];
+            'contentType' => $attach['type'], 'contentBytes' => base64_encode($attach['data'])]];
     }
     [$code, $res] = $post('https://graph.microsoft.com/v1.0/users/' . rawurlencode($from) . '/sendMail',
         json_encode(['message' => $msg, 'saveToSentItems' => true], JSON_UNESCAPED_UNICODE),
