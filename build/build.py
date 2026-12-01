@@ -943,6 +943,7 @@ def contact_page():
           <!-- ad attribution, filled in by js/consent.js from the landing URL -->
           {''.join(f'<input type="hidden" name="{k}" data-attr>' for k in ('utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid', 'landing_page', 'referrer'))}
           <p class="cform__hp" aria-hidden="true"><label>Leave empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+          <input type="hidden" name="form_ms" value=""><!-- time check, filled in by js/contact.js on send -->
           <div class="cform__grid">
             <label class="field"><span>Name *</span><input name="name" required autocomplete="name"></label>
             <label class="field"><span>Company</span><input name="company" autocomplete="organization"></label>

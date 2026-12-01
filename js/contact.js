@@ -24,6 +24,7 @@
     upload: 'The file didn’t upload completely. Please try again.',
     rate: 'We have received several enquiries from your connection in a short time. Please try again in an hour, or message us on WhatsApp.',
     captcha: 'Please complete the security check above the Send button and try again.',
+    links: 'Please remove web links from your message (we don’t accept links, to keep out spam). You can attach the file, or send it to info@vsharksolutions.com.',
   };
   const note = document.createElement('p');
   note.className = 'cform__error';
@@ -50,4 +51,25 @@
   }
   input.addEventListener('change', () => { if (!check()) input.reportValidity(); });
   form.addEventListener('submit', (e) => { if (!check()) { e.preventDefault(); input.reportValidity(); } });
+})();
+
+/* Contact page: spam checks. form_ms tells the server how long the form was open (bots send instantly or never
+   run this script); links in the message are stopped here with a clear note, the server refuses them too. */
+(function () {
+  const form = document.getElementById('enquiry');
+  if (!form) return;
+  const opened = Date.now();
+  const ms = form.querySelector('input[name="form_ms"]');
+  const msg = form.querySelector('[name="message"]');
+  const LINK = /(https?:|ftp:)\/\/|www\.|\[url|<a\s|\b[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}\/\S/i;
+  function check() {
+    const bad = msg && LINK.test(msg.value);
+    if (msg) msg.setCustomValidity(bad ? 'Please remove web links. You can attach the file, or send it to info@vsharksolutions.com.' : '');
+    return !bad;
+  }
+  if (msg) msg.addEventListener('input', () => { if (msg.validationMessage) check(); });
+  form.addEventListener('submit', (e) => {
+    if (ms) ms.value = String(Date.now() - opened);
+    if (!check()) { e.preventDefault(); msg.reportValidity(); }
+  });
 })();
