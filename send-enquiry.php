@@ -26,10 +26,12 @@ const MIME = ['pdf' => 'application/pdf', 'doc' => 'application/msword',
     'obj' => 'model/obj', 'ply' => 'application/octet-stream', 'zip' => 'application/zip'];
 
 /** Time check: js/contact.js sends how long the form was open (form_ms). People need more than a few seconds;
-    bots post instantly or never run the script. REQUIRE_FORM_MS = true once every live contact page sends the
-    field (pages built from 1 Dec 2026 on); until then a missing field is let through, a too-fast one is not. */
+    bots post instantly or never run the script. Every live contact page sends the field (pages built from 1 Dec 2026
+    on), so a missing field is not emailed. It could still be a real visitor with JavaScript switched off, so the text
+    is kept on the server (enquiry-data/held, one folder above public_html) for a person to look at. */
 const MIN_FORM_MS = 4000;
-const REQUIRE_FORM_MS = false;
+const REQUIRE_FORM_MS = true;
+const HELD_MAX = 500;    // stop keeping held submissions past this many folders (a bot cannot fill the disk)
 
 /** Links in an enquiry are almost always spam (the 30 Nov bot sent a telegra.ph link). Real visitors get a
     message asking them to remove the link; files can be attached or emailed instead. */
@@ -38,6 +40,21 @@ function has_link(string $s): bool {
 }
 
 /** Spam is answered with the plain thank-you page (no ?sent=1, so no conversion) and nothing is emailed. */
+/** Keeps the text of a submission that failed the time check (no attachment), then answers like spam. */
+function hold(string $why): void {
+    $base = data_dir('held');
+    if ($base && count(glob($base . '/*', GLOB_ONLYDIR) ?: []) < HELD_MAX
+            && ($dir = data_dir('held/' . gmdate('Ymd-His') . '-' . bin2hex(random_bytes(4))))) {
+        $lines = ["Held: $why", 'Time (UTC): ' . gmdate('Y-m-d H:i:s'), 'IP: ' . ($_SERVER['REMOTE_ADDR'] ?? ''), ''];
+        foreach (['name' => 120, 'company' => 160, 'email' => 200, 'phone' => 60, 'interest' => 160, 'message' => 8000] as $k => $max) {
+            $lines[] = ucfirst($k) . ': ' . field($k, $max);
+        }
+        file_put_contents($dir . '/enquiry.txt', implode("
+", $lines));
+    }
+    spam($why . ', held for review');
+}
+
 function spam(string $why): void {
     error_log('send-enquiry: spam dropped (' . $why . ')');
     go('/thanks.html');
@@ -151,8 +168,10 @@ $cfg = require $cfgFile;
 // Spam trap: real visitors never see this field. Pretend success so bots learn nothing.
 if (field('company_url') !== '') spam('hidden field filled');
 $formMs = field('form_ms', 20);
-if ($formMs === '' ? REQUIRE_FORM_MS : (!ctype_digit($formMs) || (int)$formMs < MIN_FORM_MS)) {
-    spam($formMs === '' ? 'no time check' : "sent after {$formMs} ms");
+if ($formMs === '') {
+    if (REQUIRE_FORM_MS) hold('no time check');
+} elseif (!ctype_digit($formMs) || (int)$formMs < MIN_FORM_MS) {
+    spam("sent after {$formMs} ms");
 }
 
 $name     = one_line(field('name', 120));
