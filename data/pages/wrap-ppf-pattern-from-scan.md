@@ -18,6 +18,7 @@ service_ld: Wrap and PPF flat patterns from a 3D scan
 service_type: 2D flat patterns for vinyl wrap and paint protection film, made from a 3D scan of the panel
 area_cities: 
 reviewed: 2026-11-16
+ad_landing: true
 ---
 ### What you get
 - 2D flat pattern files (DXF, PDF at full size) for each panel you ask for, ready for your plotter or cutter.

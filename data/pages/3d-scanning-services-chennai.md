@@ -1,7 +1,7 @@
 ---
 rel: 3d-scanning-services-chennai.html
-title_tag: 3D Scanning Services in Chennai | VShark Solutions
-description: 3D scanning, scan to CAD and CMM arm inspection for Chennai manufacturers, from Coimbatore in the same state. Ask about on-site options. Request a quote.
+title_tag: 3D Scanning Services in Chennai | Scan to CAD | VShark
+description: We scan parts in Chennai: 3D scanning, scan to CAD and CMM inspection for manufacturers, with on-site options across Tamil Nadu. Request a written quote.
 h1: <em>3D Scanning</em> Services in Chennai
 tag: ( Service ) — 3D scanning in Chennai
 lead: VShark Solutions Pvt Ltd provides 3D scanning, scan to CAD and CMM arm inspection for Chennai manufacturers, serving Chennai from Coimbatore in the same state. Send the part by courier, or ask us about on-site options. Send a photo and a short description for a written quote.

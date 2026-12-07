@@ -18,6 +18,7 @@ service_ld: Sample or broken part to a 3D CAD model
 service_type: Editable CAD models and drawings rebuilt from a physical part or an STL scan
 area_cities: 
 reviewed: 2026-11-16
+ad_landing: true
 ---
 ### What you get
 - An editable CAD model rebuilt from your part or your scan, as a STEP file.

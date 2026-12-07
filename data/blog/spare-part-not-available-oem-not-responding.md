@@ -88,6 +88,9 @@ Small parts can be sent to our Coimbatore facility; larger parts are scanned whe
 ### Part of a wider service
 This is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=blog-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=blog-re).
 
+### Machine waiting?
+Send a photo of the part and the part it fits to for a quote. [Send the photos](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
+
 ### FAQ
 **What can I do if a spare part is not available and the OEM is not responding?**
 Start in parallel with the OEM. Identify the part and its job, keep the broken part and the part it fits to, measure or 3D scan both, get a drawing and a STEP file, then have a machine shop or foundry make it and check it against the data.
@@ -112,6 +115,3 @@ Inspection reports are normally delivered in 2 to 3 days. For a drawing and STEP
 
 **How much does it cost to get a spare part drawing and STEP file?**
 It depends on the size, complexity, tolerance and where the work is done, so we quote per job. Send a photo of the part and the part it fits to and we reply with a written quote.
-
-### Machine waiting?
-Send a photo of the part and the part it fits to for a quote. [Send the photos](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.

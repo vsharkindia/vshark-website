@@ -93,6 +93,9 @@ If you answer yes to two or more, ask for a checked rebuild. If you answer yes t
 ### Where do we do scan-to-CAD?
 VShark Solutions offers 3D scanning and scan-to-CAD in India and the UAE. Scanning is done on site where the part stands, or small parts can be sent to us. See our [reverse engineering services in India](/reverse-engineering-services-india) and [3D scanning services in the UAE](/3d-scanning-services-uae). If you have a part with no drawing, read how we [rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering). To see how a scan is used to inspect a part, read [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection).
 
+### Need a part rebuilt and checked?
+Tell us what the part is, what it must fit and what will happen to the file next. We reply with the right file type and a quote on request. [Send your part details through the website](/contact?service=reverse-engineering&utm_source=website&utm_medium=blog&utm_campaign=2026-w47&utm_content=ai-scan-to-cad-vs-engineer-checked-cad) and we will take it from there.
+
 ### FAQ
 
 **Can AI convert a 3D scan to CAD automatically?**
@@ -115,6 +118,3 @@ STEP, IGES and Parasolid, which open in common CAD software, and the STL scan on
 
 **Do you offer scan-to-CAD in India and the UAE?**
 Yes, VShark Solutions offers 3D scanning and scan-to-CAD in India and the UAE, with scanning on site where the part stands.
-
-### Need a part rebuilt and checked?
-Tell us what the part is, what it must fit and what will happen to the file next. We reply with the right file type and a quote on request. [Send your part details through the website](/contact?service=reverse-engineering&utm_source=website&utm_medium=blog&utm_campaign=2026-w47&utm_content=ai-scan-to-cad-vs-engineer-checked-cad) and we will take it from there.

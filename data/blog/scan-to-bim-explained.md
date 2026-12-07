@@ -2,8 +2,8 @@
 slug: scan-to-bim-explained
 order: 5
 title: Scan to BIM Explained: Accurate As-Built Models of Plant Rooms and Buildings
-title_tag: Scan to BIM Explained: Point Cloud to Revit Models | VShark
-description: What Scan to BIM is, how point cloud data becomes an as-built Revit model of plant rooms, piping and buildings, LOD levels, and what to provide. India and UAE.
+title_tag: Scan to BIM and Scan to Revit: Point Cloud to Model | VShark
+description: Scan to BIM turns a point cloud into an as-built Revit model. Steps, LOD levels and inputs for plant rooms, piping and buildings in India and the UAE.
 category: Scan to BIM
 tags: scan to BIM, laser scanning, point cloud, as-built model, Revit, retrofit
 featured: blog-images/scan-to-bim-explained/terrestrial-laser-scanning-of-a-pump-room-for-scan-to-bim.webp
