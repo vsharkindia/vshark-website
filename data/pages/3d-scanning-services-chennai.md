@@ -12,7 +12,7 @@ crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=3d-scanning-services-chennai
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in Chennai for:
 service_ld: 3D scanning services in Chennai
 service_type: 3D scanning
@@ -44,13 +44,13 @@ Ask us about on-site options at your Chennai plant.
 Chennai inspection jobs return a PDF with a deviation colour map, dimensions and GD&T callouts, normally in 2 to 3 days. Reverse engineering jobs return an editable STEP model.
 
 ### Related pages
-- [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=chennai-hub)
-- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=chennai-cbe)
-- [Reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=chennai-rel)
-- [CMM arm inspection](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=chennai-rel)
-- [Industrial machinery spare parts](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=chennai-rel)
+- [3D scanning services in India](/3d-scanning-services-india)
+- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore)
+- [Reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu)
+- [CMM arm inspection](/cmm-inspection-services)
+- [Industrial machinery spare parts](/industrial-machinery-spare-parts-3d-scanning-india)
 
-Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-pune?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=chennai-sibling), [3D scanning services in Hyderabad](/3d-scanning-services-hyderabad?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=chennai-sibling), [3D scanning services in Bengaluru](/3d-scanning-services-bengaluru?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=chennai-sibling), [3D scanning for the UAE](/3d-scanning-services-uae?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=chennai-sibling).
+Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-pune), [3D scanning services in Hyderabad](/3d-scanning-services-hyderabad), [3D scanning services in Bengaluru](/3d-scanning-services-bengaluru), [3D scanning for the UAE](/3d-scanning-services-uae).
 
 ### Why VShark Solutions
 - Scanning, scan to CAD and CMM arm inspection from one team.
@@ -58,7 +58,7 @@ Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-p
 - Same state as Chennai; operating since December 2019.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=3d-scanning-services-chennai) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Do you have an office in Chennai?**

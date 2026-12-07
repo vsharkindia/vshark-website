@@ -5,14 +5,14 @@ description: Own a 3D scanner but no CAD team? Send your scan or a photo of your
 h1: Scan to CAD for Teams That Own a Scanner <em>but Have No CAD Team</em>
 tag: ( Service ) — scan to CAD for scanner owners
 lead: You have the scan. We build the CAD. VShark Solutions rebuilds your STL, PLY or OBJ scan as an editable, parametric STEP model, not an automatic mesh conversion, and checks the model against your scan with a deviation report. We do scanning and scan-to-CAD in India and the UAE, and we serve overseas customers remotely. NDA is signed on request before you send any data. Send your scan or a photo of your part for a written quote.
-image: img/services/coupe-body-panels-scan-to-cad.webp
-image_alt: Car body 3D scan with fender and quarter panels rebuilt as CAD surfaces in colour
+image: img/services/rear-spoiler-design-on-grey-3d-scan.webp
+image_alt: Grey 3D scan of a car boot lid with a rear spoiler designed on it in CAD, shown in green
 crumb_label: 3D scanning services
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send your scan or a photo of your part.
 cta_text: Tell us what the part is for and which features must be exact, and we reply with what is needed and a written quote. We work from India and the UAE and serve overseas customers remotely.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=hero-cta
+cta_href: contact.html
 wa_msg: Hi VShark, I have a 3D scan and need CAD: 
 service_ld: Scan to CAD for 3D scanner owners
 service_type: Parametric STEP CAD models rebuilt from customer 3D scans, with a deviation report
@@ -27,7 +27,7 @@ You own a handheld or tracked 3D scanner, or your customers send you scans, and 
 - **Restoration:** one-off parts rebuilt from a scanned original.
 - **Product designers:** an existing product scanned as the base for a redesign.
 
-If you only have the part and no scan, we can scan it in India or the UAE. See [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=hub-india).
+If you only have the part and no scan, we can scan it in India or the UAE. See [3D scanning services in India](/3d-scanning-services-india).
 
 ### What do you deliver?
 | You get | What it means |
@@ -40,7 +40,7 @@ If you only have the part and no scan, we can scan it in India or the UAE. See [
 
 The CAD files we deliver are yours.
 
-**Parametric rebuild, not mesh conversion.** An automatic conversion wraps surfaces around the triangles and copies scan noise and wear. A rebuild decides which surface is a plane, which hole is round and where the datum is, so you can edit dimensions later. See also [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=body-solidworks).
+**Parametric rebuild, not mesh conversion.** An automatic conversion wraps surfaces around the triangles and copies scan noise and wear. A rebuild decides which surface is a plane, which hole is round and where the datum is, so you can edit dimensions later. See also [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).
 
 ### How does the process work?
 1. **You send the scan or a photo.** A full-resolution mesh is best. A photo of the part is enough to start a quote.
@@ -74,9 +74,9 @@ Fair question. This is what you can expect.
 
 **Reference projects.** Examples of scan-to-CAD work, with client names withheld:
 
-![Car body 3D scan with fender and quarter panels rebuilt as CAD surfaces in colour](img/services/coupe-body-panels-scan-to-cad.webp)
+![Grey 3D scan of a car boot lid with a rear spoiler designed on it in CAD, shown in green](img/services/rear-spoiler-design-on-grey-3d-scan.webp)
 
-*Car body scan with panels rebuilt as CAD surfaces.*
+*Car boot lid scan with a rear spoiler designed on it in CAD.*
 
 ![Tube chassis 3D scan in teal overlaid with the CAD tube model in grey](img/services/tube-chassis-scan-vs-cad.webp)
 
@@ -87,12 +87,12 @@ Fair question. This is what you can expect.
 *Instrument cluster bezel rebuilt as a CAD model.*
 
 ### Related services
-[Reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=hub-re), [spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=spare-part), [automotive reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=automotive) and [what files you get from a 3D scan](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=blog-file-formats).
+[Reverse engineering services in India](/reverse-engineering-services-india), [spare part with no drawing](/spare-part-no-drawing-reverse-engineering), [automotive reverse engineering](/automotive-reverse-engineering-india) and [what files you get from a 3D scan](/blog/3d-scan-file-formats).
 
 ### Contact and where we work
 VShark Solutions Pvt Ltd, Coimbatore, Tamil Nadu, India. We do 3D scanning and scan-to-CAD in India and the UAE, and serve overseas customers remotely.
 
-**Send your scan or a photo of your part for a quote.** [Send your scan or a photo](/contact?service=scan-to-cad&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=bottom-cta) or email info@vsharksolutions.com.
+**Send your scan or a photo of your part for a quote.** [Send your scan or a photo](/contact?service=scan-to-cad) or email info@vsharksolutions.com.
 
 ### FAQ
 **What do you need from me to start?**

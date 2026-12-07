@@ -12,7 +12,7 @@ crumb_href: services/index.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s30&utm_content=reverse-engineering-services-india
+cta_href: contact.html
 wa_msg: Hi VShark, I need reverse engineering in India for: 
 service_ld: Reverse engineering services in India
 service_type: Reverse engineering
@@ -26,7 +26,7 @@ Reverse engineering turns a physical part into data you can use: a scan of the p
 ### When you need reverse engineering
 
 - The drawing or CAD file is lost, or never existed.
-- The part is obsolete and the supplier will not or cannot make it. See [spare part with no drawing: how we rebuild it](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s30&utm_content=re-spare).
+- The part is obsolete and the supplier will not or cannot make it. See [spare part with no drawing: how we rebuild it](/spare-part-no-drawing-reverse-engineering).
 - A mould, die, casting or fixture has no data and needs to be repeated or repaired.
 - A worn or damaged part needs its original shape back.
 - You want to compare a made part with its design, or redesign a part that exists.
@@ -56,11 +56,11 @@ If the part is small you can send it to us. Larger parts, heavy dies and fixed m
 
 ### Industries and parts
 
-The scanner maker lists these industries for this equipment: automotive, rail, aerospace, energy, mould and die, and machinery manufacturing. Typical jobs: spare parts (see [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s34&utm_content=re-hub-machinery)), castings and forgings (see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=re-hub-casting)), moulds and tooling (see [mould and die 3D scanning and reverse engineering in India](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=re-hub-mould)), fixtures and jigs, vehicle parts (see [automotive 3D scanning and reverse engineering in India](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=re-hub-auto)). No client is named here. Tell us your part and we will say how the job would run. For the scanning side alone, see [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s30&utm_content=re-hub). Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s30&utm_content=re-hub-print). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s30&utm_content=re-hub-scan-cad).
+The scanner maker lists these industries for this equipment: automotive, rail, aerospace, energy, mould and die, and machinery manufacturing. Typical jobs: spare parts (see [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india)), castings and forgings (see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india)), moulds and tooling (see [mould and die 3D scanning and reverse engineering in India](/mould-die-3d-scanning-india)), fixtures and jigs, vehicle parts (see [automotive 3D scanning and reverse engineering in India](/automotive-reverse-engineering-india)). No client is named here. Tell us your part and we will say how the job would run. For the scanning side alone, see [3D scanning services in India](/3d-scanning-services-india). Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).
 
 ### How accurate is the result?
 
-Accuracy depends on the scanner, the part and the set-up. The JINUOSH Vertex handheld scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every part. We tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india), [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s30&utm_content=re-accuracy-blog) and our [CMM inspection services in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s30&utm_content=re-cmm) for checking the finished part.
+Accuracy depends on the scanner, the part and the set-up. The JINUOSH Vertex handheld scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every part. We tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india), [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy) and our [CMM inspection services in Coimbatore](/cmm-inspection-services) for checking the finished part.
 
 ### What decides the cost of reverse engineering?
 
@@ -80,11 +80,11 @@ We are based in Coimbatore, Tamil Nadu. We do not claim an office in the cities 
 
 ### Coimbatore
 
-Our home base, with a facility for scanning small to medium parts and a team that can reach your plant for local jobs. See [reverse engineering and 3D scanning in Coimbatore](/3d-scanning-services-coimbatore) and [reverse engineering in Coimbatore: where we are, hours and how to work with us](/reverse-engineering-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s49&utm_content=india-hub-coimbatore).
+Our home base, with a facility for scanning small to medium parts and a team that can reach your plant for local jobs. See [reverse engineering and 3D scanning in Coimbatore](/3d-scanning-services-coimbatore) and [reverse engineering in Coimbatore: where we are, hours and how to work with us](/reverse-engineering-coimbatore).
 
 ### Tamil Nadu
 
-We scan and rebuild parts for plants across Tamil Nadu, at our facility or at your site. For Salem, Erode, Madurai, Trichy, Tiruppur and other towns, see [reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=india-tn).
+We scan and rebuild parts for plants across Tamil Nadu, at our facility or at your site. For Salem, Erode, Madurai, Trichy, Tiruppur and other towns, see [reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu).
 
 ### Chennai
 
@@ -112,9 +112,9 @@ Based elsewhere in India or in the UAE? Send the photo; the UAE is a service are
 - Office hours 9 AM to 7 PM.
 - Choosing between providers? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore). Service overview: [reverse engineering](/services/reverse-engineering).
 
-Already own a 3D scanner? See [scan to CAD for scanner owners](/overseas-scan-to-cad?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s65&utm_content=hub-re-s65).
+Already own a 3D scanner? See [scan to CAD for scanner owners](/overseas-scan-to-cad).
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s30&utm_content=reverse-engineering-services-india) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 

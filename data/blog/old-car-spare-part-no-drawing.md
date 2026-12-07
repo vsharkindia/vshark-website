@@ -43,7 +43,7 @@ The images show a broken plastic car part from our recent work: the grey 3D scan
 ### What if the part is broken, or one side is missing?
 - **Cracked or in pieces:** keep every piece, even small ones. We scan them together and rebuild the full shape in CAD.
 - **Left and right parts:** many vents, bezels and grille ends come in pairs. If only one side is damaged, we scan the good side and mirror it.
-- **Part missing completely:** if you have a matching car with the part, we scan that one. If not, we scan the mounting area on your car and design the part to fit it. Our page on [fitment CAD from a scanned vehicle](/accessory-fitment-cad-from-scanned-vehicle?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s95&utm_content=blog-s69) explains how we capture the car body for that.
+- **Part missing completely:** if you have a matching car with the part, we scan that one. If not, we scan the mounting area on your car and design the part to fit it. Our page on [fitment CAD from a scanned vehicle](/accessory-fitment-cad-from-scanned-vehicle) explains how we capture the car body for that.
 
 ### 3D print, machine or mould: which one?
 | Method | Suits | Note |
@@ -60,7 +60,7 @@ For a single grille insert or a pair of AC vents, 3D printing is usually the qui
 - All the broken pieces, or a photo of the opening if the part is missing
 - How many you need, and whether you want the CAD only or the made part as well
 
-The full list is in [what to send for a quote](/blog/what-to-send-for-a-quote/?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s95&utm_content=blog-s93).
+The full list is in [what to send for a quote](/blog/what-to-send-for-a-quote/).
 
 ### What do you get?
 - An editable CAD model (STEP), which you own once it is delivered
@@ -71,9 +71,9 @@ The full list is in [what to send for a quote](/blog/what-to-send-for-a-quote/?u
 ### Old car spare parts in India and the UAE
 VShark Solutions Pvt Ltd offers 3D scanning, reverse engineering and scan-to-CAD in India and the UAE. Small parts can be sent to our workshop in Coimbatore; larger parts can be scanned where they are.
 
-For the same service on machine and industrial parts, see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s95&utm_content=blog-s29) and [spare part not available and the OEM is not responding](/blog/spare-part-not-available-oem-not-responding/?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s95&utm_content=blog-s70). For printing, see [3D printing from your scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s95&utm_content=blog-s35), and for the full service, [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s95&utm_content=blog-re).
+For the same service on machine and industrial parts, see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering) and [spare part not available and the OEM is not responding](/blog/spare-part-not-available-oem-not-responding/). For printing, see [3D printing from your scan](/3d-printing-from-scan-india), and for the full service, [reverse engineering services in India](/reverse-engineering-services-india).
 
-**Have a part to scan, model or remake? Send photos for a quote.** [WhatsApp us](https://wa.me/919514248525) or [get a quote](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-12-s95&utm_content=cta-end).
+**Have a part to scan, model or remake? Send photos for a quote.** [WhatsApp us](https://wa.me/919514248525) or [get a quote](/contact?service=reverse-engineering).
 
 VShark Solutions Pvt Ltd, Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062, Tamil Nadu, India. Phone / WhatsApp: +91 95142 48525. Email: info@vsharksolutions.com. Distributor of JINUOSH Vertex 3D scanners in India.
 

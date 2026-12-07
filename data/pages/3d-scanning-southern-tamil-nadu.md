@@ -12,7 +12,7 @@ crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job in writing. We visit Madurai, Tirunelveli and Thoothukudi from Coimbatore.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=3d-scanning-southern-tamil-nadu
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in southern Tamil Nadu for:
 service_ld: 3D scanning in southern Tamil Nadu
 service_type: 3D scanning, reverse engineering and CMM arm inspection
@@ -54,10 +54,10 @@ Inspection jobs normally return a PDF report in 2 to 3 days.
 ![Scan data of a car wheel on a screen, compared with CAD in a deviation check](img/services/car-wheel-scan-data-deviation-check-on-screen.webp)
 
 ### Reverse engineering and scan to CAD
-When a part has no drawing and the maker no longer supplies it, we scan it, rebuild an editable model and check the model against the scan. The customer owns the delivered CAD. See our [reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=south-tn-re).
+When a part has no drawing and the maker no longer supplies it, we scan it, rebuild an editable model and check the model against the scan. The customer owns the delivered CAD. See our [reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu).
 
 ### CMM arm inspection in Tamil Nadu
-We offer portable CMM arm inspection for dimensional checks against a drawing or CAD model at plants in Tamil Nadu. See [CMM arm inspection](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=south-tn-cmm) and our guide to [3D scanning versus CMM inspection](/blog/3d-scanning-vs-cmm-inspection/?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=south-tn-blog).
+We offer portable CMM arm inspection for dimensional checks against a drawing or CAD model at plants in Tamil Nadu. See [CMM arm inspection](/cmm-inspection-services) and our guide to [3D scanning versus CMM inspection](/blog/3d-scanning-vs-cmm-inspection/).
 
 ### Why VShark Solutions
 - Scanning, reverse engineering, scan to CAD and CMM arm inspection from one team.
@@ -66,10 +66,10 @@ We offer portable CMM arm inspection for dimensional checks against a drawing or
 - Office hours Monday to Saturday, 9 AM to 7 PM.
 
 ### Related pages
-- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=south-tn-cbe)
-- [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=south-tn-india)
-- [Reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=south-tn-re2)
-- [What to send for a quote](/blog/what-to-send-for-a-quote/?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=south-tn-quote)
+- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore)
+- [3D scanning services in India](/3d-scanning-services-india)
+- [Reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu)
+- [What to send for a quote](/blog/what-to-send-for-a-quote/)
 
 ### Contact
 VShark Solutions Pvt Ltd, Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062, Tamil Nadu, India.

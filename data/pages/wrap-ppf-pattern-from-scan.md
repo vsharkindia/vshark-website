@@ -12,7 +12,7 @@ crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send the model and the panel you need a pattern for.
 cta_text: Send the model, year, variant, the panels or trims, and a photo, and we tell you what is needed and give a written quote. We serve India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=hero-cta
+cta_href: contact.html
 wa_msg: Hi VShark, I need a wrap or PPF pattern from a scan for: 
 service_ld: Wrap and PPF flat patterns from a 3D scan
 service_type: 2D flat patterns for vinyl wrap and paint protection film, made from a 3D scan of the panel
@@ -70,7 +70,7 @@ ad_landing: true
 | Deviation view of pattern against the scanned surface | See tight or loose areas in advance |
 | Scanned panel as mesh or CAD surface (on request) | Your own design work or later pattern changes |
 
-We agree the panels and files with you per job, and we quote per job. We do not publish a price list. If you make accessories rather than films, see [body and mount-point CAD for accessory fitment](/accessory-fitment-cad-from-scanned-vehicle?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=body-s69). If you already hold a scan or a sample and need it turned into usable files, see [turning a scan or sample into CAD](/sample-or-broken-part-to-cad-model?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=body-s71).
+We agree the panels and files with you per job, and we quote per job. We do not publish a price list. If you make accessories rather than films, see [body and mount-point CAD for accessory fitment](/accessory-fitment-cad-from-scanned-vehicle). If you already hold a scan or a sample and need it turned into usable files, see [turning a scan or sample into CAD](/sample-or-broken-part-to-cad-model).
 
 ### What we can and cannot do
 **We can:**
@@ -91,9 +91,9 @@ We agree the panels and files with you per job, and we quote per job. We do not 
 You own the pattern files we deliver to you and can use them for your own customer work.
 
 ### Part of a wider service
-This page is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=body-s28), and the same work is open to businesses in the UAE. For our work on vehicles more broadly, see [automotive reverse engineering in India](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=body-s31).
+This page is one use of our [3D scanning services in India](/3d-scanning-services-india), and the same work is open to businesses in the UAE. For our work on vehicles more broadly, see [automotive reverse engineering in India](/automotive-reverse-engineering-india).
 
-**Send the model and the panel you need a pattern for.** Send the model, year, variant, the panels or trims, and a photo, and we tell you what is needed and give a written quote. [Send the model and the panel you need](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us).
+**Send the model and the panel you need a pattern for.** Send the model, year, variant, the panels or trims, and a photo, and we tell you what is needed and give a written quote. [Send the model and the panel you need](/contact?service=reverse-engineering) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us).
 
 ### FAQ
 **There is no PPF pattern for my car in my software. What can I do?**

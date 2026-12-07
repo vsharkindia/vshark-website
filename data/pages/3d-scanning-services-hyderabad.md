@@ -12,7 +12,7 @@ crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=3d-scanning-services-hyderabad
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in Hyderabad for:
 service_ld: 3D scanning services in Hyderabad
 service_type: 3D scanning
@@ -44,13 +44,13 @@ Ask us about on-site options for parts that cannot move.
 Because Hyderabad jobs are remote, you get the model and a deviation report that shows how closely the CAD matches the scan, so you can check the work without seeing the part. STEP, with IGES or Parasolid on request.
 
 ### Related pages
-- [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hyderabad-hub)
-- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hyderabad-cbe)
-- [Reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hyderabad-rel)
-- [What decides 3D scanning cost](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hyderabad-rel)
-- [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hyderabad-rel)
+- [3D scanning services in India](/3d-scanning-services-india)
+- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore)
+- [Reverse engineering services in India](/reverse-engineering-services-india)
+- [What decides 3D scanning cost](/3d-scanning-cost-india)
+- [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india)
 
-Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-pune?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hyderabad-sibling), [3D scanning services in Chennai](/3d-scanning-services-chennai?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hyderabad-sibling), [3D scanning services in Bengaluru](/3d-scanning-services-bengaluru?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hyderabad-sibling), [3D scanning for the UAE](/3d-scanning-services-uae?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=hyderabad-sibling).
+Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-pune), [3D scanning services in Chennai](/3d-scanning-services-chennai), [3D scanning services in Bengaluru](/3d-scanning-services-bengaluru), [3D scanning for the UAE](/3d-scanning-services-uae).
 
 ### Why VShark Solutions
 - Remote scan to CAD with a deviation check you can read yourself.
@@ -58,7 +58,7 @@ Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-p
 - Serving Hyderabad from Coimbatore; operating since December 2019.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=3d-scanning-services-hyderabad) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Do you have an office in Hyderabad?**

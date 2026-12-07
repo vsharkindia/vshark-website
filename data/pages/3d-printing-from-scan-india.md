@@ -12,7 +12,7 @@ crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=3d-printing-from-scan
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D printing from a 3D scan for:
 service_ld: 3D printing from your 3D scan
 service_type: 3D scanning and 3D printing from scan data
@@ -26,9 +26,9 @@ reviewed: 2026-11-08
 | Fit-check before tooling or machining | A printed part to hold against the mating parts before you commit to a mould or a machine run |
 | Prototype from an existing sample | A printed copy of a sample or hand-made master, at 1:1 or at the scale you ask |
 | Scaled copy of a large object | A scaled model made from a scan of the full-size item |
-| Master pattern for casting | A scanned master prepared for printing (see [casting and foundry scanning](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-casting)) |
+| Master pattern for casting | A scanned master prepared for printing (see [casting and foundry scanning](/casting-foundry-3d-scanning-india)) |
 | Jig, holder or cover shaped to fit a part | A printed fixture made around the scan of the part it must hold |
-| Part that must be edited first | A scan rebuilt as editable STEP CAD, then printed (see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-spare)) |
+| Part that must be edited first | A scan rebuilt as editable STEP CAD, then printed (see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering)) |
 
 ![Sample 3D model of a detailed pendant, the kind of master that can be prepared for printing or casting](img/services/pendant-master-sample-3d-model.webp)
 
@@ -50,7 +50,7 @@ Materials, build size and delivery time depend on the scan, the part and your pr
 FDM suits larger, strong functional parts and quick checks. SLA suits fine detail and smooth surfaces on smaller parts. Tell us the part size and what it must do, and we recommend one.
 
 ### Checking the scan before you print
-A print is only as good as the scan under it. If a mating fit matters, tell us at the start so the scan and the model are checked for that fit. For a part that must meet a tolerance, we can also compare the scan with CAD as a deviation colour map, or measure with a portable CMM arm. See our [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-cmm).
+A print is only as good as the scan under it. If a mating fit matters, tell us at the start so the scan and the model are checked for that fit. For a part that must meet a tolerance, we can also compare the scan with CAD as a deviation colour map, or measure with a portable CMM arm. See our [CMM inspection services](/cmm-inspection-services).
 
 ### What decides the cost
 We quote per job and do not publish a price list. The main drivers are:
@@ -62,10 +62,10 @@ We quote per job and do not publish a price list. The main drivers are:
 Send a photo and a short description and we reply with a written quote.
 
 ### Why we scan with a Vertex
-A scanner captures the whole part, including freeform surfaces that are hard to measure by hand. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a tolerance for a printed part; we tell you what to expect for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-vertex).
+A scanner captures the whole part, including freeform surfaces that are hard to measure by hand. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a tolerance for a printed part; we tell you what to expect for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india).
 
 ### Part of a wider service
-Printing is one output of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-re-hub). For specific fields, see [automotive 3D scanning and reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-auto), [mould and die 3D scanning](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-mould) and [industrial machinery 3D scanning and spare parts](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-machinery). Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=print-cost). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-tn). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-local). Choosing a provider? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-choose), or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=print-compare). Not sure whether to ask for the STL or a CAD file? Read [what files you get from a 3D scan](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=print-files).
+Printing is one output of our [3D scanning services in India](/3d-scanning-services-india) and [reverse engineering services in India](/reverse-engineering-services-india). For specific fields, see [automotive 3D scanning and reverse engineering](/automotive-reverse-engineering-india), [mould and die 3D scanning](/mould-die-3d-scanning-india) and [industrial machinery 3D scanning and spare parts](/industrial-machinery-spare-parts-3d-scanning-india). Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore). Choosing a provider? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore), or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom). Not sure whether to ask for the STL or a CAD file? Read [what files you get from a 3D scan](/blog/3d-scan-file-formats).
 
 ### About us
 - Operating since December 2019, based in Coimbatore, Tamil Nadu; we travel to your site across India and serve the UAE as a service area.
@@ -73,7 +73,7 @@ Printing is one output of our [3D scanning services in India](/3d-scanning-servi
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=3d-printing-from-scan) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Can you 3D print something that exists only as a physical part?**

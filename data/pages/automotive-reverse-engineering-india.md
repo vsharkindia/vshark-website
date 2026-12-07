@@ -12,7 +12,7 @@ crumb_href: reverse-engineering-services-india.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=automotive-reverse-engineering-india
+cta_href: contact.html
 wa_msg: Hi VShark, I need automotive 3D scanning or reverse engineering for:
 service_ld: Automotive 3D scanning and reverse engineering in India
 service_type: Reverse engineering
@@ -26,7 +26,7 @@ reviewed: 2026-11-08
 | Tooling, jigs and fixtures | CAD of an existing tool or fixture, or a check of a made tool against its CAD |
 | Body and exterior parts | CAD surfaces from a scan of bumpers, panels, spoilers and arches, for modification or replacement |
 | Interior and trim parts | CAD of dashboards, trims and brackets where no data exists |
-| Worn or obsolete parts | The intended shape rebuilt as CAD, so the part can be made again (see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-spare)) |
+| Worn or obsolete parts | The intended shape rebuilt as CAD, so the part can be made again (see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering)) |
 | Wheels, brake and suspension parts | Scan data and CAD for fit checks and redesign; safety approval stays with the maker and the testing body |
 | First-article and tool inspection | A PDF report with a deviation colour map, dimensions and GD&T callouts |
 
@@ -34,14 +34,14 @@ reviewed: 2026-11-08
 
 ### How an automotive job runs
 1. **Brief.** You send a photo, the approximate size, the material if known, the vehicle or assembly it fits, and what you want: CAD, an inspection or both. The mating part helps.
-2. **3D scan.** Handheld blue-laser scanning suits small to medium parts, castings and tooling; optical-tracking scanning suits large parts such as body sections. We scan at our Coimbatore facility or where the part or vehicle stands. Shiny, dark or glossy paint can change the method, so tell us the surface (see [how to 3D scan shiny, reflective and dark parts](/blog/scanning-shiny-reflective-parts?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=auto-shiny)).
+2. **3D scan.** Handheld blue-laser scanning suits small to medium parts, castings and tooling; optical-tracking scanning suits large parts such as body sections. We scan at our Coimbatore facility or where the part or vehicle stands. Shiny, dark or glossy paint can change the method, so tell us the surface (see [how to 3D scan shiny, reflective and dark parts](/blog/scanning-shiny-reflective-parts)).
 3. **Mesh cleaning.** The scan is merged, cleaned and checked for gaps. The mesh can be delivered as STL or PLY.
 4. **CAD rebuild.** We rebuild the part as clean, editable CAD from sections and features, not as a copy of the rough mesh. Class-A surfaces, fits and tolerances are agreed with you before work starts; we do not promise a tolerance until we have seen the part and its job.
 5. **Check against the scan.** The finished CAD is compared with the scan and shown as a deviation colour map. Inspection reports are normally delivered in 2 to 3 days.
 6. **Delivery.** STEP (IGES or Parasolid on request) that opens in your own CAD software, plus the mesh and the deviation report if you want them.
 
 ### Scan, CMM arm or both
-For a freeform surface, a casting or a whole panel, a 3D scan captures the full surface. For datum-based features, bores and tight dimensions, a portable CMM arm is the better tool, and many jobs use both. See our [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-cmm).
+For a freeform surface, a casting or a whole panel, a 3D scan captures the full surface. For datum-based features, bores and tight dimensions, a portable CMM arm is the better tool, and many jobs use both. See our [CMM inspection services](/cmm-inspection-services).
 
 ![Portable CMM arm scanning a splined shaft to check a part against its CAD](img/services/cmm-arm-scanning-splined-shaft.webp)
 
@@ -55,10 +55,10 @@ We quote per job and do not publish a price list. The main drivers are:
 Send a photo and a short description and we reply with a written quote.
 
 ### Why scan first
-A scanner captures every curve of a part, including freeform shapes that are hard to measure by hand. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every part; we tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-why-scan).
+A scanner captures every curve of a part, including freeform shapes that are hard to measure by hand. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every part; we tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india).
 
 ### Part of a wider service
-This is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-re-hub). Working on cast parts or patterns? See [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=auto-casting). Working on moulds or dies? See [mould and die 3D scanning and reverse engineering](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=auto-mould). Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=auto-cost). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-tn). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-local). Choosing a provider? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-choose), or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=auto-compare). Need a printed copy, master pattern or fixture from the scan? See [3D printing from your 3D scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=auto-print). Rebuilding the scan as an editable model? Read [scan-to-CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s38&utm_content=auto-cad).
+This is one use of our [3D scanning services in India](/3d-scanning-services-india) and [reverse engineering services in India](/reverse-engineering-services-india). Working on cast parts or patterns? See [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india). Working on moulds or dies? See [mould and die 3D scanning and reverse engineering](/mould-die-3d-scanning-india). Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore). Choosing a provider? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore), or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom). Need a printed copy, master pattern or fixture from the scan? See [3D printing from your 3D scan](/3d-printing-from-scan-india). Rebuilding the scan as an editable model? Read [scan-to-CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).
 
 ### About us
 - Operating since December 2019, based in Coimbatore, Tamil Nadu; we travel to your site across India and serve the UAE as a service area.
@@ -66,7 +66,7 @@ This is one use of our [3D scanning services in India](/3d-scanning-services-ind
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=automotive) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Can you 3D scan a car part and make CAD from it?**

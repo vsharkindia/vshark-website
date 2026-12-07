@@ -12,7 +12,7 @@ crumb_href: reverse-engineering-services-india.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=reverse-engineering-services-tamil-nadu
+cta_href: contact.html
 wa_msg: Hi VShark, I need reverse engineering in Tamil Nadu for:
 service_ld: Reverse engineering services in Tamil Nadu
 service_type: Reverse engineering
@@ -22,20 +22,20 @@ reviewed: 2026-11-08
 ### When Tamil Nadu plants need reverse engineering
 
 - The drawing or CAD file is lost, or never existed.
-- The supplier has stopped making a spare part. See [spare part with no drawing: how we rebuild it](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=tn-spare).
+- The supplier has stopped making a spare part. See [spare part with no drawing: how we rebuild it](/spare-part-no-drawing-reverse-engineering).
 - A mould, die, casting or fixture has no data and must be repeated or repaired.
 - A worn or damaged part needs its original shape back.
 - You want to compare a made part with its design, or redesign an existing part.
 
 ### How a job works, in short
 
-We brief, quote in writing, 3D scan, rebuild an editable CAD model and check it against the scan. Small parts come to our Coimbatore facility; larger parts, heavy dies and fixed machines are scanned at your plant. Inspection reports are normally delivered in 2 to 3 days. For the full workflow, deliverables, accuracy and cost drivers, see our hub page, [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=tn-india-hub). For the maker's accuracy figures, see the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=tn-accuracy).
+We brief, quote in writing, 3D scan, rebuild an editable CAD model and check it against the scan. Small parts come to our Coimbatore facility; larger parts, heavy dies and fixed machines are scanned at your plant. Inspection reports are normally delivered in 2 to 3 days. For the full workflow, deliverables, accuracy and cost drivers, see our hub page, [reverse engineering services in India](/reverse-engineering-services-india). For the maker's accuracy figures, see the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india).
 
 ![Impeller 3D scan overlaid with its rebuilt CAD model to show the match](img/portfolio/scan-to-cad-overlay-of-a-large-industrial-fan-impeller.webp)
 
 ### Inspection as well as reverse engineering
 
-If you need a part checked against a drawing or CAD instead of rebuilt, see [CMM arm inspection in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=tn-cmm). For the scanning side alone, see [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=tn-scan). In Coimbatore itself, see [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=tn-coimbatore) and [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=tn-choose).
+If you need a part checked against a drawing or CAD instead of rebuilt, see [CMM arm inspection in Coimbatore](/cmm-inspection-services). For the scanning side alone, see [3D scanning services in India](/3d-scanning-services-india). In Coimbatore itself, see [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore) and [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore).
 
 ![Portable CMM arm measuring a machined aluminium housing in Coimbatore](img/services/cmm-arm-scanning-aluminium-housing.webp)
 
@@ -57,11 +57,11 @@ Send the photo first. We confirm which route suits before anything moves.
 - Operating since December 2019, based in Coimbatore, Tamil Nadu.
 - Distributor of JINUOSH Vertex 3D scanners in India.
 - Office hours 9 AM to 7 PM.
-- In Coimbatore? See [reverse engineering in Coimbatore](/reverse-engineering-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s49&utm_content=tn-coimbatore).
+- In Coimbatore? See [reverse engineering in Coimbatore](/reverse-engineering-coimbatore).
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s20&utm_content=reverse-engineering-services-tamil-nadu) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
-In the south of the state, see [3D scanning in southern Tamil Nadu](/3d-scanning-southern-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s103&utm_content=from-re-tn) for Madurai, Tirunelveli and Thoothukudi.
+In the south of the state, see [3D scanning in southern Tamil Nadu](/3d-scanning-southern-tamil-nadu) for Madurai, Tirunelveli and Thoothukudi.
 
 ### FAQ
 

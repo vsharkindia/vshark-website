@@ -26,18 +26,18 @@ Choose a 3D scanner by four things: the size of your parts, the tolerance you mu
 
 ### What should I check before I choose?
 - **Part size.** Measure your largest and smallest parts. The Vertex3D and Vertex3D Pro list a maximum scanning field of 650 x 550 mm and the Vertex Tracker 1100 x 800 mm (JINUOSH brochure, as of November 2026). The maker also lists a recommended sample size of more than 10 mm for the Vertex3D and Vertex3D Pro.
-- **Tolerance.** Write down the tightest tolerance you must prove. The maker states up to 0.020 mm for the Vertex3D and Vertex3D Pro and up to 0.025 mm for the Vertex Tracker. These are the maker's stated best-case values, not a guarantee on your part. The full meaning is in [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose). For the tightest tolerances, a CMM may be the better tool for those features.
+- **Tolerance.** Write down the tightest tolerance you must prove. The maker states up to 0.020 mm for the Vertex3D and Vertex3D Pro and up to 0.025 mm for the Vertex Tracker. These are the maker's stated best-case values, not a guarantee on your part. The full meaning is in [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy). For the tightest tolerances, a CMM may be the better tool for those features.
 - **Surface.** Shiny, dark or transparent surfaces make scanning harder. Our Vertex3D and Vertex3D Pro scan shiny and polished steel. Ask any seller to show your kind of surface.
 - **Deep holes and details.** The Vertex models list a single-line deep-hole scanning mode and a 7-line precision mode, switchable on the scanner (JINUOSH brochure). Ask for a test on your part to see how deep a hole it reaches.
 - **Where you scan.** On the shop floor, in a customer's plant or at a site visit. A handheld is portable (the Vertex3D weighs 1.07 kg and the Vertex3D Pro 1.15 kg).
 - **Your computer.** The maker lists a minimum PC: Windows 10 or later 64-bit, an NVIDIA GPU such as an RTX 4060 or better with 8 GB VRAM, an Intel Core i7-13700H or better and 32 GB RAM.
-- **Output.** Scanners give STL, PLY, ASC and TXT. To get an editable CAD model you also need scan-to-CAD work in your CAD software. See [what files you get from a 3D scan](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose).
+- **Output.** Scanners give STL, PLY, ASC and TXT. To get an editable CAD model you also need scan-to-CAD work in your CAD software. See [what files you get from a 3D scan](/blog/3d-scan-file-formats).
 - **Who will run it.** A scanner needs a trained operator and a scan plan. Training at delivery and installation at your site are part of every scanner we supply in India and the UAE.
 
 ### Should I buy a scanner or hire a scanning service?
 Buy when you scan often, want parts scanned in house and have a person to run it. Hire a service when you have occasional jobs, a one-off reverse engineering task or need a proof report without owning equipment. A simple test: if you cannot name at least a regular stream of parts to scan each month, start with a service and buy later. The scans you commission first show you what a scanner must handle.
 
-Our scanning service covers 3D scanning, reverse engineering (scan to CAD), inspection with deviation colour maps and a PDF report, and portable CMM arm inspection, in Coimbatore and on site across India and the UAE. Cost depends on the part and the output, so we quote on request. See [3D scanning cost in India](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose).
+Our scanning service covers 3D scanning, reverse engineering (scan to CAD), inspection with deviation colour maps and a PDF report, and portable CMM arm inspection, in Coimbatore and on site across India and the UAE. Cost depends on the part and the output, so we quote on request. See [3D scanning cost in India](/3d-scanning-cost-india).
 
 ![3D scan data of a car wheel shown on a computer screen](blog-images/how-to-choose-a-3d-scanner/3d-scan-data-car-wheel-on-screen.webp)
 
@@ -48,7 +48,7 @@ VShark Solutions is a distributor of JINUOSH in India. For the Vertex3D, Vertex3
 - A 12-month warranty (standard terms).
 - On-site installation and support in India and the UAE.
 - Delivery in 3 to 4 weeks.
-Payment is by online UPI, card or netbanking. Details of each model are on the [JINUOSH Vertex 3D scanner page](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose). Price: quote on request.
+Payment is by online UPI, card or netbanking. Details of each model are on the [JINUOSH Vertex 3D scanner page](/jinuosh-vertex-3d-scanner-india). Price: quote on request.
 
 ### How do the three Vertex models differ?
 | | Vertex3D | Vertex3D Pro | Vertex Tracker |
@@ -76,10 +76,10 @@ Ask for answers in writing. A good seller answers with a setup, not a slogan.
 3. Count jobs per month for the next year.
 4. If fewer than a steady stream, hire a service first. If more, shortlist handheld or tracker by part size.
 5. Ask for a test on your kind of part before deciding.
-Not sure? Send us the part details and we will say which route fits. [Talk to us about your parts](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose) or read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose). Related: [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose), [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose), [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose), [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose) and [rebuilding a spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose).
+Not sure? Send us the part details and we will say which route fits. [Talk to us about your parts](/contact?service=3d-scanning) or read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore). Related: [3D scanning services in India](/3d-scanning-services-india), [reverse engineering services in India](/reverse-engineering-services-india), [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection), [CMM inspection services](/cmm-inspection-services) and [rebuilding a spare part with no drawing](/spare-part-no-drawing-reverse-engineering).
 
 ### Contact
-Send a drawing or a photo of your part. [Get a quote](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=blog-how-to-choose) or WhatsApp +91 95142 48525. Email: info@vsharksolutions.com.
+Send a drawing or a photo of your part. [Get a quote](/contact?service=3d-scanning) or WhatsApp +91 95142 48525. Email: info@vsharksolutions.com.
 
 ### FAQ
 

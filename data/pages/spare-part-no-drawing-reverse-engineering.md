@@ -12,7 +12,7 @@ crumb_href: reverse-engineering-services-india.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-part-no-drawing
+cta_href: contact.html
 wa_msg: Hi VShark, I have a spare part with no drawing: 
 service_ld: Spare part reverse engineering with no drawing
 service_type: Reverse engineering
@@ -65,13 +65,13 @@ Send a photo and a short description and we reply with a written quote.
 
 ### Why we scan the part instead of measuring it by hand
 
-A scanner captures the whole surface of the part, including curves and freeform shapes that are hard to measure by hand. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every part; we tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-why-scan). For the numbers by model, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-accuracy-blog).
+A scanner captures the whole surface of the part, including curves and freeform shapes that are hard to measure by hand. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every part; we tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india). For the numbers by model, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy).
 
 ![Portable CMM arm scanning a splined shaft to check a rebuilt part](img/services/cmm-arm-scanning-splined-shaft.webp)
 
 ### Part of a wider service
 
-To check a made part against CAD or a drawing, see our [CMM inspection services in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-cmm). For machine spares by part type, see [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s34&utm_content=spare-machinery); for cast parts and patterns, see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=spare-casting). This is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-re). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-local). Choosing between providers? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-choose). Weighing scanners? See [JINUOSH Vertex vs Creaform, Shining 3D and GOM](/jinuosh-vertex-vs-creaform-shining-3d-gom?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-compare). Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-print). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-scan-cad).
+To check a made part against CAD or a drawing, see our [CMM inspection services in Coimbatore](/cmm-inspection-services). For machine spares by part type, see [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india); for cast parts and patterns, see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india). This is one use of our [3D scanning services in India](/3d-scanning-services-india) and [reverse engineering services in India](/reverse-engineering-services-india). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore). Choosing between providers? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore). Weighing scanners? See [JINUOSH Vertex vs Creaform, Shining 3D and GOM](/jinuosh-vertex-vs-creaform-shining-3d-gom). Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).
 
 ### About us
 
@@ -80,7 +80,7 @@ To check a made part against CAD or a drawing, see our [CMM inspection services 
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s29&utm_content=spare-part-no-drawing) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 

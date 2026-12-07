@@ -12,7 +12,7 @@ crumb_href: services/index.html
 active: services
 cta_title: Send us your part.
 cta_text: Send a photo and a short description of your part and we will quote the job. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s61&utm_content=best-3d-scanning-service-coimbatore
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in Coimbatore for: 
 service_ld: 3D scanning service selection guide
 reviewed: 2026-11-08
@@ -36,7 +36,7 @@ reviewed: 2026-11-08
 | You have | You need | Typical output |
 |---|---|---|
 | A part with no drawing | [Reverse engineering](/services/reverse-engineering) (scan to CAD); see [reverse engineering services in India](/reverse-engineering-services-india) and [spare part with no drawing](/spare-part-no-drawing-reverse-engineering) | Editable STEP CAD |
-| A made part to check against CAD | Inspection by [3D scanning](/3d-scanning-services-coimbatore) or CMM arm (see [CMM inspection services in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s61&utm_content=choose-cmm)) | Deviation colour map and report |
+| A made part to check against CAD | Inspection by [3D scanning](/3d-scanning-services-coimbatore) or CMM arm (see [CMM inspection services in Coimbatore](/cmm-inspection-services)) | Deviation colour map and report |
 | A worn part you only need to see or print | [3D scanning](/3d-scanning-services-coimbatore) | STL mesh |
 | A building, plant or large structure | Laser scanning / scan to BIM | Point cloud, Revit model |
 
@@ -52,7 +52,7 @@ Cost depends on size, surface, accuracy, cleanup and location, so we quote per j
 
 Hire a service if you need a few scans a year. Buy a scanner if you scan every week and have a trained operator. A simple check: divide the scanner price by the hourly service rate to see how many service hours the purchase equals, and remember that it leaves out software, training, operator time, calibration and upkeep, which change the answer. VShark is also the India distributor of JINUOSH Vertex 3D scanners, so we can help with either route; see our [JINUOSH Vertex page](/jinuosh-vertex-3d-scanner-india).
 
-Buying a scanner rather than hiring a service? See [how to choose a 3D scanner](/blog/how-to-choose-a-3d-scanner?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=choose-service-to-scanner).
+Buying a scanner rather than hiring a service? See [how to choose a 3D scanner](/blog/how-to-choose-a-3d-scanner).
 
 ### Why teams in Coimbatore ask VShark
 
@@ -61,7 +61,7 @@ Buying a scanner rather than hiring a service? See [how to choose a 3D scanner](
 - Editable CAD in STEP, IGES or Parasolid, delivered in your CAD software's format.
 - Quotes per job, in writing.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s61&utm_content=best-3d-scanning-service-coimbatore) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 

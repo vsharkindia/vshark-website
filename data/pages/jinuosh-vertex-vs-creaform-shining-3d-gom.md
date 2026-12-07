@@ -8,7 +8,7 @@ lead: JINUOSH Vertex scanners are handheld and tracker-based blue-laser 3D scann
 image: img/products/jinuosh-vertex3d-series-banner-render.webp
 image_alt: JINUOSH Vertex3D series banner render of the handheld blue-laser 3D scanner
 product: vertex3d
-cta_href: contact.html?product=vertex3d&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s61&utm_content=jinuosh-vertex-vs-creaform-shining-3d-gom
+cta_href: contact.html?product=vertex3d
 reviewed: 2026-11-08
 ---
 
@@ -64,7 +64,7 @@ Read each maker's figures on its own datasheet or website, and check the date of
 |---|---|
 | Small to medium parts, castings, moulds, vehicle parts, mostly one scan area at a time | Vertex3D (26 lines) or Vertex3D Pro (50 lines, faster) |
 | Larger parts and bigger scanning field, work where tracked positioning helps | [Vertex Tracker](/vertex-tracker) (field 1100 x 800 mm, parts from 10 mm to 8000 mm) |
-| Not sure | [Send us your part](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s61&utm_content=jinuosh-vertex-vs-creaform-shining-3d-gom); we scan a sample and compare |
+| Not sure | [Send us your part](/contact); we scan a sample and compare |
 
 ![JINUOSH Vertex Tracker optical-tracking 3D scanning system](img/products/vertex-tracker.png)
 
@@ -87,7 +87,7 @@ Quote on request. We quote per configuration; send us your part and the work you
 
 If you are shortlisting scanners, Vertex is one option to include. We suggest you compare at least two makers on the eight questions above, on the same part. Each maker's systems suit different jobs and budgets, and the best choice depends on your part, accuracy needs and support in your city.
 
-[Book a free demo and sample scan](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s61&utm_content=jinuosh-vertex-vs-creaform-shining-3d-gom) or email info@vsharksolutions.com. We serve Coimbatore, Tamil Nadu, India and the UAE.
+[Book a free demo and sample scan](/contact) or email info@vsharksolutions.com. We serve Coimbatore, Tamil Nadu, India and the UAE.
 
 *Creaform, Shining 3D and GOM are trademarks of their respective owners. VShark Solutions is not affiliated with or endorsed by them. Names are used only to identify the products readers are comparing.*
 

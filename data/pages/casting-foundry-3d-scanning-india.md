@@ -12,7 +12,7 @@ crumb_href: reverse-engineering-services-india.html
 active: services
 cta_title: Send us your casting.
 cta_text: Send a photo and a short description of your casting or pattern and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-foundry
+cta_href: contact.html
 wa_msg: Hi VShark, I need casting or foundry 3D scanning or inspection for:
 service_ld: Casting and foundry 3D scanning and inspection
 service_type: 3D scanning and inspection
@@ -27,7 +27,7 @@ reviewed: 2026-11-08
 | Rough castings before machining | The scan aligned to the finished-part CAD, so you see the stock left on each face |
 | First-article and sample inspection | A PDF report: deviation colour map, dimensions and GD&T callouts |
 | Rejected or disputed castings | The part measured against the CAD that was agreed, with a colour map both sides can read |
-| Pattern or cast part with no CAD | A scan rebuilt as a clean STEP model your pattern shop can work from (see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-spare)) |
+| Pattern or cast part with no CAD | A scan rebuilt as a clean STEP model your pattern shop can work from (see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering)) |
 | Worn cast wear parts | CAD of the part so a replacement can be made again |
 
 Items we can scan: sand, die, investment and gravity castings, forgings, wooden or metal patterns, core boxes and cast wear parts. Our scanner maker lists automotive, rail, aerospace, energy, mould and machinery manufacturing among the industries the scanners are used in, so parts from these fields can be scanned.
@@ -48,7 +48,7 @@ Items we can scan: sand, die, investment and gravity castings, forgings, wooden 
 Shrinkage allowance, gating and pattern design stay with your foundry or pattern shop. We supply the scan data, the CAD and the inspection report.
 
 ### Scan, CMM arm or both
-A cast surface rarely sits exactly where the drawing puts it. A 3D scan covers the whole casting, so a thin wall, core shift or parting-line mismatch shows in colour, not only at a few probe points. For datum-based features, bores and tight machined dimensions, a portable CMM arm is the better tool, and some checks suit both. See our [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-cmm).
+A cast surface rarely sits exactly where the drawing puts it. A 3D scan covers the whole casting, so a thin wall, core shift or parting-line mismatch shows in colour, not only at a few probe points. For datum-based features, bores and tight machined dimensions, a portable CMM arm is the better tool, and some checks suit both. See our [CMM inspection services](/cmm-inspection-services).
 ![Portable CMM arm scanning an aluminium housing, a cast part checked against its CAD](img/services/cmm-arm-scanning-aluminium-housing.webp)
 
 
@@ -62,10 +62,10 @@ We quote per job and do not publish a price list. The main drivers are:
 Send a photo and a short description and we reply with a written quote.
 
 ### Why scan first
-A scanner captures the whole casting, including freeform surfaces that are hard to measure by hand, and shows variation across the surface instead of at a few points. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every casting; we tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-why-scan).
+A scanner captures the whole casting, including freeform surfaces that are hard to measure by hand, and shows variation across the surface instead of at a few points. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every casting; we tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india).
 
 ### Part of a wider service
-This is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-re-hub). For tools rather than castings, see [mould and die 3D scanning](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-mould). For vehicle parts, see [automotive 3D scanning and reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-auto). Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=casting-cost). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-tn). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-local). Choosing a provider? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-choose), or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-compare). Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-print). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-scan-cad).  Not sure which file to ask for (STL, STEP, IGES, Parasolid or the PDF report)? Read [what files you get from a 3D scan](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=casting-files).
+This is one use of our [3D scanning services in India](/3d-scanning-services-india) and [reverse engineering services in India](/reverse-engineering-services-india). For tools rather than castings, see [mould and die 3D scanning](/mould-die-3d-scanning-india). For vehicle parts, see [automotive 3D scanning and reverse engineering](/automotive-reverse-engineering-india). Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore). Choosing a provider? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore), or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom). Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).  Not sure which file to ask for (STL, STEP, IGES, Parasolid or the PDF report)? Read [what files you get from a 3D scan](/blog/3d-scan-file-formats).
 
 ### About us
 - Operating since December 2019, based in Coimbatore, Tamil Nadu; we travel to your site across India and serve the UAE as a service area.
@@ -73,7 +73,7 @@ This is one use of our [3D scanning services in India](/3d-scanning-services-ind
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your casting or pattern for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=casting-foundry) or email info@vsharksolutions.com.
+[Send a photo and a short description of your casting or pattern for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Can you 3D scan a casting and check it against CAD?**
