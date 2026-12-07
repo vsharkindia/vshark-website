@@ -26,7 +26,7 @@ ad_landing: true
 - A deviation view: how far each flat pattern is from the scanned surface, so you see where it will be tight.
 - The scanned panel as a mesh or CAD surface on request, for your own design work.
 
-![Car instrument bezel captured as a 3D scan, the starting surface for a flat vinyl wrap pattern](img/services/instrument-cluster-bezel-cad-model.webp)
+![CAD model of a car instrument cluster bezel, an example of a curved interior trim part](img/services/instrument-cluster-bezel-cad-model.webp)
 
 ### Who is this for?
 - Wrap and PPF studios whose pattern software has no entry for a new launch, a facelift or a rare model.
