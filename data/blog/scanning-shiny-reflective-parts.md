@@ -2,8 +2,8 @@
 slug: scanning-shiny-reflective-parts
 order: 12
 title: How to 3D Scan Shiny and Reflective Parts
-title_tag: How to 3D Scan Shiny and Reflective Parts | VShark
-description: How to 3D scan shiny and reflective parts: scan angle, reflective markers, scan modes, when spray helps, and what the Vertex3D does and does not solve.
+title_tag: Scan Shiny or Black Parts: Spray, Markers, Angles | VShark
+description: Shiny, reflective or dark parts scan best with a thin matte spray, markers and the right scan angle. See what works and what the Vertex3D cannot solve.
 category: 3D Scanning
 tags: shiny parts, reflective surface, scanning spray, reflective markers, blue laser, handheld 3D scanner
 featured: blog-images/scanning-shiny-reflective-parts/jinuosh-vertex3d-handheld-blue-laser-3d-scanner-front.webp
@@ -98,6 +98,6 @@ They give the scanner fixed points to align each pass. On shiny parts they can b
 Often yes, using markers, angle and scanner settings, but it takes more care and some small gaps may remain. We tell you before we start.
 
 **Do you scan shiny parts in the UAE?**
-Yes, we offer 3D scanning in India and the UAE, including Chennai, Coimbatore and Dubai. Send a photo of the part and the tolerance through the [contact page](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=cta) and we will say what is achievable. Quote on request.
+Yes, we offer 3D scanning in India and the UAE, including Chennai, Coimbatore and Dubai. Send a photo of the part and the tolerance through the contact page and we will say what is achievable. Quote on request.
 
-Have a shiny or reflective part? Send a photo and the tolerance. [Get a quote](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=cta-end) or WhatsApp +91 95142 48525. Email: info@vsharksolutions.com.
+Have a shiny or reflective part? Send a photo and the tolerance. Get a quote or WhatsApp +91 95142 48525. Email: info@vsharksolutions.com.

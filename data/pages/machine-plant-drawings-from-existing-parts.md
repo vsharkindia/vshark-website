@@ -18,6 +18,7 @@ service_ld: Machine and plant drawings from existing parts
 service_type: Drawings and STEP files for existing machine parts and machine sections
 area_cities: 
 reviewed: 2026-11-16
+ad_landing: true
 ---
 ### What you get
 - A dimensioned 2D drawing of an existing part or a machine section, with datums and a note of what was measured and what was assumed.

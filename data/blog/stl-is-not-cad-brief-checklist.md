@@ -53,6 +53,11 @@ A STEP model as the base, other neutral formats on request, a deviation check, a
 ### Where do we work?
 VShark Solutions does 3D scanning and scan-to-CAD in India and the UAE. If you already own a scanner and want the CAD done, see [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=hub-re) and [rebuilding a spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=spare-part). For the modelling steps, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=blog-scan-to-cad). For inspection against a nominal model, see [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=cmm-page).
 
+### Contact
+Have a scan and need CAD? Send the brief above. [Get a quote](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=cta-end) or email info@vsharksolutions.com.
+
+VShark Solutions is a distributor of JINUOSH.
+
 ### FAQ
 
 **Is an STL file CAD?**
@@ -77,10 +82,4 @@ It is best if you do. Mating dimensions from your CAD or drawing are more reliab
 Yes, we can sign your NDA. Tell us before you send data.
 
 **Where are you based?**
-We scan and model from India and the UAE and work with clients abroad. Send a photo or the file and your brief through the [contact page](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=cta) and we will reply with a quote.
-
-### Contact
-Have a scan and need CAD? Send the brief above. [Get a quote](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=cta-end) or email info@vsharksolutions.com.
-
-VShark Solutions is a distributor of JINUOSH.
-
+We scan and model from India and the UAE and work with clients abroad. Send a photo or the file and your brief through the contact page and we will reply with a quote.

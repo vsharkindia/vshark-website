@@ -2,8 +2,8 @@
 slug: what-is-class-a-surfacing
 order: 6
 title: What Is Class A Surfacing, and Why Do Automotive OEMs Need It?
-title_tag: What Is Class A Surfacing? G2/G3 Surfaces Explained | VShark
-description: Class A surfacing explained: G2 and G3 continuity, zebra and curvature analysis, and when car, bike and consumer product designers need Class A surfaces.
+title_tag: Class A Surfacing: What It Is, G2/G3 Continuity | VShark
+description: Class A surfacing is the car-body grade of surface with G2 or G3 continuity. See how it is checked and when product designers need it in India and the UAE.
 category: Class A Surfacing
 tags: class A surfacing, automotive surfacing, G2 continuity, zebra analysis, industrial design
 featured: blog-images/what-is-class-a-surfacing/class-a-surface-model-of-a-car-bonnet-16x9.webp

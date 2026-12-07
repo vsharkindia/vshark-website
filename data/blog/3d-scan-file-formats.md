@@ -2,8 +2,8 @@
 slug: 3d-scan-file-formats
 order: 15
 title: What Files Do You Get From a 3D Scan? STL, STEP, IGES, Parasolid and the PDF Report
-title_tag: 3D Scan File Formats: STL, STEP, IGES, Parasolid | VShark
-description: What files you get from a 3D scan: STL mesh, STEP, IGES, Parasolid CAD and the inspection PDF report. What each is for and how to choose, in plain terms.
+title_tag: 3D Scanner STEP File: STL, STEP, IGES, Parasolid Explained
+description: A 3D scan gives an STL mesh by default. STEP, IGES or Parasolid CAD comes after reverse engineering. See which file suits your CAD, print or inspection job.
 category: 3D Scanning
 tags: 3D scan file formats, STL, STEP, IGES, Parasolid, inspection report, mesh to CAD
 featured: blog-images/3d-scan-file-formats/reverse-engineered-cad-model-of-a-motorcycle-engine-crankcase.webp
@@ -80,6 +80,9 @@ If you are unsure, send a photo of the part and what you need, and we will say w
 ### Where do we deliver these files?
 VShark Solutions works from Coimbatore, India, and serves clients in the UAE as a service area. We cover [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=hub-scanning), [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=hub-re) and [how we rebuild a spare part that has no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=spare-part). By industry, see [automotive reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=automotive), [mould and die scanning](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=mould-die), [casting and foundry scanning](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=casting) and [industrial machinery spare parts](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=machinery). If the STL is going to a printer, see [3D printing from your scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=print) and [from 3D scan to 3D print](/blog/from-3d-scan-to-3d-print?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=blog-print). To understand the quality of the scan behind the files, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=blog-handheld-accuracy). VShark is a distributor of JINUOSH.
 
+### Contact
+Not sure which files you need? Send a photo of the part and what you will do with the data. [Get a quote](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=cta-end). Email: info@vsharksolutions.com.
+
 ### FAQ
 
 **What files do I get from a 3D scan?**
@@ -104,7 +107,4 @@ A deviation colour map, the measured dimensions and GD&T callouts. It is usually
 Yes, but it is not a one-click conversion. An STL is a mesh, so the part is rebuilt in CAD with the mesh as a reference. Send the file and say what you need to do with the model, and we will tell you what is achievable.
 
 **Do you deliver these files in the UAE?**
-Yes, as a service area. VShark Solutions is based in Coimbatore, India. Send a photo of the part and what you need through the [contact page](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=cta) and we will say which files make sense. Quote on request.
-
-### Contact
-Not sure which files you need? Send a photo of the part and what you will do with the data. [Get a quote](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=cta-end). Email: info@vsharksolutions.com.
+Yes, as a service area. VShark Solutions is based in Coimbatore, India. Send a photo of the part and what you need through the contact page and we will say which files make sense. Quote on request.

@@ -136,7 +136,7 @@ Inspection reports are normally delivered in 2 to 3 days.
 Yes. We are a distributor of JINUOSH Vertex handheld 3D scanners in India.
 
 **My machine part has no drawing. Who can make a drawing from the sample?**
-We can. We measure and 3D scan your sample part, then make a CAD model and a 2D drawing from it. Send a photo and the size, and we reply with a written quote. See [spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s89&utm_content=hub-faq-nodrawing).
+We can. We measure and 3D scan your sample part, then make a CAD model and a 2D drawing from it. Send a photo and the size, and we reply with a written quote. See spare part with no drawing.
 
 **The spare part is not available and the supplier is not responding. What can I do?**
 You can have the part rebuilt from the sample you already have. We scan the worn or broken part, rebuild the intended shape as editable CAD and check it against the scan, so any workshop can make it. Fit and tolerance are agreed with you before anything is made.

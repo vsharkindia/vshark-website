@@ -18,6 +18,7 @@ service_ld: Accessory fitment CAD from a scanned vehicle
 service_type: Body surface and mount-point CAD from a 3D scan, with fit check
 area_cities: 
 reviewed: 2026-11-16
+ad_landing: true
 ---
 ### What you get
 - CAD (STEP) of the mating surfaces and mount points of your vehicle zone.

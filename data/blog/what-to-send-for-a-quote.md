@@ -38,7 +38,7 @@ Anyone with a physical part and no clear next step: an owner with an old part an
 - **Where the part is.** City and country, and whether it can be sent to us. Small parts can be sent to our Coimbatore facility; larger parts are scanned where they stand, in India and the UAE.
 
 ### What if I have a scan file already?
-Send the file as exported from your scanner, with the units, and do not reduce it first. Then send the same photos and notes above. The file tells us the shape; the notes tell us the purpose. Which formats suit which job is explained in [3D scan file formats](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=body-formats).
+Send the file as exported from your scanner, with the units, and do not reduce it first. Then send the same photos and notes above. The file tells us the shape; the notes tell us the purpose. The full version, with the reason behind each line, is in the [scan-to-CAD brief checklist](/blog/stl-is-not-cad-brief-checklist?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=body-s66-1). Which formats suit which job is explained in [3D scan file formats](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=body-formats).
 
 ### How do I photograph a part so we can use the photos?
 - Six views are the minimum: top, bottom, front, back, left, right. Add close-ups of holes, threads, ribs and any marking.
@@ -49,7 +49,7 @@ Send the file as exported from your scanner, with the units, and do not reduce i
 
 ### What happens after I send it?
 1. **We read your photos and notes** and reply in writing. If something is missing, we ask for it in one short message, not a long form.
-2. **We tell you the route.** Sometimes the honest answer is that careful measuring and a drawing are enough. When the part is curved, cast, worn or has hidden features, we scan it. See [how we rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=body-s29).
+2. **We tell you the route.** Sometimes the honest answer is that careful measuring and a drawing are enough. When the part is curved, cast, worn or has hidden features, we scan it. See [convert a sample or broken part to a CAD model](/sample-or-broken-part-to-cad-model?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=body-s71) and [how we rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=body-s29).
 3. **You get a written quote.** It states what you receive (for example a STEP file, a drawing, a deviation check), what we assume, and what we still need to confirm. We quote per job and do not publish a price list.
 4. **You decide.** Nothing starts until you agree. Fits and tolerances are agreed with you per part.
 
@@ -65,7 +65,7 @@ Send the file as exported from your scanner, with the units, and do not reduce i
 Please make sure you own the design or are allowed to make the part before you send it. We rebuild parts for customers who own them or may reproduce them, and we may ask you to confirm this. If the part or machine is confidential, say so in your first message and we will agree how it is handled before you send more.
 
 ### Part of a wider service
-This is the first step of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=blog-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=blog-re), with on-site scanning in India and the UAE, and our service areas include Chennai, Coimbatore and Dubai.
+This is the first step of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=blog-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=blog-re), with on-site scanning in India and the UAE, and our service areas include Chennai, Coimbatore and Dubai. If your machine is stopped because a part is not available, read [spare part not available and the OEM is not responding](/blog/spare-part-not-available-oem-not-responding?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=blog-s70).
 
 **Have the photos? Send them with the size, material and use for a quote.** [Send the photos](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s93&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
 

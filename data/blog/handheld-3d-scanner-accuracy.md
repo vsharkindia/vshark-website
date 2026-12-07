@@ -100,4 +100,4 @@ Not for every job. A handheld scan suits castings, mouldings, sheet metal and fr
 Ask for proof. We compare the scan with the nominal CAD, show the deviation as a colour map with statistics, and check known features against calipers, gauges or CMM values where they exist.
 
 **Do you offer handheld 3D scanning in the UAE?**
-Yes, as a service area. VShark Solutions is based in Coimbatore, India. Send the part size and tolerance through the [contact page](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=cta) and we will say what is achievable. Quote on request.
+Yes, as a service area. VShark Solutions is based in Coimbatore, India. Send the part size and tolerance through the contact page and we will say what is achievable. Quote on request.

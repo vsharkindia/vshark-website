@@ -51,10 +51,10 @@ wa_link = lambda msg=None: f'https://wa.me/{C["whatsapp"]}?text={quote(WA_DEFAUL
 
 # ---------------------------------------------------------------- meta (handoff part C)
 META = {
-    '': ('3D Scanning & Reverse Engineering Services | VShark Solutions',
-         '3D scanning, reverse engineering, Scan to BIM, Class A surfacing and 3D inspection services in India and the UAE. India distributor of JINUOSH Vertex scanners.'),
-    '3d-scanning-services-coimbatore.html': ('3D Scanning Services in Coimbatore | VShark Solutions',
-         'On-site 3D scanning in Coimbatore for parts, moulds and castings. STL and editable CAD files, reverse engineering and CMM arm inspection. Get a quote.'),
+    '': ('3D Scanning, Scan to CAD & Reverse Engineering | VShark',
+         'VShark Solutions offers 3D scanning, scan to CAD, reverse engineering and inspection in India and the UAE. Distributor of JINUOSH Vertex scanners. Get a quote.'),
+    '3d-scanning-services-coimbatore.html': ('3D Scanning Services in Coimbatore: On-Site | VShark',
+         'On-site 3D scanning in Coimbatore for parts, moulds and castings. You get STL and editable CAD files. Also reverse engineering and CMM arm inspection.'),
     'products/index.html': ('Vertex 3D Scanners in India | JINUOSH Distributor | VShark',
          'Buy JINUOSH Vertex3D, Vertex3D Pro and Vertex Tracker 3D scanners in India from the India distributor. Compare specs, request a quote or book a demo.'),
     'services/index.html': ('3D Scanning & 3D Design Services | VShark Solutions',
@@ -424,6 +424,7 @@ def quote_checklist():
       <div class="feat-grid">
 {feats}
       </div>
+      <p class="muted"><a href="blog/what-to-send-for-a-quote/">Read the full list: what to send for a quote</a></p>
     </section>'''
 
 def a_an(t):
@@ -1191,6 +1192,12 @@ def llms_txt():
 - [3D scanning cost in India: what decides the quote]({u('3d-scanning-cost-india.html')})
 - [Spare part with no drawing: how we rebuild it]({u('spare-part-no-drawing-reverse-engineering.html')})
 - [CMM inspection services in Coimbatore]({u('cmm-inspection-services.html')})
+- [Drawings for existing machines and plant parts]({u('machine-plant-drawings-from-existing-parts.html')})
+- [CAD model from a sample or broken part]({u('sample-or-broken-part-to-cad-model.html')})
+- [Accessory fitment CAD from a scanned vehicle]({u('accessory-fitment-cad-from-scanned-vehicle.html')})
+- [Wrap and PPF patterns from a 3D scan]({u('wrap-ppf-pattern-from-scan.html')})
+- [Scan to CAD for overseas scanner owners]({u('overseas-scan-to-cad.html')})
+- [3D scanning in southern Tamil Nadu]({u('3d-scanning-southern-tamil-nadu.html')})
 
 ## Social
 
@@ -1360,7 +1367,7 @@ def blog_href(u, P):
         return P + 'index.html'
     if path.startswith(('services/', 'industries/')) and not path.endswith('.html'):
         return P + path + '.html' + q
-    if path in ('contact', 'about', 'privacy-policy', '3d-scanning-services-coimbatore', 'vertex-tracker', 'jinuosh-vertex-3d-scanner-india', 'best-3d-scanning-service-coimbatore', 'jinuosh-vertex-vs-creaform-shining-3d-gom', 'reverse-engineering-services-india', '3d-scanning-services-india', 'spare-part-no-drawing-reverse-engineering', 'cmm-inspection-services', 'reverse-engineering-services-tamil-nadu', 'automotive-reverse-engineering-india', 'mould-die-3d-scanning-india', 'casting-foundry-3d-scanning-india', 'industrial-machinery-spare-parts-3d-scanning-india', '3d-printing-from-scan-india', '3d-scanning-cost-india', 'reverse-engineering-coimbatore', '3d-scanning-services-pune', '3d-scanning-services-chennai', '3d-scanning-services-hyderabad', '3d-scanning-services-bengaluru', '3d-scanning-services-uae', 'machine-plant-drawings-from-existing-parts', 'sample-or-broken-part-to-cad-model', 'accessory-fitment-cad-from-scanned-vehicle', 'wrap-ppf-pattern-from-scan', 'overseas-scan-to-cad'):
+    if path in ('contact', 'about', 'privacy-policy', '3d-scanning-services-coimbatore', 'vertex-tracker', 'jinuosh-vertex-3d-scanner-india', 'best-3d-scanning-service-coimbatore', 'jinuosh-vertex-vs-creaform-shining-3d-gom', 'reverse-engineering-services-india', '3d-scanning-services-india', 'spare-part-no-drawing-reverse-engineering', 'cmm-inspection-services', 'reverse-engineering-services-tamil-nadu', 'automotive-reverse-engineering-india', 'mould-die-3d-scanning-india', 'casting-foundry-3d-scanning-india', 'industrial-machinery-spare-parts-3d-scanning-india', '3d-printing-from-scan-india', '3d-scanning-cost-india', 'reverse-engineering-coimbatore', '3d-scanning-services-pune', '3d-scanning-services-chennai', '3d-scanning-services-hyderabad', '3d-scanning-services-bengaluru', '3d-scanning-services-uae', 'machine-plant-drawings-from-existing-parts', 'sample-or-broken-part-to-cad-model', 'accessory-fitment-cad-from-scanned-vehicle', 'wrap-ppf-pattern-from-scan', 'overseas-scan-to-cad', '3d-scanning-southern-tamil-nadu'):
         return P + path + '.html' + q
     if path in ('products', 'portfolio', 'services', 'industries', 'blog') or path.startswith('blog/'):
         return P + path + '/' + q

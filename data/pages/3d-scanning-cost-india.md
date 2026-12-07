@@ -1,7 +1,7 @@
 ---
 rel: 3d-scanning-cost-india.html
-title_tag: 3D Scanning Cost in India: What Decides Your Quote
-description: What drives 3D scanning cost in India and Coimbatore: part size, accuracy, surface, output and location. Send a photo for a written quote.
+title_tag: 3D Scanning Cost in India: What Sets the Price | VShark
+description: 3D scanning cost in India depends on part size, accuracy, surface finish, file type and delivery location. Send a photo of your part for a written quote.
 h1: <em>3D Scanning Cost</em> in India: What Decides the Quote
 tag: ( Guide ) — 3D scanning cost
 lead: The cost of 3D scanning in India depends on the size and complexity of the part, the accuracy you need, the surface, the output you want (mesh, CAD model or inspection report), how many parts there are, and whether we work at our Coimbatore facility or at your site. VShark Solutions Pvt Ltd quotes each job in writing and does not publish a price list, because no two parts are alike. Send a photo and a short description and we reply with a written quote.
