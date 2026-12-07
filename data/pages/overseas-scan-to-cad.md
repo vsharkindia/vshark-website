@@ -78,7 +78,7 @@ Fair question. This is what you can expect.
 
 *Car boot lid scan with a rear spoiler designed on it in CAD.*
 
-![Tube chassis 3D scan in teal overlaid with the CAD tube model in grey](img/services/tube-chassis-scan-vs-cad.webp)
+![Grey 3D scan of a tubular roll cage and chassis frame laid over its CAD model, shown in red, to compare the two](img/services/tube-chassis-grey-scan-over-cad-model.webp)
 
 *Tube chassis scan checked against the CAD tube model.*
 

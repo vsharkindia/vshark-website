@@ -74,7 +74,7 @@ ad_landing: true
 
 Fits and tolerances are agreed with you per job. We quote per job and do not publish a price list. For a flat pattern of vinyl or wrap film from a panel, see our [wrap and PPF pattern page](/wrap-ppf-pattern-from-scan). The same rebuild method for worn or missing parts is on our [drawings from existing parts page](/machine-plant-drawings-from-existing-parts).
 
-![Tube chassis scan compared with its CAD model using a deviation check](img/services/tube-chassis-scan-vs-cad.webp)
+![Grey 3D scan of a tubular roll cage and chassis frame laid over its CAD model, shown in red, to compare the two](img/services/tube-chassis-grey-scan-over-cad-model.webp)
 
 ### What we can and cannot do
 **We can:**

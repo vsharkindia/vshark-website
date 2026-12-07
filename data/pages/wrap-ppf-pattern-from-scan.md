@@ -60,7 +60,7 @@ ad_landing: true
 - Any seam rules you follow, such as no seams on a flat visible face.
 - How many vehicles of this model you expect to wrap, so we can set the patterns up for repeat use.
 
-![Wheel arch panel scanned in 3D and rebuilt as a surface model, the base for an unrolled flat pattern](img/services/arch-panel-scan-surface-model.webp)
+![3D scan of a car bonnet shown as a grey surface, the kind of body panel a flat film pattern is unrolled from](img/services/car-bonnet-grey-3d-scan-for-wrap-pattern.webp)
 
 ### What you receive
 | Deliverable | What it is for |
