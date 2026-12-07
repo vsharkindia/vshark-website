@@ -61,7 +61,7 @@ ad_landing: true
 - Any parts that must keep clear: sensors, cameras, lamps, tow points, hinges, bonnet and boot movement.
 - How many parts you plan to make, and whether other variants follow.
 
-![Rear spoiler designed in CAD, shown in green on a grey 3D scan of the car's boot lid, so the part is checked against the real body](img/services/rear-spoiler-design-on-grey-3d-scan.webp)
+![Rear spoiler designed in CAD, shown in green on a grey 3D scan of the car's boot lid, to check the part against the body](img/services/rear-spoiler-design-on-grey-3d-scan.webp)
 
 ### What you receive
 | Deliverable | What it is for |
