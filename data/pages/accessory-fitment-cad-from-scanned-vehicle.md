@@ -5,8 +5,8 @@ description: Accessory or body kit not fitting? We scan your vehicle and give bo
 h1: Accessory or Body Kit Not Fitting? <em>Get Body and Mount-Point CAD From a Scan of the Actual Vehicle</em>
 tag: ( Service ) — accessory fitment CAD
 lead: If you make bumpers, racks, body kits, roll cages or bike accessories and your first part never lines up, design it against the real vehicle. We scan the car or bike, or the zone you are working on, and give you CAD of the body surfaces and mount points. We then check your brackets, cut-outs and sensor clearances against the scan with a deviation check, so you find clashes on screen, not on the car. We do the scanning and CAD work in India and the UAE.
-image: img/portfolio/car-body-in-white-scan.webp
-image_alt: 3D scan of a car body in white, the base for designing accessory mount points against the real vehicle
+image: img/services/grey-3d-scan-of-car-body-in-white-for-accessory-design.webp
+image_alt: Grey 3D scan of a car body in white, the base for designing accessory mount points against the real vehicle
 crumb_label: 3D scanning services
 crumb_href: 3d-scanning-services-india.html
 active: services

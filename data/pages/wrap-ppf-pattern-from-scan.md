@@ -5,8 +5,8 @@ description: No wrap or PPF pattern for your car, bike or trim? We scan the pane
 h1: No Wrap or PPF Pattern for Your Model? <em>Get 2D Flat Patterns From a 3D Scan of the Panel</em>
 tag: ( Service ) — wrap and PPF patterns
 lead: If your plotter software has no pattern for a car, a bike or an interior trim, you do not have to template by hand on the vehicle. We scan the panel, unroll the scanned surface into a flat 2D pattern, and give you the files to cut. The patterns mark where the surface is too curved to lie flat, so you know where a relief cut or a stretch is needed before you waste film. We do the scanning and the pattern work in India and the UAE. Your shop cuts and fits the film.
-image: img/portfolio/dashboard-scan.webp
-image_alt: 3D scan of a car dashboard, the kind of curved interior surface a flat wrap pattern is unrolled from
+image: img/services/grey-3d-scan-of-car-dashboard-for-wrap-pattern.webp
+image_alt: Grey 3D scan of a car dashboard, the kind of curved interior surface a flat wrap pattern is unrolled from
 crumb_label: 3D scanning services
 crumb_href: 3d-scanning-services-india.html
 active: services
