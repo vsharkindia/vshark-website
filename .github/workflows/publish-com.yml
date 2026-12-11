@@ -44,7 +44,8 @@ jobs:
           python-version: '3.12'
 
       - name: Install build packages (pinned by checksum)
-        run: python -m pip install --require-hashes --only-binary=:all: --no-deps -r build/requirements-ci.txt
+        run: |
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r build/requirements-ci.txt
 
       - name: Build the site (dated posts appear from their date)
         run: python3 build/build.py
