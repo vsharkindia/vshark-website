@@ -6,7 +6,8 @@ Never deletes anything on the server. Images/CSS/JS go first, then pages, then s
 never links to a file that is not there yet. The server drops the connection every ~150 files: reconnect and go on.
 
 Environment: FTP_HOST, FTP_USER, FTP_PASSWORD (GitHub secrets, entered by the owner)
-             FULL=1      upload every file (first run, or to repair the live site)
+             FULL=1      first run / big release: no upload record needed and no size limit. A run that was cut off
+                         resumes where it stopped, because the record is saved every 25 files.
              MAX_FILES   refuse a scheduled upload bigger than this (default 150); FULL ignores it
 Writes the uploaded paths to uploaded.txt for the live check.
 """
@@ -74,7 +75,7 @@ def retry(action):
         except (ftplib.error_temp, ftplib.error_reply, EOFError, OSError, ssl.SSLError) as e:
             if attempt == 4:
                 raise
-            print(f'  connection dropped ({e}); reconnecting')
+            print(f'  connection dropped ({e}); reconnecting', flush=True)
             time.sleep(3 * (attempt + 1))
             try:
                 ftp.close()
@@ -95,18 +96,18 @@ def read_remote_manifest():
 local = local_files()
 remote = read_remote_manifest()
 if remote is None and not FULL:
-    fail('No upload record on the server yet: run the workflow once by hand with "Upload every file" ticked.')
+    fail('No upload record on the server yet: run the workflow by hand with "First run or big release" ticked.')
 remote = remote or {}
-todo = sorted((p for p, h in local.items() if FULL or remote.get(p) != h), key=lambda p: (order(p), p))
+todo = sorted((p for p, h in local.items() if remote.get(p) != h), key=lambda p: (order(p), p))
 
-print(f'{len(local)} files built, {len(todo)} to upload' + (' (full upload)' if FULL else ''))
+print(f'{len(local)} files built, {len(todo)} to upload' + (' (first run / no size limit)' if FULL else ''), flush=True)
 if not todo:
     print('Nothing changed: live site already up to date.')
     open('uploaded.txt', 'w').close()
     sys.exit(0)
 if len(todo) > MAX_FILES and not FULL:
     fail(f'{len(todo)} files changed, more than the {MAX_FILES} allowed for an automatic upload. '
-         'Check the change, then run the workflow by hand with "Upload every file" ticked.')
+         'Check the change, then run the workflow by hand with "First run or big release" ticked.')
 
 made = set()
 
@@ -123,6 +124,13 @@ def ensure_dir(path):
             made.add(d)
 
 
+def save_record():
+    # What is live now (entries for files no longer built stay: nothing is deleted on the server)
+    data = json.dumps(remote, indent=0, sort_keys=True).encode('utf-8')
+    retry(lambda: ftp.storbinary('STOR ' + MANIFEST, io.BytesIO(data)))
+
+
+start = time.time()
 for n, p in enumerate(todo, 1):
     def up(p=p):
         ensure_dir(p)
@@ -131,11 +139,8 @@ for n, p in enumerate(todo, 1):
     retry(up)
     remote[p] = local[p]
     if n % 25 == 0 or n == len(todo):
-        print(f'  uploaded {n}/{len(todo)}')
-
-# Record what is live now (entries for files no longer built stay: nothing is deleted on the server)
-data = json.dumps(remote, indent=0, sort_keys=True).encode('utf-8')
-retry(lambda: ftp.storbinary('STOR ' + MANIFEST, io.BytesIO(data)))
+        save_record()                         # a run that is cut off resumes from here
+        print(f'  uploaded {n}/{len(todo)} ({time.time() - start:.0f} s)', flush=True)
 try:
     ftp.quit()
 except Exception:

@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       full:
-        description: 'Upload every file (first run, or to repair the live site)'
+        description: 'First run or big release: no upload record needed, no 150-file limit'
         type: boolean
         default: false
 
@@ -29,10 +29,11 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     environment: live-com
     env:
       TZ: Asia/Kolkata                # the post date is the date in India
+      PYTHONUNBUFFERED: '1'           # show upload progress in the log as it happens
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683   # v4.2.2
         with:
