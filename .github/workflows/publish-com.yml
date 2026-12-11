@@ -1,0 +1,90 @@
+# Publishes the live www.vsharksolutions.com every morning, so blog posts dated in data/blog/dates.json go live on
+# their date without a manual release. Also has a "Run workflow" button (Actions -> Publish to vsharksolutions.com).
+#
+# - Builds exactly like a manual release: build.py, check_links.py, publish.py --target apache (form -> .org handler).
+# - Uploads nothing if the build or link check fails, or if the security headers / form settings look wrong.
+# - Uploads only files that changed since the last upload (build/ftp_publish.py); never deletes anything on the server.
+# - FTP host/user/password are secrets of the GitHub environment "live-com", which only the main branch may use
+#   (main is protected: changes need a reviewed PR). The owner enters them; they are never in the repository.
+# - A failed run sends GitHub's "Run failed" email to the owner.
+name: Publish to vsharksolutions.com
+
+on:
+  schedule:
+    - cron: '30 1 * * *'          # 07:00 IST every day
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'Upload every file (first run, or to repair the live site)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-com
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: live-com
+    env:
+      TZ: Asia/Kolkata                # the post date is the date in India
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683   # v4.2.2
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Build the site (dated posts appear from their date)
+        run: python3 build/build.py
+
+      - name: Check links (stops here on any broken link)
+        run: python3 build/check_links.py
+
+      - name: Make the public copy for the live server
+        run: python3 build/publish.py --target apache --form-action https://vsharksolutions.org/send-enquiry.php
+
+      - name: Safety checks before upload
+        run: |
+          set -e
+          grep -q "Content-Security-Policy \"default-src 'self'" dist/.htaccess || { echo "::error::Security headers missing from .htaccess"; exit 1; }
+          grep -q 'includeSubDomains' dist/.htaccess || { echo "::error::HSTS includeSubDomains missing"; exit 1; }
+          grep -q 'action="https://vsharksolutions.org/send-enquiry.php"' dist/contact.html || { echo "::error::Contact form does not post to the .org handler"; exit 1; }
+          grep -q 'name="form_ms"' dist/contact.html || { echo "::error::Contact form time check missing"; exit 1; }
+          for p in DEPLOY.md build data netlify.toml enquiry-config.php enquiry-config.sample.php send-enquiry.php .github; do
+            [ ! -e "dist/$p" ] || { echo "::error::Internal file dist/$p would be uploaded"; exit 1; }
+          done
+          if grep -rhoE '<script[^>]*>[^<]|<style|<[a-z][^>]* style="|<[a-z][^>]* on(click|load|error|submit|change|mouseover)=|href="javascript:' --include='*.html' dist | grep -v 'application/ld+json' | grep -q .; then
+            echo "::error::Inline script/style found: it would break the Content-Security-Policy"; exit 1
+          fi
+          echo "All safety checks passed."
+
+      - name: Upload changed files
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FULL: ${{ inputs.full && '1' || '' }}
+        run: python3 build/ftp_publish.py
+
+      - name: Check the live site
+        run: |
+          set -e
+          sleep 5
+          code=$(curl -s -o /dev/null -w '%{http_code}' https://www.vsharksolutions.com/)
+          [ "$code" = 200 ] || { echo "::error::Home page answers $code"; exit 1; }
+          curl -sI https://www.vsharksolutions.com/ | grep -qi "^content-security-policy: default-src 'self'" || { echo "::error::Live CSP header missing"; exit 1; }
+          code=$(curl -s -o /dev/null -w '%{http_code}' https://www.vsharksolutions.com/.publish-manifest.yml)
+          [ "$code" = 403 ] || [ "$code" = 404 ] || { echo "::error::Upload record is publicly readable ($code)"; exit 1; }
+          bad=0
+          while read -r p; do
+            case "$p" in 404.html) continue ;; *.html) ;; *) continue ;; esac
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://www.vsharksolutions.com/$p")
+            echo "$code /$p"
+            [ "$code" = 200 ] || bad=1
+          done < uploaded.txt
+          [ "$bad" = 0 ] || { echo "::error::Some uploaded pages do not open"; exit 1; }
