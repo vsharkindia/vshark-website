@@ -4,7 +4,7 @@ title_tag: Spare Part With No Drawing? How We Rebuild It | VShark
 description: No drawing for a worn or obsolete spare part? We 3D scan it, rebuild an editable STEP CAD model and check it against the scan. Send a photo for a quote.
 h1: Spare Part With No Drawing: <em>How We Rebuild It</em>
 tag: ( Guide ) — reverse engineering spare parts
-lead: Spare part not available, no drawing, and the supplier is not responding? You can still get the part made. At VShark Solutions Pvt Ltd, we measure and 3D scan your sample part, rebuild it as an editable STEP CAD model, agree the fit and tolerance with you, and check the finished model against the scan. You get a drawing or CAD that any workshop can machine, cast or 3D print from. Send a photo of the part for a written quote.
+lead: Spare part not available, no drawing, and the supplier is not responding? You can still get the part made. At VShark Solutions Pvt Ltd, Coimbatore, we measure and 3D scan your sample part, rebuild it as an editable STEP CAD model, agree the fit and tolerance with you, and check the finished model against the scan. You get a drawing or CAD that any workshop can machine, cast or 3D print from. Send a photo of the part for a written quote.
 image: img/portfolio/pump-volute-scan.webp
 image_alt: 3D scan mesh of a pump volute casing, captured to rebuild a part with no drawing
 crumb_label: Reverse engineering
