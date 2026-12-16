@@ -1,9 +1,12 @@
 # Uploads the public website to VShark's own Hostinger over SFTP (see SELF-HOSTING.md).
 # - Builds the clean copy first (python build/publish.py --target apache): no source data, notes or scripts.
-# - Run by hand: Actions -> "Deploy to Hostinger" -> Run workflow (pick the branch to deploy).
+# - Run by hand: Actions -> "Deploy to Hostinger" -> Run workflow (main only, see below).
 # - Automatic deploys on every push to main start only once the repository variable AUTO_DEPLOY is "true".
 # - Files are uploaded and overwritten; nothing on the server is deleted (the form's secret config lives
 #   outside the web folder and is never touched).
+# - The DEPLOY_* secrets live in the GitHub environment "live-org", which only the protected main branch may use:
+#   .org runs the live contact-form handler and the SSH key reaches that Hostinger account, so a collaborator's
+#   branch must not be able to read it. Test branches on the Netlify deploy preview instead.
 name: Deploy to Hostinger
 
 on:
@@ -11,14 +14,20 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
 concurrency: deploy-hostinger
 
 jobs:
   deploy:
     if: github.event_name == 'workflow_dispatch' || vars.AUTO_DEPLOY == 'true'
     runs-on: ubuntu-latest
+    environment: live-org
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683   # v4.2.2
+        with:
+          persist-credentials: false
 
       - name: Check deployment settings
         env:
