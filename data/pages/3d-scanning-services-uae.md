@@ -11,7 +11,7 @@ crumb_label: 3D scanning
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
-cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve the UAE, Coimbatore, Tamil Nadu and the rest of India.
+cta_text: Send photos, size, material and purpose of your part and we will quote the job in writing. We serve the UAE, Coimbatore, Tamil Nadu and the rest of India.
 cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in the UAE for:
 service_ld: 3D scanning and reverse engineering for the UAE

@@ -11,7 +11,7 @@ crumb_label: 3D scanning services
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send your scan or a photo of your part.
-cta_text: Tell us what the part is for and which features must be exact, and we reply with what is needed and a written quote. We work from India and the UAE and serve overseas customers remotely.
+cta_text: Send your scan, or photos, size, material and purpose of your part. Tell us which features must be exact, and we reply with what is needed and a written quote. We work from India and the UAE and serve overseas customers remotely.
 cta_href: contact.html
 wa_msg: Hi VShark, I have a 3D scan and need CAD: 
 service_ld: Scan to CAD for 3D scanner owners

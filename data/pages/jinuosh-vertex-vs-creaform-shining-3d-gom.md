@@ -10,6 +10,7 @@ image_alt: JINUOSH Vertex3D series banner render of the handheld blue-laser 3D s
 product: vertex3d
 cta_href: contact.html?product=vertex3d
 reviewed: 2026-11-08
+cta_text: Send photos, size, material and purpose of the parts you want to scan and we will recommend a Vertex model. Ask us for a free demo or a free sample scan.
 ---
 
 *Disclosure: VShark distributes JINUOSH scanners and benefits if you buy one. We do not quote other makers' specifications here; please read those on each maker's own datasheet.*

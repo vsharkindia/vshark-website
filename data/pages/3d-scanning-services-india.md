@@ -11,7 +11,7 @@ crumb_label: Services
 crumb_href: services/index.html
 active: services
 cta_title: Send us your part.
-cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
+cta_text: Send photos, size, material and purpose of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
 cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in India for: 
 service_ld: 3D scanning services in India

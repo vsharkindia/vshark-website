@@ -8,6 +8,7 @@ lead: VShark Solutions Pvt Ltd is the India distributor of JINUOSH Vertex 3D sca
 image: img/products/jinuosh-vertex3d-series-banner-render.webp
 image_alt: Vertex3D series banner render of the handheld scanner in a light-box room
 product: vertex3d
+cta_text: Send photos, size, material and purpose of the parts you want to scan and we will recommend a Vertex model. Ask us for a free demo or a free sample scan.
 ---
 
 ### Which Vertex scanner do you need?

@@ -400,11 +400,22 @@ def page_hero(P, crumb_items, tag, title_html, lead, image=None, side='', alt=''
       {img}
     </section>'''
 
-def cta(P, title='Have a part, a building or an idea?', text='Tell us what you need — we usually reply within one working day.', msg=WA_DEFAULT):
+QUOTE_LINK = '<a href="{P}blog/what-to-send-for-a-quote/">what to send for a quote</a>'
+
+def quote_line(P, kind='service'):
+    """One-line quote ask under a closing block: Contact + the what-to-send list (S130)."""
+    link = QUOTE_LINK.format(P=P)
+    if kind == 'landing':
+        text = f'Not sure what to include? Read {link}.'
+    else:
+        text = f'Send photos, size, material and purpose. <a href="{P}contact.html">Request a quote</a> or read {link}.'
+    return f'\n        <p>{text}</p>'
+
+def cta(P, title='Have a part, a building or an idea?', text='Tell us what you need — we usually reply within one working day.', msg=WA_DEFAULT, kind='service'):
     return f'''    <section class="cta-band">
       <div class="cta-band__inner">
         <h2 class="h2">{title}</h2>
-        <p>{E(text)}</p>
+        <p>{E(text)}</p>{quote_line(P, kind) if kind else ''}
         <div class="cta-band__actions">
           <a class="btn btn--light magnetic" href="{P}contact.html"><span>Send an enquiry</span>{A}</a>
           <a class="btn btn--outline-light magnetic" href="{wa_link(msg)}" target="_blank" rel="noopener">{ICON['wa']}<span>WhatsApp us</span></a>
@@ -766,7 +777,7 @@ def products_page():
 {video_section(videos_for('products'), 'The scanners <em>in action.</em>')}
 {faq_section(D.get('productFaq', []), 'Buying a scanner: <em>FAQ.</em>')}
 {chr(10).join(dialogs)}
-{cta(P, 'Not sure which scanner fits?', 'Send us your parts and use case — we will recommend a model and can arrange a live demo.', 'Hi VShark, please help me choose a 3D scanner.')}'''
+{cta(P, 'Not sure which scanner fits?', 'Send photos, size, material and purpose of the parts you want to scan. We will recommend a model and can arrange a live demo.', 'Hi VShark, please help me choose a 3D scanner.', kind='landing')}'''
     return page(P, 'products/index.html', 'products', body, ('js/products.js',),
                 wa_msg='Hi VShark, I would like a quote or demo for a 3D scanner.',
                 view=('Vertex 3D scanners', 'Product'))
@@ -904,7 +915,7 @@ def about_page():
       <div class="sec-head"><div><span class="tag mono">Where we are</span><h2 class="h2" data-reveal>Based in <em>Coimbatore.</em></h2></div></div>
       <div class="aloc" data-reveal>{offices}{phones}<a class="ccard" href="mailto:{C['email']}">{ICON['mail']}<span><small class="mono">Email</small>{C['email']}</span></a></div>
     </section>
-{cta(P, 'Have a part, a building or an idea?', 'Send us photos or drawings for a free quote — we usually reply within one working day.')}"""
+{cta(P, 'Have a part, a building or an idea?', 'Send photos, size, material and purpose for a free quote. We usually reply within one working day.', kind='landing')}"""
     return page(P, 'about.html', 'about', body)
 
 def privacy_page():
@@ -1092,7 +1103,7 @@ def coimbatore_page():
     </section>
     <script type="application/ld+json">{svc_ld}</script>
 {quote_checklist()}
-{cta(P, msg="Hi VShark, I need 3D scanning in Coimbatore for: ")}"""
+{cta(P, msg="Hi VShark, I need 3D scanning in Coimbatore for: ", kind=None)}"""
     return page(P, '3d-scanning-services-coimbatore.html', 'services', body, wa_msg="Hi VShark, I need 3D scanning in Coimbatore for: ",
                 view=('3D Scanning Services in Coimbatore', 'Service'), ad_landing=True)
 
@@ -1631,6 +1642,8 @@ def build_product_pages():
         faqs = [(q.strip(), re.sub(r'\s+', ' ', a.strip())) for q, a in re.findall(r'\*\*(.+?)\*\*\n(.+?)(?=\n\n\*\*|\Z)', faq_txt.strip(), re.S)]
         hero = page_hero(P, [(m.get('crumb_label', 'Products'), P + m.get('crumb_href', 'products/index.html')), (re.sub('<[^>]+>', '', m['h1']), None)], m['tag'], m['h1'], E(m['lead']), m['image'], alt=m['image_alt'])
         ad_landing = m.get('ad_landing', '').strip() == 'true'
+        has_link = ad_landing or 'blog/what-to-send-for-a-quote' in body
+        extra = '' if has_link else quote_line(P, 'landing')
         html_page = f'''{hero}
     <article class="section blk">
       <div class="prose prose--post">
@@ -1641,7 +1654,7 @@ def build_product_pages():
 {quote_checklist() + chr(10) if ad_landing else ''}    <section class="cta-band">
       <div class="cta-band__inner">
         <h2 class="h2">{m.get('cta_title', 'See it scan your part.')}</h2>
-        <p>{E(m['cta_text']) if 'cta_text' in m else 'Request a quote, a free demo or a free sample scan. Send a photo of your part on WhatsApp.'}</p>
+        <p>{E(m['cta_text']) if 'cta_text' in m else 'Request a quote, a free demo or a free sample scan. Send a photo of your part on WhatsApp.'}</p>{extra}
         <div class="cta-band__actions">
           <a class="btn btn--light magnetic" href="{P}{html.escape(m['cta_href']) if 'cta_href' in m else 'contact.html?product=' + m['product']}"><span>Request a quote</span>{A}</a>
           <a class="btn btn--outline-light magnetic" href="{wa_link(m['wa_msg'] if 'wa_msg' in m else WA_DEFAULT)}" target="_blank" rel="noopener">{ICON['wa']}<span>WhatsApp us</span></a>

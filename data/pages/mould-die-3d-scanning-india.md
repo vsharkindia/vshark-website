@@ -11,7 +11,7 @@ crumb_label: Reverse engineering
 crumb_href: reverse-engineering-services-india.html
 active: services
 cta_title: Send us your tool.
-cta_text: Send a photo and a short description of your tool or part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
+cta_text: Send photos, size, material and purpose of your tool or part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
 cta_href: contact.html
 wa_msg: Hi VShark, I need mould or die 3D scanning or reverse engineering for:
 service_ld: Mould and die 3D scanning and reverse engineering
