@@ -69,6 +69,7 @@
 ## Blog
 
 - [All articles](https://www.vsharksolutions.com/blog/)
+- [Old Car Spare Part Not Available? How a Grille or AC Vent Is Remade Without a Drawing](https://www.vsharksolutions.com/blog/old-car-spare-part-no-drawing/): Old or imported car part not available and no drawing? See how a grille or AC vent is 3D scanned, rebuilt as CAD and made again. India and the UAE.
 - [STL Is Not CAD: The Scan-to-CAD Brief Checklist](https://www.vsharksolutions.com/blog/stl-is-not-cad-brief-checklist/): Brief a scan-to-CAD job in ten lines: scan format, datums, tolerances, mating parts, deliverables, NDA. What to send so the STEP is right first time.
 - [Do You Do NDT or Crack Detection? What 3D Inspection Can and Cannot Find](https://www.vsharksolutions.com/blog/ndt-vs-3d-inspection-crack-detection/): Do you do NDT or crack detection? 3D scanning and CMM check shape and size, not internal cracks. See what each method finds and when you need NDT.
 - [What Do I Send for a Quote? Photos, Size, Material and Purpose](https://www.vsharksolutions.com/blog/what-to-send-for-a-quote/): Want a quote for 3D scanning or reverse engineering? Send photos of every side, the size, material, use and quantity. Here is the short list.
