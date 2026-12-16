@@ -58,6 +58,8 @@ Have a scan and need CAD? Send the brief above. [Get a quote](/contact?service=r
 
 VShark Solutions is a distributor of JINUOSH.
 
+Teams outside India can see how we run these jobs on our [overseas scan to CAD](/overseas-scan-to-cad) page.
+
 ### FAQ
 
 **Is an STL file CAD?**

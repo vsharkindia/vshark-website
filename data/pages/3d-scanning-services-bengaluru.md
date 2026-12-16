@@ -46,6 +46,7 @@ The report lists a deviation colour map, dimensions and GD&T callouts for the fe
 ### Related pages
 - [3D scanning services in India](/3d-scanning-services-india)
 - [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore)
+- [Reverse engineering for Bengaluru](/reverse-engineering-services-india#bengaluru)
 - [CMM arm inspection](/cmm-inspection-services)
 - [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection)
 - [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india)

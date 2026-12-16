@@ -4,7 +4,7 @@ title_tag: JINUOSH Vertex vs Creaform, Shining 3D, GOM: How to Compare
 description: Comparing JINUOSH Vertex 3D scanners with Creaform, Shining 3D or GOM? See Vertex specs, 8 questions to ask every maker and how to test on your part.
 h1: JINUOSH Vertex vs Creaform, Shining 3D and GOM: Which Fits <em>Your Part</em>?
 tag: ( Products ) — Scanner comparison guide
-lead: JINUOSH Vertex scanners are handheld and tracker-based blue-laser 3D scanners with accuracy up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). VShark Solutions Pvt Ltd is the India distributor of JINUOSH. This page gives the verified Vertex specifications and the questions to ask any maker, so you can compare Vertex with Creaform, Shining 3D or GOM on your own part and your own budget.
+lead: JINUOSH Vertex scanners are handheld and tracker-based blue-laser 3D scanners with accuracy up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). VShark Solutions Pvt Ltd is a Distributor of JINUOSH. This page gives the verified Vertex specifications and the questions to ask any maker, so you can compare Vertex with Creaform, Shining 3D or GOM on your own part and your own budget.
 image: img/products/jinuosh-vertex3d-series-banner-render.webp
 image_alt: JINUOSH Vertex3D series banner render of the handheld blue-laser 3D scanner
 product: vertex3d
@@ -98,7 +98,7 @@ If you are shortlisting scanners, Vertex is one option to include. We suggest yo
 Compare them on the same questions: accuracy and how it is measured, scanning field, speed, software licence, support and total cost. Vertex3D and Vertex3D Pro are rated up to 0.020 mm and Vertex Tracker up to 0.025 mm by JINUOSH. Read other makers' figures on their own datasheets, and test every scanner on your own part.
 
 **Is there an alternative to Creaform or Shining 3D scanners in India?**
-JINUOSH Vertex 3D scanners are one option. VShark Solutions Pvt Ltd is the India distributor and offers a free demo and sample scan so you can compare results on your own part.
+JINUOSH Vertex 3D scanners are one option. VShark Solutions Pvt Ltd is a Distributor of JINUOSH and offers a free demo and sample scan so you can compare results on your own part.
 
 **What is the accuracy of the JINUOSH Vertex scanners?**
 Vertex3D and Vertex3D Pro: up to 0.020 mm. Vertex Tracker: up to 0.025 mm (JINUOSH specification).
@@ -110,4 +110,4 @@ Vertex3D and Pro are handheld blue-laser scanners with a 650 x 550 mm scanning f
 Yes. Installation at your site by our engineers, hands-on training at delivery and a 12-month warranty (standard terms) are included, in India and the UAE.
 
 **Who distributes JINUOSH scanners in India?**
-VShark Solutions Pvt Ltd, Coimbatore, is the India distributor of JINUOSH Vertex 3D scanners.
+VShark Solutions Pvt Ltd, Coimbatore, is a Distributor of JINUOSH Vertex 3D scanners.

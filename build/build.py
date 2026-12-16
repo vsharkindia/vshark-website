@@ -56,7 +56,7 @@ META = {
     '3d-scanning-services-coimbatore.html': ('3D Scanning Services in Coimbatore: On-Site | VShark',
          'On-site 3D scanning in Coimbatore for parts, moulds and castings. You get STL and editable CAD files. Also reverse engineering and CMM arm inspection.'),
     'products/index.html': ('Vertex 3D Scanners in India | JINUOSH Distributor | VShark',
-         'Buy JINUOSH Vertex3D, Vertex3D Pro and Vertex Tracker 3D scanners in India from the India distributor. Compare specs, request a quote or book a demo.'),
+         'Buy Vertex3D, Vertex3D Pro and Vertex Tracker 3D scanners in India from a Distributor of JINUOSH. Compare specs, request a quote or book a demo.'),
     'services/index.html': ('3D Scanning & 3D Design Services | VShark Solutions',
          '3D scanning, reverse engineering, Scan to BIM, Class A surfacing, digital metrology, 3D printing and product rendering for India, the UAE and worldwide.'),
     'services/3d-scanning.html': ('3D Scanning Services in India & UAE | VShark Solutions',
@@ -298,6 +298,8 @@ def footer(P, msg=WA_DEFAULT, direct_call=False):
       <div class="footer__col">
         <span class="mono muted">Services</span>
         {svc_links}
+        <span class="mono muted">Locations</span>
+        <a href="{P}3d-scanning-services-hyderabad.html">Hyderabad</a><a href="{P}3d-scanning-services-chennai.html">Chennai</a><a href="{P}3d-scanning-services-bengaluru.html">Bengaluru</a><a href="{P}3d-scanning-services-pune.html">Pune</a><a href="{P}3d-scanning-cost-india.html">3D scanning cost in India</a>
       </div>
       <div class="footer__contact">
         <span class="mono muted">Contact</span>
@@ -532,7 +534,7 @@ LIGHTBOX = '''    <div class="lb" id="lb" aria-hidden="true" role="dialog" aria-
     </div>'''
 
 # TODO(handoff A8): add the JINUOSH logo here once their written letter is received
-DIST_BADGE = '<p class="dist-badge" data-in><span class="mono">India distributor</span>JINUOSH Vertex 3D scanners in India</p>'
+DIST_BADGE = '<p class="dist-badge" data-in><span class="mono">Distributor of JINUOSH</span>JINUOSH Vertex 3D scanners in India</p>'
 
 def prod_tile(P, p, i, href):
     return f'''    <article class="prod" data-reveal>
@@ -886,7 +888,7 @@ def about_page():
         {DIST_BADGE.replace(' data-in', '')}
         <div>
           <h2 class="h2">Scanners we <em>use and sell.</em></h2>
-          <p>We are the India distributor of JINUOSH Vertex 3D scanners in India: the Vertex3D, Vertex3D Pro and Vertex Tracker. We use these scanners every day in our own service work, so our advice comes from real projects, not brochures. Every scanner we supply is installed at the customer's site, with hands-on training for their team, and comes with a 12-month warranty.</p>
+          <p>We are a Distributor of JINUOSH Vertex 3D scanners in India: the Vertex3D, Vertex3D Pro and Vertex Tracker. We use these scanners every day in our own service work, so our advice comes from real projects, not brochures. Every scanner we supply is installed at the customer's site, with hands-on training for their team, and comes with a 12-month warranty.</p>
           <a class="btn btn--ghost" href="products/index.html"><span>See the scanners</span>{A}</a>
         </div>
       </div>
@@ -1032,7 +1034,7 @@ def coimbatore_page():
                          'areaServed': area_served(),
                          'url': SITE_URL + '3d-scanning-services-coimbatore.html'}, ensure_ascii=False).replace('</', '<' + chr(92) + '/')
     body = f"""{page_hero(P, [("Services", "services/index.html"), ("3D scanning in Coimbatore", None)], "( 01 ) — Coimbatore", "3D Scanning Services <em>in Coimbatore.</em>",
-        "VShark Solutions Pvt Ltd offers 3D scanning services in Coimbatore, Tamil Nadu. We scan parts, moulds, castings and tooling at our facility or at your plant, then deliver an STL mesh or an editable STEP CAD model.",
+        "VShark Solutions Pvt Ltd provides 3D scanning services in Coimbatore, at our facility or at your plant. We scan parts, moulds, castings and tooling and deliver an STL mesh or an editable CAD model in STEP, IGES or Parasolid, with CMM arm inspection when you need a dimension check. Send a photo of the part for a written quote.",
         img + '3d-scanning-services-coimbatore-vertex-hero.webp', alt='VShark engineer scanning a car boot floor with a JINUOSH Vertex handheld 3D scanner')}
 
     <section class="section blk">
@@ -1074,8 +1076,9 @@ def coimbatore_page():
         <div class="split__main">
           <span class="tag mono">Reverse engineering, inspection and equipment</span>
           <h2 class="h2" data-reveal>Scan to CAD, <em>inspect, or buy the scanner.</em></h2>
-          <p class="lead-lg" data-reveal>Many buyers need a CAD model of a part that has no drawing. We turn the scan into an editable model so a tool room or foundry can make, repair or improve the part. We also offer CMM arm inspection for dimensional checks against a drawing or CAD model, and we are the India distributor of JINUOSH Vertex 3D scanners.</p>
+          <p class="lead-lg" data-reveal>Many buyers need a CAD model of a part that has no drawing. We turn the scan into an editable model so a tool room or foundry can make, repair or improve the part. We also offer CMM arm inspection for dimensional checks against a drawing or CAD model, and we are a Distributor of JINUOSH Vertex 3D scanners.</p>
           <p data-reveal><a class="sec-head__link" href="services/reverse-engineering.html">Reverse engineering {A}</a> &nbsp; <a class="sec-head__link" href="services/digital-metrology.html">Digital metrology and inspection {A}</a> &nbsp; <a class="sec-head__link" href="products/index.html">JINUOSH Vertex scanners {A}</a></p>
+          <p data-reveal>Need CAD from the part? See <a style="text-decoration:underline" href="reverse-engineering-coimbatore.html">reverse engineering in Coimbatore</a>. We also serve <a style="text-decoration:underline" href="3d-scanning-southern-tamil-nadu.html">southern Tamil Nadu</a>, <a style="text-decoration:underline" href="3d-scanning-services-chennai.html">Chennai</a>, <a style="text-decoration:underline" href="3d-scanning-services-bengaluru.html">Bengaluru</a> and <a style="text-decoration:underline" href="3d-scanning-services-hyderabad.html">Hyderabad</a>.</p>
           <figure class="svc-fig" data-reveal><img src="{img}cmm-arm-scanning-splined-shaft.webp" alt="CMM arm scanning a splined shaft on a granite table" loading="lazy"></figure>
         </div>
         <aside class="split__side" data-reveal>
@@ -1157,7 +1160,7 @@ def llms_txt():
     phones = ' · '.join(f'{p["display"]} ({p["label"]})' for p in C['phones'])
     txt = f'''# VShark Solutions
 
-> VShark Solutions Private Limited is a 3D scanning, reverse engineering and 3D design company based in Coimbatore, Tamil Nadu, India, with on-site scanning in India and the UAE. Since 2019 it has served manufacturers, engineers, builders, jewellers and research labs across India, the UAE and worldwide, and it is the India distributor of JINUOSH Vertex 3D scanners in India.
+> VShark Solutions Private Limited is a 3D scanning, reverse engineering and 3D design company based in Coimbatore, Tamil Nadu, India, with on-site scanning in India and the UAE. Since 2019 it has served manufacturers, engineers, builders, jewellers and research labs across India, the UAE and worldwide, and it is a Distributor of JINUOSH Vertex 3D scanners.
 
 - Location: Coimbatore, Tamil Nadu, India ({C['offices'][0]['street']}, {C['offices'][0]['city']} {C['offices'][0]['postcode']}). On-site scanning in India and the UAE, including Chennai, Coimbatore and Dubai.
 - Contact: {C['email']} · {phones} · WhatsApp +91 95142 48525
@@ -1371,8 +1374,9 @@ def blog_href(u, P):
     """Site-relative paths used in the post text (/services/x, /contact?service=x ...) -> real file paths."""
     if u.startswith(('http', 'mailto:', 'tel:', '#')):
         return u
+    u, _, frag = u.partition('#')
     path, _, q = u.partition('?')
-    q = '?' + q if q else ''
+    q = ('?' + q if q else '') + ('#' + frag if frag else '')
     path = path.strip('/')
     if path == '':
         return P + 'index.html'

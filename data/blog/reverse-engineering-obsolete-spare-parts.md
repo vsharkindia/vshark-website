@@ -70,6 +70,8 @@ Good candidates include:
 ### Obsolete part recreation in India and the UAE
 From **Coimbatore**, we support plants across India; for **UAE and GCC** clients, we can arrange on-site scanning. See related work in our [portfolio](/portfolio/), learn about [reverse engineering](/services/reverse-engineering), or [WhatsApp us photos of your part](https://wa.me/919514248525).
 
+We work on spare parts for plants in Coimbatore through our [reverse engineering Coimbatore page](/reverse-engineering-coimbatore) and across the state through our [Tamil Nadu page](/reverse-engineering-services-tamil-nadu). Plants in Bengaluru, Hyderabad or Pune can send the part to us; see our [Bengaluru](/3d-scanning-services-bengaluru), [Hyderabad](/3d-scanning-services-hyderabad) and [Pune](/3d-scanning-services-pune) pages.
+
 ### FAQ
 
 **Can you recreate a part that is badly worn or broken into pieces?**

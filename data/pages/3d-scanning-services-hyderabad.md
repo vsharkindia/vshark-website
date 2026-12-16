@@ -4,7 +4,7 @@ title_tag: 3D Scanning Services in Hyderabad, Scan to CAD | VShark
 description: Send your part from Hyderabad by courier to our lab. We 3D scan it and return STL, STEP CAD and a PDF report. Send a photo of the part for a written quote.
 h1: <em>3D Scanning</em> Services in Hyderabad
 tag: ( Service ) — 3D scanning in Hyderabad
-lead: VShark Solutions Pvt Ltd provides 3D scanning and scan to CAD for Hyderabad engineering companies, serving Hyderabad from Coimbatore, Tamil Nadu. Courier the part to us, or ask about on-site options. You receive an STL mesh, an editable STEP model or an inspection report. Send a photo for a written quote.
+lead: For 3D scanning in Hyderabad, courier your part to VShark Solutions Pvt Ltd in Coimbatore, Tamil Nadu, or ask us about on-site options. We scan it and send you an STL mesh, an editable STEP model or an inspection report. Send a photo of the part first and we reply with a written quote.
 image: img/services/3d-scan-data-car-wheel-on-screen.webp
 image_alt: Laptop showing 3D scan data of a car wheel, the data we turn into CAD for remote customers
 crumb_label: 3D scanning

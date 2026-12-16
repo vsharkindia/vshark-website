@@ -15,6 +15,8 @@ service: /services/3d-scanning
 
 *Last reviewed: November 2026*
 
+Ask for STL if you need the shape as scanned, and STEP if you need to edit it as a CAD model. VShark Solutions Pvt Ltd, based in Coimbatore, supplies STL meshes, STEP, IGES or Parasolid models and PDF inspection reports to customers in India and the UAE.
+
 This page is a guide to the files. For how the mesh becomes a CAD model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks). For the overview of the whole process, read [what is reverse engineering](/blog/what-is-reverse-engineering).
 
 ### Which file do you need? A quick guide
@@ -82,6 +84,8 @@ VShark Solutions works from Coimbatore, India, and serves clients in the UAE as 
 
 ### Contact
 Not sure which files you need? Send a photo of the part and what you will do with the data. [Get a quote](/contact?service=3d-scanning). Email: info@vsharksolutions.com.
+
+If you work outside India, the [overseas scan to CAD page](/overseas-scan-to-cad) explains how a project runs from files and photos to a delivered STEP model.
 
 ### FAQ
 

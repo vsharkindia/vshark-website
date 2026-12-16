@@ -1,10 +1,10 @@
 ---
 rel: jinuosh-vertex-3d-scanner-india.html
 title_tag: JINUOSH Vertex 3D Scanners in India | VShark Solutions
-description: Vertex3D and Vertex3D Pro handheld blue-laser 3D scanners, up to 0.020 mm accuracy. India distributor of JINUOSH. Installation, training, free demo.
+description: Vertex3D and Vertex3D Pro handheld blue-laser 3D scanners, up to 0.020 mm accuracy. Distributor of JINUOSH. Installation, training, free demo.
 h1: JINUOSH Vertex <em>3D Scanners</em> in India
 tag: ( Products ) — Vertex3D and Vertex3D Pro
-lead: VShark Solutions Pvt Ltd is the India distributor of JINUOSH Vertex 3D scanners. The handheld Vertex3D and Vertex3D Pro use blue laser lines to scan with accuracy up to 0.020 mm. We install the scanner at your site in India or the UAE, train your team, and offer a free demo and a free sample scan of your part.
+lead: VShark Solutions Pvt Ltd is a Distributor of JINUOSH Vertex 3D scanners. The handheld Vertex3D and Vertex3D Pro use blue laser lines to scan with accuracy up to 0.020 mm. We install the scanner at your site in India or the UAE, train your team, and offer a free demo and a free sample scan of your part.
 image: img/products/jinuosh-vertex3d-series-banner-render.webp
 image_alt: Vertex3D series banner render of the handheld scanner in a light-box room
 product: vertex3d
@@ -77,7 +77,7 @@ VShark Solutions Pvt Ltd, Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062, Tami
 ### FAQ
 
 **Who supplies JINUOSH Vertex 3D scanners in India?**
-VShark Solutions Pvt Ltd is the India distributor of JINUOSH Vertex 3D scanners. Our office is at Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062. Call or WhatsApp +91 95142 48525.
+VShark Solutions Pvt Ltd is a Distributor of JINUOSH Vertex 3D scanners. Our office is at Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062. Call or WhatsApp +91 95142 48525.
 
 **How accurate is the Vertex3D scanner?**
 The JINUOSH specification gives a highest precision of up to 0.020 mm for Vertex3D and Vertex3D Pro, and a volume accuracy of 0.015 mm + 0.035 mm/m. Accuracy in a real job also depends on the part, its surface and the setup.

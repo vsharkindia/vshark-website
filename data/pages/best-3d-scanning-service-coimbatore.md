@@ -50,7 +50,7 @@ Cost depends on size, surface, accuracy, cleanup and location, so we quote per j
 
 ### Is it cheaper to buy a 3D scanner or hire a scanning service?
 
-Hire a service if you need a few scans a year. Buy a scanner if you scan every week and have a trained operator. A simple check: divide the scanner price by the hourly service rate to see how many service hours the purchase equals, and remember that it leaves out software, training, operator time, calibration and upkeep, which change the answer. VShark is also the India distributor of JINUOSH Vertex 3D scanners, so we can help with either route; see our [JINUOSH Vertex page](/jinuosh-vertex-3d-scanner-india).
+Hire a service if you need a few scans a year. Buy a scanner if you scan every week and have a trained operator. A simple check: divide the scanner price by the hourly service rate to see how many service hours the purchase equals, and remember that it leaves out software, training, operator time, calibration and upkeep, which change the answer. VShark is also a Distributor of JINUOSH Vertex 3D scanners, so we can help with either route; see our [JINUOSH Vertex page](/jinuosh-vertex-3d-scanner-india).
 
 Buying a scanner rather than hiring a service? See [how to choose a 3D scanner](/blog/how-to-choose-a-3d-scanner).
 

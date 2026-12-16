@@ -14,6 +14,8 @@ service: /services/reverse-engineering
 
 *Last reviewed: November 2026*
 
+In short, you clean the mesh, align it to axes, cut sections, build features and surfaces over it, then check the model against the scan. VShark Solutions Pvt Ltd, based in Coimbatore, does this scan to CAD work for customers in India and the UAE and delivers STEP, IGES or Parasolid files that open in SolidWorks and other CAD systems.
+
 This article goes deep on the modelling step. For the full reverse engineering overview, read [what is reverse engineering](/blog/what-is-reverse-engineering).
 
 ### What is the difference between a scan and a CAD model?
@@ -82,6 +84,8 @@ VShark Solutions works from Coimbatore, India, and serves clients in the UAE as 
 
 ### Contact
 Have a part to rebuild? Send a photo or the scan and say which CAD software you use. [Get a quote](/contact?service=reverse-engineering). Email: info@vsharksolutions.com.
+
+Working with an overseas team that needs STEP files from a scan? See our [scan to CAD for overseas teams](/overseas-scan-to-cad) page.
 
 ### FAQ
 

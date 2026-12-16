@@ -69,6 +69,7 @@ This is the first step of our [3D scanning services in India](/3d-scanning-servi
 
 **Have the photos? Send them with the size, material and use for a quote.** [Send the photos](/contact?service=reverse-engineering) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
 
+Sending a part from another city? We take parts and photos from [Chennai](/3d-scanning-services-chennai), [Bengaluru](/3d-scanning-services-bengaluru), [Hyderabad](/3d-scanning-services-hyderabad), [Pune](/3d-scanning-services-pune) and the southern districts of Tamil Nadu (see our [southern Tamil Nadu page](/3d-scanning-southern-tamil-nadu)). If you want to know how we quote, read [what drives the cost of 3D scanning](/3d-scanning-cost-india). Planning a wrap or PPF? See [flat patterns from a scan](/wrap-ppf-pattern-from-scan).
 
 ### FAQ
 **What do I send to get a 3D scanning quote?**

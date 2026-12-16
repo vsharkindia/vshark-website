@@ -65,6 +65,8 @@ Instead of "How accurate is the scanner?", ask: **"Can you measure my part, at t
 ### 3D scanning in India and the UAE
 VShark Solutions uses high-accuracy blue-laser scanning for reverse engineering and inspection, from **Coimbatore** and for clients across the **UAE**. Learn more about our [3D scanning service](/services/3d-scanning) or [digital metrology](/services/digital-metrology).
 
+If you need the result checked against a drawing or CAD, see our [CMM inspection services](/cmm-inspection-services). For jobs in Chennai, see [3D scanning in Chennai](/3d-scanning-services-chennai); for Coimbatore, see [3D scanning in Coimbatore](/3d-scanning-services-coimbatore).
+
 ### FAQ
 
 **What accuracy can I expect for my part?**

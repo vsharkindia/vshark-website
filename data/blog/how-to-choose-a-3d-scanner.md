@@ -81,6 +81,8 @@ Not sure? Send us the part details and we will say which route fits. [Talk to us
 ### Contact
 Send a drawing or a photo of your part. [Get a quote](/contact?service=3d-scanning) or WhatsApp +91 95142 48525. Email: info@vsharksolutions.com.
 
+Comparing makers? See how the JINUOSH Vertex stacks up in [Vertex vs Creaform, Shining 3D and GOM](/jinuosh-vertex-vs-creaform-shining-3d-gom), and the [Vertex Tracker](/vertex-tracker) page for large parts.
+
 ### FAQ
 
 **How do I choose a 3D scanner for my business?**

@@ -60,6 +60,8 @@ Typical deliverables include:
 - A **deviation report** showing how the CAD compares with the scan
 - The original scan mesh (STL) for your records
 
+If the end goal is a set of drawings for a whole machine section, see [machine and plant drawings from existing parts](/machine-plant-drawings-from-existing-parts).
+
 ### What affects the cost and turnaround?
 
 - **Part size and complexity:** a simple bracket might take hours; a full vehicle body or crusher frame can take weeks.
@@ -75,6 +77,8 @@ Measuring a part **you own** for maintenance, repair or your own production is c
 
 ### Reverse engineering in India and the UAE
 VShark Solutions is based in **Coimbatore**, one of India's major engineering and foundry hubs, and also works with clients across the **UAE** and the wider Gulf region. We have reverse engineered automotive frames and castings, pump and crusher components, consumer products and marine parts. See examples in our [portfolio](/portfolio/?service=reverse-engineering), or read about our [reverse engineering service](/services/reverse-engineering).
+
+For parts in Coimbatore, see our [reverse engineering service in Coimbatore](/reverse-engineering-coimbatore). Across Tamil Nadu, including the southern districts, we work through our [Tamil Nadu reverse engineering page](/reverse-engineering-services-tamil-nadu) and [southern Tamil Nadu scanning page](/3d-scanning-southern-tamil-nadu). For clients in the UAE, start with our [3D scanning in the UAE](/3d-scanning-services-uae) page. We also serve teams in [Chennai](/3d-scanning-services-chennai), [Bengaluru](/3d-scanning-services-bengaluru), [Hyderabad](/3d-scanning-services-hyderabad) and [Pune](/3d-scanning-services-pune); ask us about sending the part to us.
 
 ### FAQ
 
