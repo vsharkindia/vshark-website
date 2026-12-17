@@ -1,4 +1,4 @@
-# Publishes the live www.vsharksolutions.com every morning, so blog posts dated in data/blog/dates.json go live on
+# Publishes the live www.vsharksolutions.com every night, so blog posts dated in data/blog/dates.json go live on
 # their date without a manual release. Also has a "Run workflow" button (Actions -> Publish to vsharksolutions.com).
 #
 # - Builds exactly like a manual release: build.py, check_links.py, publish.py --target apache (form -> .org handler).
@@ -10,8 +10,14 @@
 name: Publish to vsharksolutions.com
 
 on:
+  # GitHub starts scheduled runs late when it is busy (14 Dec 2026: 07:00 IST run started 21:40 IST), so the job
+  # is triggered several times a night at odd minutes. Each run uploads only what changed, so a repeat does
+  # nothing once the day's post is live. Times are UTC; the build uses the India date (TZ below).
   schedule:
-    - cron: '30 1 * * *'          # 07:00 IST every day
+    - cron: '47 18 * * *'         # 00:17 IST
+    - cron: '47 20 * * *'         # 02:17 IST
+    - cron: '47 22 * * *'         # 04:17 IST
+    - cron: '23 0 * * *'          # 05:53 IST
   workflow_dispatch:
     inputs:
       full:
