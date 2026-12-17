@@ -62,6 +62,8 @@ We print in-house with **FDM and SLA**. The right choice depends on size, streng
 ### 3D scanning and 3D printing in Coimbatore, India and the UAE
 VShark Solutions brings scanning, CAD and printing together, so one team takes your part from object to prototype. We work with manufacturers and designers in **Coimbatore and across India**, and with clients in the **UAE**. Explore our [3D printing service](/services/3d-printing), or [send us your part or idea](/contact?service=3d-printing).
 
+Not sure what a scan of your part will cost? Read [what drives the cost of 3D scanning](/3d-scanning-cost-india); we quote per job.
+
 ### FAQ
 
 **Can you print directly from a 3D scan?**

@@ -2,21 +2,21 @@
 slug: scanning-shiny-reflective-parts
 order: 12
 title: How to 3D Scan Shiny and Reflective Parts
-title_tag: Scan Shiny or Black Parts: Spray, Markers, Angles | VShark
-description: Shiny, reflective or dark parts scan best with a thin matte spray, markers and the right scan angle. See what works and what the Vertex3D cannot solve.
+title_tag: Scan Shiny Parts: Spray, Markers, Angles | VShark
+description: Shiny and reflective parts: try the scanner first, then change the angle and add reflective markers. Use thin matte spray only where holes remain.
 category: 3D Scanning
 tags: shiny parts, reflective surface, scanning spray, reflective markers, blue laser, handheld 3D scanner
 featured: blog-images/scanning-shiny-reflective-parts/jinuosh-vertex3d-handheld-blue-laser-3d-scanner-front.webp
 service: /services/3d-scanning
 ---
 
-You can 3D scan shiny and reflective parts by controlling three things: the surface, the geometry and the scanner settings. A light, removable matte spray fixes the surface only when it is needed. Reflective markers on and around the part, and scan angles that avoid direct glare, fix the geometry. Scanner settings, where the software offers them, help with the rest. Our JINUOSH Vertex3D and Vertex3D Pro scan shiny and polished steel, so spray is not always needed. VShark Solutions is a distributor of JINUOSH Vertex scanners and offers 3D scanning in India and the UAE from Coimbatore.
+Shiny parts do not always need spray to be 3D scanned: change the scan angle, place reflective markers around the part, and use a thin, removable matte spray only where holes remain. VShark Solutions Pvt Ltd, a Distributor of JINUOSH Vertex scanners based in Coimbatore, offers 3D scanning in India and the UAE. The Vertex3D and Vertex3D Pro scan shiny and polished steel.
 
 ![JINUOSH Vertex3D handheld blue laser 3D scanner, front view](blog-images/scanning-shiny-reflective-parts/jinuosh-vertex3d-handheld-blue-laser-3d-scanner-front.webp)
 
 *Last reviewed: November 2026*
 
-This page is a how-to for difficult surfaces. For what the accuracy numbers mean, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=blog-handheld-accuracy) and [how accurate is 3D scanning](/blog/how-accurate-is-3d-scanning?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=blog-howaccurate).
+This page is a how-to for difficult surfaces. For what the accuracy numbers mean, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy) and [how accurate is 3D scanning](/blog/how-accurate-is-3d-scanning).
 
 ### Why are shiny and reflective parts hard to scan?
 A scanner works by reading the laser light that comes back from the part. Two surface types disturb that signal:
@@ -70,12 +70,14 @@ No scanner removes every problem. A good result comes from the method, not only 
 ![3D scan data of a car wheel shown on a computer screen](blog-images/scanning-shiny-reflective-parts/3d-scan-data-car-wheel-on-screen.webp)
 
 ### How do we check a scan of a shiny part?
-We do not rely on how smooth the picture looks. We compare the scan with the nominal CAD and show the deviation as a colour map with statistics, and we check known features against calipers, gauges or CMM values where they exist. Read the full method in [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=blog-cmm) or see our [CMM inspection services in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=cmm-page).
+We do not rely on how smooth the picture looks. We compare the scan with the nominal CAD and show the deviation as a colour map with statistics, and we check known features against calipers, gauges or CMM values where they exist. Read the full method in [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection) or see our [CMM inspection services in Coimbatore](/cmm-inspection-services).
 
 ![JINUOSH Vertex3D handheld blue laser 3D scanner, side view showing the button pad](blog-images/scanning-shiny-reflective-parts/jinuosh-vertex3d-scanner-side-button-pad.webp)
 
 ### Where do shiny-part scans matter most?
-Typical shiny or mixed-surface parts include machined components, polished tooling, automotive trim and body panels, and cast parts with a machined face. See how these jobs are handled on our pages for [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=hub-scanning), [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=hub-re), [how we rebuild a spare part that has no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=spare-part) and [automotive reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=automotive). If you are choosing a scanner, [how to choose a handheld 3D scanner in India](/blog/choosing-a-handheld-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=blog-choosing) compares the Vertex models, and the [JINUOSH Vertex 3D scanner page](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s37&utm_content=vertex-page) has the full details. VShark is a distributor of JINUOSH.
+Typical shiny or mixed-surface parts include machined components, polished tooling, automotive trim and body panels, and cast parts with a machined face. See how these jobs are handled on our pages for [3D scanning services in India](/3d-scanning-services-india), [reverse engineering services in India](/reverse-engineering-services-india), [how we rebuild a spare part that has no drawing](/spare-part-no-drawing-reverse-engineering) and [automotive reverse engineering](/automotive-reverse-engineering-india). If you are choosing a scanner, [how to choose a handheld 3D scanner in India](/blog/choosing-a-handheld-3d-scanner-india) compares the Vertex models, and the [JINUOSH Vertex 3D scanner page](/jinuosh-vertex-3d-scanner-india) has the full details. VShark is a distributor of JINUOSH.
+
+Glossy paint and chrome trim are the usual problem on cars. If you are planning a wrap or PPF, read how we make [flat patterns from a scan](/wrap-ppf-pattern-from-scan); for accessories, see [fitment CAD from a scanned vehicle](/accessory-fitment-cad-from-scanned-vehicle). For long, hard-to-reach scans, the [JINUOSH Vertex Tracker](/vertex-tracker) page covers when a tracker helps.
 
 ### FAQ
 

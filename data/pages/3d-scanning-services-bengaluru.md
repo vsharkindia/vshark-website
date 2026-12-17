@@ -11,8 +11,8 @@ crumb_label: 3D scanning
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
-cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=3d-scanning-services-bengaluru
+cta_text: Send photos, size, material and purpose of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in Bengaluru for:
 service_ld: 3D scanning services in Bengaluru
 service_type: 3D scanning
@@ -44,13 +44,14 @@ Ask us about on-site options for heavy fixtures.
 The report lists a deviation colour map, dimensions and GD&T callouts for the features you name. Maker accuracy figures are specifications for the scanner, not a guarantee for each part.
 
 ### Related pages
-- [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=bengaluru-hub)
-- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=bengaluru-cbe)
-- [CMM arm inspection](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=bengaluru-rel)
-- [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=bengaluru-rel)
-- [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=bengaluru-rel)
+- [3D scanning services in India](/3d-scanning-services-india)
+- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore)
+- [Reverse engineering for Bengaluru](/reverse-engineering-services-india#bengaluru)
+- [CMM arm inspection](/cmm-inspection-services)
+- [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection)
+- [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india)
 
-Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-pune?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=bengaluru-sibling), [3D scanning services in Chennai](/3d-scanning-services-chennai?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=bengaluru-sibling), [3D scanning services in Hyderabad](/3d-scanning-services-hyderabad?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=bengaluru-sibling), [3D scanning for the UAE](/3d-scanning-services-uae?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=bengaluru-sibling).
+Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-pune), [3D scanning services in Chennai](/3d-scanning-services-chennai), [3D scanning services in Hyderabad](/3d-scanning-services-hyderabad), [3D scanning for the UAE](/3d-scanning-services-uae).
 
 ### Why VShark Solutions
 - Inspection-first approach: scanning and CMM arm inspection from one team.
@@ -58,7 +59,7 @@ Serving other cities too: [3D scanning services in Pune](/3d-scanning-services-p
 - Serving Bengaluru from Coimbatore; operating since December 2019.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=3d-scanning-services-bengaluru) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Do you have an office in Bengaluru?**

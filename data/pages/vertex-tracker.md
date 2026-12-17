@@ -1,13 +1,14 @@
 ---
 rel: vertex-tracker.html
 title_tag: Vertex Tracker Optical Tracking 3D Scanner India | VShark
-description: JINUOSH Vertex Tracker optical-tracking 3D scanning system: 1100 x 800 mm field, up to 0.025 mm accuracy, large parts. India distributor. Request a quote.
+description: JINUOSH Vertex Tracker optical-tracking 3D scanning system: 1100 x 800 mm field, up to 0.025 mm accuracy, large parts. Distributor of JINUOSH. Request a quote.
 h1: Vertex Tracker: <em>Optical-Tracking</em> 3D Scanner in India
 tag: ( Products ) — Vertex Tracker
-lead: Vertex Tracker is a JINUOSH optical-tracking 3D scanning system with accuracy up to 0.025 mm and a scanning field of 1100 x 800 mm. VShark Solutions Pvt Ltd is the India distributor of JINUOSH Vertex 3D scanners and supplies the Vertex Tracker with installation and training in India and the UAE.
+lead: Vertex Tracker is a JINUOSH optical-tracking 3D scanning system with accuracy up to 0.025 mm and a scanning field of 1100 x 800 mm. VShark Solutions Pvt Ltd is a Distributor of JINUOSH Vertex 3D scanners and supplies the Vertex Tracker with installation and training in India and the UAE.
 image: img/products/vertex-tracker.png
 image_alt: Vertex Tracker optical tracking system with the tracker bar and the round Tracker Scanner
 product: vertex-tracker
+cta_text: Send photos, size, material and purpose of the parts you want to scan and we will recommend a Vertex model. Ask us for a free demo or a free sample scan.
 ---
 
 ### Specifications
@@ -71,7 +72,7 @@ The JINUOSH specification gives a highest precision of up to 0.025 mm, with a ma
 The recommended sample size is 10 mm to 8000 mm, and the maximum scanning field per capture is 1100 x 800 mm.
 
 **Who sells Vertex Tracker in India?**
-VShark Solutions Pvt Ltd, the India distributor of JINUOSH Vertex 3D scanners, Coimbatore. Call or WhatsApp +91 95142 48525.
+VShark Solutions Pvt Ltd, a Distributor of JINUOSH Vertex 3D scanners, Coimbatore. Call or WhatsApp +91 95142 48525.
 
 **Do you install and train?**
 Yes, in India and the UAE, with a 12-month warranty on standard terms.

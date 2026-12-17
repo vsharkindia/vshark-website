@@ -11,8 +11,8 @@ crumb_label: 3D scanning
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
-cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=3d-scanning-services-pune
+cta_text: Send photos, size, material and purpose of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in Pune for:
 service_ld: 3D scanning services in Pune
 service_type: 3D scanning
@@ -44,13 +44,13 @@ Ask us about on-site options for large dies or fixed machines at your Pune plant
 For a Pune tool room the usual deliverable is an editable STEP model of the insert or fixture plus the mesh it came from. Deviation reports are normally delivered in 2 to 3 days.
 
 ### Related pages
-- [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=pune-hub)
-- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=pune-cbe)
-- [Spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=pune-rel)
-- [Mould and die 3D scanning](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=pune-rel)
-- [Automotive reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=pune-rel)
+- [3D scanning services in India](/3d-scanning-services-india)
+- [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore)
+- [Spare part with no drawing](/spare-part-no-drawing-reverse-engineering)
+- [Mould and die 3D scanning](/mould-die-3d-scanning-india)
+- [Automotive reverse engineering](/automotive-reverse-engineering-india)
 
-Serving other cities too: [3D scanning services in Chennai](/3d-scanning-services-chennai?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=pune-sibling), [3D scanning services in Hyderabad](/3d-scanning-services-hyderabad?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=pune-sibling), [3D scanning services in Bengaluru](/3d-scanning-services-bengaluru?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=pune-sibling), [3D scanning for the UAE](/3d-scanning-services-uae?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=pune-sibling).
+Serving other cities too: [3D scanning services in Chennai](/3d-scanning-services-chennai), [3D scanning services in Hyderabad](/3d-scanning-services-hyderabad), [3D scanning services in Bengaluru](/3d-scanning-services-bengaluru), [3D scanning for the UAE](/3d-scanning-services-uae).
 
 ### Why VShark Solutions
 - Parts are scanned and modelled by the same team, so questions on a Pune job go to one person.
@@ -58,7 +58,7 @@ Serving other cities too: [3D scanning services in Chennai](/3d-scanning-service
 - Operating since December 2019 from Coimbatore, serving Pune from Coimbatore.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=3d-scanning-services-pune) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Do you have an office in Pune?**

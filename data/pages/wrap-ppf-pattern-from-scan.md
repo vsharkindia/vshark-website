@@ -5,14 +5,14 @@ description: No wrap or PPF pattern for your car, bike or trim? We scan the pane
 h1: No Wrap or PPF Pattern for Your Model? <em>Get 2D Flat Patterns From a 3D Scan of the Panel</em>
 tag: ( Service ) — wrap and PPF patterns
 lead: If your plotter software has no pattern for a car, a bike or an interior trim, you do not have to template by hand on the vehicle. We scan the panel, unroll the scanned surface into a flat 2D pattern, and give you the files to cut. The patterns mark where the surface is too curved to lie flat, so you know where a relief cut or a stretch is needed before you waste film. We do the scanning and the pattern work in India and the UAE. Your shop cuts and fits the film.
-image: img/portfolio/dashboard-scan.webp
-image_alt: 3D scan of a car dashboard, the kind of curved interior surface a flat wrap pattern is unrolled from
+image: img/services/grey-3d-scan-of-car-dashboard-for-wrap-pattern.webp
+image_alt: Grey 3D scan of a car dashboard, the kind of curved interior surface a flat wrap pattern is unrolled from
 crumb_label: 3D scanning services
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send the model and the panel you need a pattern for.
 cta_text: Send the model, year, variant, the panels or trims, and a photo, and we tell you what is needed and give a written quote. We serve India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=hero-cta
+cta_href: contact.html
 wa_msg: Hi VShark, I need a wrap or PPF pattern from a scan for: 
 service_ld: Wrap and PPF flat patterns from a 3D scan
 service_type: 2D flat patterns for vinyl wrap and paint protection film, made from a 3D scan of the panel
@@ -26,7 +26,7 @@ ad_landing: true
 - A deviation view: how far each flat pattern is from the scanned surface, so you see where it will be tight.
 - The scanned panel as a mesh or CAD surface on request, for your own design work.
 
-![Car instrument bezel captured as a 3D scan, the starting surface for a flat vinyl wrap pattern](img/services/instrument-cluster-bezel-cad-model.webp)
+![CAD model of a car instrument cluster bezel, an example of a curved interior trim part](img/services/instrument-cluster-bezel-cad-model.webp)
 
 ### Who is this for?
 - Wrap and PPF studios whose pattern software has no entry for a new launch, a facelift or a rare model.
@@ -60,7 +60,7 @@ ad_landing: true
 - Any seam rules you follow, such as no seams on a flat visible face.
 - How many vehicles of this model you expect to wrap, so we can set the patterns up for repeat use.
 
-![Wheel arch panel scanned in 3D and rebuilt as a surface model, the base for an unrolled flat pattern](img/services/arch-panel-scan-surface-model.webp)
+![3D scan of a car bonnet shown as a grey surface, the kind of body panel a flat film pattern is unrolled from](img/services/car-bonnet-grey-3d-scan-for-wrap-pattern.webp)
 
 ### What you receive
 | Deliverable | What it is for |
@@ -70,7 +70,7 @@ ad_landing: true
 | Deviation view of pattern against the scanned surface | See tight or loose areas in advance |
 | Scanned panel as mesh or CAD surface (on request) | Your own design work or later pattern changes |
 
-We agree the panels and files with you per job, and we quote per job. We do not publish a price list. If you make accessories rather than films, see [body and mount-point CAD for accessory fitment](/accessory-fitment-cad-from-scanned-vehicle?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=body-s69). If you already hold a scan or a sample and need it turned into usable files, see [turning a scan or sample into CAD](/sample-or-broken-part-to-cad-model?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=body-s71).
+We agree the panels and files with you per job, and we quote per job. We do not publish a price list. If you make accessories rather than films, see [body and mount-point CAD for accessory fitment](/accessory-fitment-cad-from-scanned-vehicle). If you already hold a scan or a sample and need it turned into usable files, see [turning a scan or sample into CAD](/sample-or-broken-part-to-cad-model).
 
 ### What we can and cannot do
 **We can:**
@@ -91,9 +91,9 @@ We agree the panels and files with you per job, and we quote per job. We do not 
 You own the pattern files we deliver to you and can use them for your own customer work.
 
 ### Part of a wider service
-This page is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=body-s28), and the same work is open to businesses in the UAE. For our work on vehicles more broadly, see [automotive reverse engineering in India](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=body-s31).
+This page is one use of our [3D scanning services in India](/3d-scanning-services-india), and the same work is open to businesses in the UAE. For our work on vehicles more broadly, see [automotive reverse engineering in India](/automotive-reverse-engineering-india).
 
-**Send the model and the panel you need a pattern for.** Send the model, year, variant, the panels or trims, and a photo, and we tell you what is needed and give a written quote. [Send the model and the panel you need](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s68&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us).
+**Send the model and the panel you need a pattern for.** Send the model, year, variant, the panels or trims, and a photo, and we tell you what is needed and give a written quote. [Send the model and the panel you need](/contact?service=reverse-engineering) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us).
 
 ### FAQ
 **There is no PPF pattern for my car in my software. What can I do?**

@@ -17,7 +17,7 @@ An STL is a mesh of triangles that copies the surface of a scanned part. It has 
 *Last reviewed: November 2026*
 
 ### Why is an STL not CAD?
-A mesh records where the surface was, including wear, casting texture, scan noise and holes in the data. CAD records what the part is meant to be: planes, cylinders, radii and a feature tree. Going from one to the other is a rebuild, not a conversion. Someone has to decide which surface is a plane, which hole is round and where the datum is. Your brief is how you make those decisions yours instead of a guess. For the file types themselves, read [what files you get from a 3D scan](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=blog-file-formats).
+A mesh records where the surface was, including wear, casting texture, scan noise and holes in the data. CAD records what the part is meant to be: planes, cylinders, radii and a feature tree. Going from one to the other is a rebuild, not a conversion. Someone has to decide which surface is a plane, which hole is round and where the datum is. Your brief is how you make those decisions yours instead of a guess. For the file types themselves, read [what files you get from a 3D scan](/blog/3d-scan-file-formats).
 
 ### The ten-item brief checklist
 Copy this into an email. Short answers are fine; "not known" is a valid answer and tells us what to measure.
@@ -51,12 +51,14 @@ Say whether you want the part as scanned or as intended. A long part bowed by ab
 A STEP model as the base, other neutral formats on request, a deviation check, and a short list of what was simplified and what to verify on the real part. The STL is supplied on request. Quote on request; turnaround is set per part after we see the data.
 
 ### Where do we work?
-VShark Solutions does 3D scanning and scan-to-CAD in India and the UAE. If you already own a scanner and want the CAD done, see [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=hub-re) and [rebuilding a spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=spare-part). For the modelling steps, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=blog-scan-to-cad). For inspection against a nominal model, see [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=cmm-page).
+VShark Solutions does 3D scanning and scan-to-CAD in India and the UAE. If you already own a scanner and want the CAD done, see [reverse engineering services in India](/reverse-engineering-services-india) and [rebuilding a spare part with no drawing](/spare-part-no-drawing-reverse-engineering). For the modelling steps, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks). For inspection against a nominal model, see [CMM inspection services](/cmm-inspection-services).
 
 ### Contact
-Have a scan and need CAD? Send the brief above. [Get a quote](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s66&utm_content=cta-end) or email info@vsharksolutions.com.
+Have a scan and need CAD? Send the brief above. [Get a quote](/contact?service=reverse-engineering) or email info@vsharksolutions.com.
 
 VShark Solutions is a distributor of JINUOSH.
+
+Teams outside India can see how we run these jobs on our [overseas scan to CAD](/overseas-scan-to-cad) page.
 
 ### FAQ
 

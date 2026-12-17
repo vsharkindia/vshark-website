@@ -15,7 +15,9 @@ service: /services/3d-scanning
 
 *Last reviewed: November 2026*
 
-This page is a guide to the files. For how the mesh becomes a CAD model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=blog-scan-to-cad). For the overview of the whole process, read [what is reverse engineering](/blog/what-is-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=blog-whatis-re).
+Ask for STL if you need the shape as scanned, and STEP if you need to edit it as a CAD model. VShark Solutions Pvt Ltd, based in Coimbatore, supplies STL meshes, STEP, IGES or Parasolid models and PDF inspection reports to customers in India and the UAE.
+
+This page is a guide to the files. For how the mesh becomes a CAD model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks). For the overview of the whole process, read [what is reverse engineering](/blog/what-is-reverse-engineering).
 
 ### Which file do you need? A quick guide
 | What you want to do | File to ask for |
@@ -41,7 +43,7 @@ These are neutral CAD formats. They are the files you receive from reverse engin
 - **Parasolid:** a solid-modelling kernel format used by several CAD systems. Choose it when your CAD software reads it directly.
 - **Other neutral formats:** available when your software needs something else. Tell us what you use.
 
-A neutral file carries the shapes and dimensions. It does not carry the original feature tree of another system, and we do not supply native files of any one CAD system as standard. If you plan to edit the model a certain way, tell us before we start and we will say what you will receive. The modelling steps behind these files are in [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=blog-scan-to-cad-2).
+A neutral file carries the shapes and dimensions. It does not carry the original feature tree of another system, and we do not supply native files of any one CAD system as standard. If you plan to edit the model a certain way, tell us before we start and we will say what you will receive. The modelling steps behind these files are in [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).
 
 ![Scan to CAD overlay of a motorcycle tubular frame](blog-images/3d-scan-file-formats/scan-to-cad-overlay-of-a-motorcycle-tubular-frame.webp)
 
@@ -51,7 +53,7 @@ When the job is inspection, the main deliverable is a PDF report. It contains:
 - the **dimensions** measured on the part
 - **GD&T callouts** for the features that need them
 
-The report is usually ready in 2-3 days. It is a document for decisions and records, not a model: you read it, share it with a customer or supplier and file it. If you also want the mesh to check the result yourself, ask for the STL with the report. How the colour map is read, and how it compares with a CMM, is in [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=blog-cmm), and our service page is [CMM inspection services in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=cmm-page).
+The report is usually ready in 2-3 days. It is a document for decisions and records, not a model: you read it, share it with a customer or supplier and file it. If you also want the mesh to check the result yourself, ask for the STL with the report. How the colour map is read, and how it compares with a CMM, is in [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection), and our service page is [CMM inspection services in Coimbatore](/cmm-inspection-services).
 
 ![JINUOSH Vertex3D Series scanner with a colour deviation map of a cast part and 0.020 mm accuracy claim](blog-images/3d-scan-file-formats/jinuosh-vertex3d-series-accuracy-poster.webp)
 
@@ -78,10 +80,12 @@ Tell us before the scan, because the job is planned around the deliverable:
 If you are unsure, send a photo of the part and what you need, and we will say which files make sense. Quote on request.
 
 ### Where do we deliver these files?
-VShark Solutions works from Coimbatore, India, and serves clients in the UAE as a service area. We cover [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=hub-scanning), [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=hub-re) and [how we rebuild a spare part that has no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=spare-part). By industry, see [automotive reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=automotive), [mould and die scanning](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=mould-die), [casting and foundry scanning](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=casting) and [industrial machinery spare parts](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=machinery). If the STL is going to a printer, see [3D printing from your scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=print) and [from 3D scan to 3D print](/blog/from-3d-scan-to-3d-print?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=blog-print). To understand the quality of the scan behind the files, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=blog-handheld-accuracy). VShark is a distributor of JINUOSH.
+VShark Solutions works from Coimbatore, India, and serves clients in the UAE as a service area. We cover [3D scanning services in India](/3d-scanning-services-india), [reverse engineering services in India](/reverse-engineering-services-india) and [how we rebuild a spare part that has no drawing](/spare-part-no-drawing-reverse-engineering). By industry, see [automotive reverse engineering](/automotive-reverse-engineering-india), [mould and die scanning](/mould-die-3d-scanning-india), [casting and foundry scanning](/casting-foundry-3d-scanning-india) and [industrial machinery spare parts](/industrial-machinery-spare-parts-3d-scanning-india). If the STL is going to a printer, see [3D printing from your scan](/3d-printing-from-scan-india) and [from 3D scan to 3D print](/blog/from-3d-scan-to-3d-print). To understand the quality of the scan behind the files, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy). VShark is a distributor of JINUOSH.
 
 ### Contact
-Not sure which files you need? Send a photo of the part and what you will do with the data. [Get a quote](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=cta-end). Email: info@vsharksolutions.com.
+Not sure which files you need? Send a photo of the part and what you will do with the data. [Get a quote](/contact?service=3d-scanning). Email: info@vsharksolutions.com.
+
+If you work outside India, the [overseas scan to CAD page](/overseas-scan-to-cad) explains how a project runs from files and photos to a delivered STEP model.
 
 ### FAQ
 

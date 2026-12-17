@@ -12,7 +12,7 @@ crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send a photo or your STL.
 cta_text: Tell us what the part is for and which dimensions matter, and we reply with what is needed and a written quote. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s71&utm_content=hero-cta
+cta_href: contact.html
 wa_msg: Hi VShark, I need a CAD model from a part or an STL: 
 service_ld: Sample or broken part to a 3D CAD model
 service_type: Editable CAD models and drawings rebuilt from a physical part or an STL scan
@@ -77,7 +77,7 @@ A scan of a part is a mesh: a skin of triangles. Free converters can turn a mesh
 | STL or PLY mesh (on request) | Reference, 3D printing and visual checks |
 | Notes: what was measured, what was assumed, what could not be reached | Lets you check the open points on the real part |
 
-Fits and tolerances are agreed with you per part. Our inspection reports are normally delivered in 2 to 3 days; for a rebuild we confirm the time after seeing the part or the scan. We quote per job and do not publish a price list. File types are explained in [what files you get from a 3D scan](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s71&utm_content=body-s40).
+Fits and tolerances are agreed with you per part. Our inspection reports are normally delivered in 2 to 3 days; for a rebuild we confirm the time after seeing the part or the scan. We quote per job and do not publish a price list. File types are explained in [what files you get from a 3D scan](/blog/3d-scan-file-formats).
 
 ![Instrument cluster bezel CAD model with two gauge rings and mounting tabs, rebuilt from a scan](img/services/instrument-cluster-bezel-cad-model.webp)
 
@@ -96,9 +96,9 @@ Fits and tolerances are agreed with you per part. Our inspection reports are nor
 Before a part is scanned or rebuilt, make sure you own the design or are allowed to make the part. For your own part, product or prototype, that is usually clear. If a patent, licence or supply agreement protects the part, check the position first. We work for customers who own the part or may reproduce it, and we may ask you to confirm this. The CAD files we deliver to you are yours.
 
 ### Part of a wider service
-If the problem is a machine part with no drawing, see [machine and plant drawings from existing parts](/machine-plant-drawings-from-existing-parts?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s71&utm_content=body-s67) and [how we rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s71&utm_content=body-s29). If the part is for a vehicle accessory, see [accessory and body-part fitment CAD from a scanned vehicle](/accessory-fitment-cad-from-scanned-vehicle?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s71&utm_content=body-s69). To print the result, see [3D printing from your scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s71&utm_content=body-s35). All of this is part of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s71&utm_content=body-s28).
+If the problem is a machine part with no drawing, see [machine and plant drawings from existing parts](/machine-plant-drawings-from-existing-parts) and [how we rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering). If the part is for a vehicle accessory, see [accessory and body-part fitment CAD from a scanned vehicle](/accessory-fitment-cad-from-scanned-vehicle). To print the result, see [3D printing from your scan](/3d-printing-from-scan-india). All of this is part of our [3D scanning services in India](/3d-scanning-services-india).
 
-**Send a photo or your STL.** Tell us what the part is for and which dimensions matter, and we reply with what is needed and a written quote. [Send a photo or your STL](/contact?service=scan-to-cad&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s71&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
+**Send a photo or your STL.** Tell us what the part is for and which dimensions matter, and we reply with what is needed and a written quote. [Send a photo or your STL](/contact?service=scan-to-cad) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
 
 ### FAQ
 **Can you make a CAD model from a broken part?**

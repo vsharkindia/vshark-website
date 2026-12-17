@@ -12,6 +12,8 @@ service: /services/class-a-surfacing
 
 ![Class A surface model of a car bonnet](blog-images/what-is-class-a-surfacing/class-a-surface-model-of-a-car-bonnet-16x9.webp)
 
+That means visible surfaces, such as car body panels, are modelled so that reflections run across them without breaks. VShark Solutions Pvt Ltd, based in Coimbatore, creates Class A surfaces from 3D scans or design data for customers in India and the UAE, delivered in neutral formats such as STEP and IGES.
+
 Look along the side of a well-made car and you'll see reflections flow across the panels in smooth, unbroken lines. Look at a poorly made one and the reflections wobble, kink or jump. That difference is **surface quality**, and in automotive and premium product design it is engineered deliberately through **Class A surfacing**.
 
 ### What does "Class A" mean?
@@ -64,6 +66,8 @@ Class A isn't only about looks. Clean, continuous surfaces:
 
 ### Class A surfacing services in India and the UAE
 India's automotive and two-wheeler industry, and the UAE's growing design and aftermarket sector, both need skilled surfacing support. VShark Solutions creates Class A surfaces from scans and design data for OEMs, tier suppliers and product designers. Explore our [Class A surfacing service](/services/class-a-surfacing) and [Class A projects](/portfolio/?service=class-a-surfacing).
+
+Surface work on a car body often starts from a scan of the vehicle; see [accessory and body-part fitment CAD from a scanned vehicle](/accessory-fitment-cad-from-scanned-vehicle).
 
 ### FAQ
 
