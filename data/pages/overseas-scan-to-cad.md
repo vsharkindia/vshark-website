@@ -74,9 +74,9 @@ Fair question. This is what you can expect.
 
 **Reference projects.** Examples of scan-to-CAD work, with client names withheld:
 
-![Grey 3D scan of a car boot lid with a rear spoiler designed on it in CAD, shown in green](img/services/rear-spoiler-design-on-grey-3d-scan.webp)
+![Grey 3D scan of an engine crankcase laid over its CAD model, shown in blue, to compare the two](img/portfolio/engine-crankcase-overlay.webp)
 
-*Car boot lid scan with a rear spoiler designed on it in CAD.*
+*Engine crankcase scan checked against the rebuilt CAD model.*
 
 ![Grey 3D scan of a tubular roll cage and chassis frame laid over its CAD model, shown in red, to compare the two](img/services/tube-chassis-grey-scan-over-cad-model.webp)
 
