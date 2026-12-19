@@ -12,7 +12,7 @@ crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send the part or a photo.
 cta_text: Send a photo of the part and the part it fits to, and we tell you what is needed and give a written quote. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s67&utm_content=hero-cta
+cta_href: contact.html
 wa_msg: Hi VShark, my machine part has no drawing: 
 service_ld: Machine and plant drawings from existing parts
 service_type: Drawings and STEP files for existing machine parts and machine sections
@@ -71,7 +71,7 @@ ad_landing: true
 | Wear-versus-design note | Shows where the part was worn and what shape we rebuilt, so the fit is your decision, not a guess |
 | STL or PLY mesh (on request) | Reference and visual checks |
 
-Fits and tolerances are agreed with you per part. Our inspection reports are normally delivered in 2 to 3 days; for a drawing and STEP rebuild we confirm the time after seeing the part and its mating part. We also offer CMM arm inspection for checking a made part. We quote per job and do not publish a price list. For our full process on a single part, see [how we rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s67&utm_content=body-s29).
+Fits and tolerances are agreed with you per part. Our inspection reports are normally delivered in 2 to 3 days; for a drawing and STEP rebuild we confirm the time after seeing the part and its mating part. We also offer CMM arm inspection for checking a made part. We quote per job and do not publish a price list. For our full process on a single part, see [how we rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering).
 
 ### What we can and cannot do
 **We can:**
@@ -91,9 +91,9 @@ Fits and tolerances are agreed with you per part. Our inspection reports are nor
 Before a part is scanned or rebuilt, make sure you own the design or are allowed to make the part. For your own old machine and your own spares, that is usually clear. If a patent or a supply agreement protects the part, or the drawing belongs to the maker under a contract, check the position first. We work for customers who own the part or may reproduce it, and we may ask you to confirm this. The CAD files we deliver to you are yours.
 
 ### Part of a wider service
-This page is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s67&utm_content=body-s28), and the same service is open to businesses in the UAE.
+This page is one use of our [3D scanning services in India](/3d-scanning-services-india), and the same service is open to businesses in the UAE.
 
-**Send the part or a photo.** Send a photo of the part and the part it fits to, and we tell you what is needed and give a written quote. [Send the part or a photo](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s67&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
+**Send the part or a photo.** Send a photo of the part and the part it fits to, and we tell you what is needed and give a written quote. [Send the part or a photo](/contact?service=reverse-engineering) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
 
 ### FAQ
 **Can you make a drawing of my machine part if I have no drawing?**

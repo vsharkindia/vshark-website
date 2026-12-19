@@ -11,8 +11,8 @@ crumb_label: Reverse engineering
 crumb_href: reverse-engineering-services-india.html
 active: services
 cta_title: Send us your tool.
-cta_text: Send a photo and a short description of your tool or part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-die-3d-scanning-india
+cta_text: Send photos, size, material and purpose of your tool or part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
+cta_href: contact.html
 wa_msg: Hi VShark, I need mould or die 3D scanning or reverse engineering for:
 service_ld: Mould and die 3D scanning and reverse engineering
 service_type: Reverse engineering
@@ -24,7 +24,7 @@ reviewed: 2026-11-08
 |---|---|
 | Mould or die with no CAD | A scan of the cavity, core or die face, rebuilt as a clean STEP model your tool room can machine from |
 | Worn or damaged tool | The scan compared with the original CAD or a good master, so you see where the tool has worn or moved, as a colour map |
-| Copy or repair of an existing tool | CAD of the working surfaces, so an insert or a repaired section can be made again (see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-spare)) |
+| Copy or repair of an existing tool | CAD of the working surfaces, so an insert or a repaired section can be made again (see [spare part with no drawing](/spare-part-no-drawing-reverse-engineering)) |
 | First-article and sample inspection | A PDF report for a moulded, cast or pressed part: deviation colour map, dimensions and GD&T callouts |
 | Tool check before it ships | A made mould, die or fixture compared with its CAD, so errors show before the first shot or stroke |
 | Patterns, core boxes and electrodes | CAD from a scan of the physical item, where the data was lost |
@@ -35,7 +35,7 @@ Tool types we can scan: injection moulds, die-casting dies, press tools and stam
 
 ### How a mould or die job runs
 1. **Brief.** You send a photo, the approximate size, the tool type, and what you want: CAD, an inspection or both. A sample part from the tool helps.
-2. **3D scan.** Handheld blue-laser scanning suits small to medium cavities, cores, inserts and tooling; optical-tracking scanning suits large tools. We scan at our Coimbatore facility or where the tool stands. Shiny or polished mould steel can change the method (a thin matt coating may be needed), so tell us the surface. For how we handle reflective surfaces, read [how to 3D scan shiny, reflective and dark parts](/blog/scanning-shiny-reflective-parts?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-shiny).
+2. **3D scan.** Handheld blue-laser scanning suits small to medium cavities, cores, inserts and tooling; optical-tracking scanning suits large tools. We scan at our Coimbatore facility or where the tool stands. Shiny or polished mould steel can change the method (a thin matt coating may be needed), so tell us the surface. For how we handle reflective surfaces, read [how to 3D scan shiny, reflective and dark parts](/blog/scanning-shiny-reflective-parts).
 3. **Mesh cleaning.** The scan is merged, cleaned and checked for gaps. The mesh can be delivered as STL or PLY.
 4. **CAD rebuild.** We rebuild the tool surfaces as clean, editable CAD from sections and features, not as a copy of the rough mesh. Fits, tolerances and parting-line features are agreed with you before work starts; we do not promise a tolerance until we have seen the tool and its job.
 5. **Check against the scan.** The finished CAD is compared with the scan and shown as a deviation colour map. Inspection reports are normally delivered in 2 to 3 days.
@@ -44,7 +44,7 @@ Tool types we can scan: injection moulds, die-casting dies, press tools and stam
 Shrinkage compensation, draft changes and tool design stay with your tool room. We supply the as-scanned geometry, the CAD and the inspection data.
 
 ### Scan, CMM arm or both
-For a freeform cavity, a core or a whole die face, a 3D scan captures the full surface. For datum-based features, bores, pin holes and tight dimensions, a portable CMM arm is the better tool, and some tool checks suit both. See our [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-cmm).
+For a freeform cavity, a core or a whole die face, a 3D scan captures the full surface. For datum-based features, bores, pin holes and tight dimensions, a portable CMM arm is the better tool, and some tool checks suit both. See our [CMM inspection services](/cmm-inspection-services).
 
 ![Portable CMM arm scanning a splined shaft to check a machined part against its CAD](img/services/cmm-arm-scanning-splined-shaft.webp)
 
@@ -58,10 +58,10 @@ We quote per job and do not publish a price list. The main drivers are:
 Send a photo and a short description and we reply with a written quote.
 
 ### Why scan first
-A scanner captures every curve of a cavity or die face, including freeform shapes that are hard to measure by hand, and it shows wear across the whole surface instead of at a few probe points. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every tool; we tell you the expected accuracy for your tool before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-why-scan).
+A scanner captures every curve of a cavity or die face, including freeform shapes that are hard to measure by hand, and it shows wear across the whole surface instead of at a few probe points. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every tool; we tell you the expected accuracy for your tool before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india).
 
 ### Part of a wider service
-This is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-re-hub). For cast parts and patterns, see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=mould-casting); for machine parts and spares, see [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s34&utm_content=mould-machinery). Working on vehicle parts and tooling? See [automotive 3D scanning and reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-auto). Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=mould-cost). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-tn). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-local). Choosing a provider? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-choose), or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-compare). Need a printed copy, master pattern or fixture from the scan? See [3D printing from your 3D scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s35&utm_content=mould-print). Rebuilding the scan as an editable model? Read [scan-to-CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s38&utm_content=mould-cad).
+This is one use of our [3D scanning services in India](/3d-scanning-services-india) and [reverse engineering services in India](/reverse-engineering-services-india). For cast parts and patterns, see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india); for machine parts and spares, see [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india). Working on vehicle parts and tooling? See [automotive 3D scanning and reverse engineering](/automotive-reverse-engineering-india). Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore). Choosing a provider? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore), or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom). Need a printed copy, master pattern or fixture from the scan? See [3D printing from your 3D scan](/3d-printing-from-scan-india). Rebuilding the scan as an editable model? Read [scan-to-CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).
 
 ### About us
 - Operating since December 2019, based in Coimbatore, Tamil Nadu; we travel to your site across India and serve the UAE as a service area.
@@ -69,7 +69,7 @@ This is one use of our [3D scanning services in India](/3d-scanning-services-ind
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your tool for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=mould-die) or email info@vsharksolutions.com.
+[Send a photo and a short description of your tool for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Can you 3D scan a mould or die and make CAD from it?**

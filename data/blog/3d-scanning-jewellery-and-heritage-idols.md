@@ -12,6 +12,8 @@ service: /industries/jewellery
 
 ![Gold pendant and 3D printed casting pattern](blog-images/3d-scanning-jewellery-and-heritage-idols/gold-pendant-and-3d-printed-casting-pattern.webp)
 
+The digital model can be repaired, resized, archived or used to make a casting master. VShark Solutions Pvt Ltd, based in Coimbatore, does this work for jewellers, artisans and heritage projects in India and the UAE.
+
 India's jewellery and temple-art traditions are among the most intricate in the world: filigree, granulation, deep relief carving and finely detailed deities. The **UAE**, a global hub for gold and jewellery trading, shares the same demand for craftsmanship at scale. **3D scanning** helps preserve, reproduce and develop these designs without losing the detail that makes them valuable.
 
 ### Why scan jewellery and idols?

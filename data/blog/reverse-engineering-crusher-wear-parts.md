@@ -63,6 +63,8 @@ The same approach works across processing plants:
 ### Mining and crushing support in India and the UAE
 From **Coimbatore**, we support quarries, cement plants and mining operations across South India and beyond. For **UAE and GCC** aggregate and construction-materials producers, we can arrange on-site scanning. Learn more about [reverse engineering](/services/reverse-engineering) or [WhatsApp us your part photos](https://wa.me/919514248525).
 
+If you need drawings for a whole machine section, not one liner, see [machine and plant drawings from existing parts](/machine-plant-drawings-from-existing-parts).
+
 ### FAQ
 
 **Can you scan liners while they're still installed?**

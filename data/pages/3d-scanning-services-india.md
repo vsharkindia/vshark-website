@@ -11,8 +11,8 @@ crumb_label: Services
 crumb_href: services/index.html
 active: services
 cta_title: Send us your part.
-cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=3d-scanning-services-india
+cta_text: Send photos, size, material and purpose of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in India for: 
 service_ld: 3D scanning services in India
 service_type: 3D scanning
@@ -34,12 +34,12 @@ reviewed: 2026-11-08
 
 | Service | What you get | Page |
 |---|---|---|
-| 3D scanning of parts | STL or PLY mesh | [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-service-table) |
-| Reverse engineering and scan to CAD | Editable STEP, IGES or Parasolid model | [Reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-service-table) |
-| Spare part with no drawing | Editable STEP model, checked against the scan | [Spare part with no drawing: how we rebuild it](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-service-table) |
-| Inspection and digital metrology, including portable CMM arm inspection ([CMM inspection services in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-service-cmm)) | PDF report with deviation colour map, dimensions and GD&T callouts | [Request a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-service-table) |
-| Building and structure scanning | Point cloud (E57, RCP, LAS); Revit modelling on request | [Request a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-service-table) |
-| 3D printing from your scan | FDM or SLA print of the scanned part | [Request a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-service-table) |
+| 3D scanning of parts | STL or PLY mesh | [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore) |
+| Reverse engineering and scan to CAD | Editable STEP, IGES or Parasolid model | [Reverse engineering services in India](/reverse-engineering-services-india) |
+| Spare part with no drawing | Editable STEP model, checked against the scan | [Spare part with no drawing: how we rebuild it](/spare-part-no-drawing-reverse-engineering) |
+| Inspection and digital metrology, including portable CMM arm inspection ([CMM inspection services in Coimbatore](/cmm-inspection-services)) | PDF report with deviation colour map, dimensions and GD&T callouts | [Request a quote](/contact) |
+| Building and structure scanning | Point cloud (E57, RCP, LAS); Revit modelling on request | [Request a quote](/contact) |
+| 3D printing from your scan | FDM or SLA print of the scanned part | [Request a quote](/contact) |
 
 Printing is offered as part of a scan job only.
 
@@ -62,7 +62,7 @@ If the part is small, you can also send it to us. Larger parts, heavy dies and f
 | Deviation colour map and report (PDF, normally in 2 to 3 days) | Comparing a made part against its CAD or a master |
 | Point cloud (E57, RCP, LAS) | Buildings, plant areas, large structures |
 
-Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-print). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-scan-cad).  Not sure which file to ask for (STL, STEP, IGES, Parasolid or the PDF report)? Read [what files you get from a 3D scan](/blog/3d-scan-file-formats?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s40&utm_content=hub-files).
+Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).  Not sure which file to ask for (STL, STEP, IGES, Parasolid or the PDF report)? Read [what files you get from a 3D scan](/blog/3d-scan-file-formats).
 
 ### Which scanning method fits?
 
@@ -70,7 +70,7 @@ Need a printed copy or fit-check of a scanned part? See [3D printing from your 3
 |---|---|
 | Small to medium parts, castings, moulds | Handheld blue-laser scanning |
 | Large parts where overall accuracy matters | Optical-tracking scanning |
-| Dimension checks against a drawing | Portable CMM arm inspection: see [CMM inspection services in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-cmm) |
+| Dimension checks against a drawing | Portable CMM arm inspection: see [CMM inspection services in Coimbatore](/cmm-inspection-services) |
 | Buildings and large structures | Terrestrial laser scanning |
 
 We pick the method after seeing your part. Shiny or dark surfaces and deep holes can change the method, so tell us what the surface is.
@@ -79,11 +79,11 @@ We pick the method after seeing your part. Shiny or dark surfaces and deep holes
 
 ### How accurate is 3D scanning?
 
-Accuracy depends on the scanner, the part and the set-up. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every part. We tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-accuracy) or how they compare in [JINUOSH Vertex vs Creaform, Shining 3D and GOM](/jinuosh-vertex-vs-creaform-shining-3d-gom?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-accuracy). For the numbers by model, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-accuracy-blog).
+Accuracy depends on the scanner, the part and the set-up. The JINUOSH Vertex handheld blue-laser scanners we distribute are specified by the maker at up to 0.020 mm (Vertex3D and Vertex3D Pro) and 0.025 mm (Vertex Tracker). That is a scanner specification, not a guarantee for every part. We tell you the expected accuracy for your part before we start. See the [JINUOSH Vertex scanners](/jinuosh-vertex-3d-scanner-india) or how they compare in [JINUOSH Vertex vs Creaform, Shining 3D and GOM](/jinuosh-vertex-vs-creaform-shining-3d-gom). For the numbers by model, read [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy).
 
 ### Industries
 
-Scanning and reverse engineering are used in automotive (see [automotive 3D scanning and reverse engineering in India](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=hub-auto)), rail, aerospace, energy, mould and die (see [mould and die 3D scanning and reverse engineering in India](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=hub-mould)), and machinery manufacturing (see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=hub-casting) and [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s34&utm_content=hub-machinery)) (industries listed by the scanner maker for this equipment). Tell us your part and we will say how the job would run.
+Scanning and reverse engineering are used in automotive (see [automotive 3D scanning and reverse engineering in India](/automotive-reverse-engineering-india)), rail, aerospace, energy, mould and die (see [mould and die 3D scanning and reverse engineering in India](/mould-die-3d-scanning-india)), and machinery manufacturing (see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india) and [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india)) (industries listed by the scanner maker for this equipment). Tell us your part and we will say how the job would run.
 
 ### What decides the cost of a 3D scan?
 
@@ -95,7 +95,7 @@ We quote per job and do not publish a price list. The main drivers are:
 - the output (a mesh is quicker than a full CAD model),
 - on-site work, travel and accommodation.
 
-Send a photo and a short description and we reply with a written quote. For the full list of what moves a quote, read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=hub-cost).
+Send a photo and a short description and we reply with a written quote. For the full list of what moves a quote, read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india).
 
 ### Based in Coimbatore, working across India
 
@@ -103,11 +103,11 @@ Send a photo and a short description and we reply with a written quote. For the 
 - Distributor of JINUOSH Vertex 3D scanners in India, so we know the equipment we use.
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
-- Based in Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-local) and [reverse engineering in Coimbatore](/reverse-engineering-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s49&utm_content=scan-hub-coimbatore). Choosing between providers? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-choose). Serving other cities from Coimbatore: [Pune](/3d-scanning-services-pune?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hub-pune), [Chennai](/3d-scanning-services-chennai?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hub-chennai), [Hyderabad](/3d-scanning-services-hyderabad?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hub-hyderabad) and [Bengaluru](/3d-scanning-services-bengaluru?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s51&utm_content=hub-bengaluru). For the UAE, see [3D scanning and reverse engineering for the UAE](/3d-scanning-services-uae?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=hub-uae). Buying a scanner instead? Read [how to choose a 3D scanner](/blog/how-to-choose-a-3d-scanner?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s39&utm_content=hub-choose-scanner).
+- Based in Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore) and [reverse engineering in Coimbatore](/reverse-engineering-coimbatore). Choosing between providers? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore). Serving other cities from Coimbatore: [Pune](/3d-scanning-services-pune), [Chennai](/3d-scanning-services-chennai), [Hyderabad](/3d-scanning-services-hyderabad) and [Bengaluru](/3d-scanning-services-bengaluru). For the UAE, see [3D scanning and reverse engineering for the UAE](/3d-scanning-services-uae). Buying a scanner instead? Read [how to choose a 3D scanner](/blog/how-to-choose-a-3d-scanner).
 
-Specific jobs: [machine and plant drawings from existing parts](/machine-plant-drawings-from-existing-parts?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-s67), [sample or broken part to a CAD model](/sample-or-broken-part-to-cad-model?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-s71), [accessory fitment CAD from a scanned vehicle](/accessory-fitment-cad-from-scanned-vehicle?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-s69) and [wrap and PPF patterns from a scan](/wrap-ppf-pattern-from-scan?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=hub-s68).
+Specific jobs: [machine and plant drawings from existing parts](/machine-plant-drawings-from-existing-parts), [sample or broken part to a CAD model](/sample-or-broken-part-to-cad-model), [accessory fitment CAD from a scanned vehicle](/accessory-fitment-cad-from-scanned-vehicle) and [wrap and PPF patterns from a scan](/wrap-ppf-pattern-from-scan).
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s28&utm_content=3d-scanning-services-india) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 

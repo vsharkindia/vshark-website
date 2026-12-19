@@ -11,8 +11,8 @@ crumb_label: 3D scanning
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
-cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve the UAE, Coimbatore, Tamil Nadu and the rest of India.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=3d-scanning-services-uae
+cta_text: Send photos, size, material and purpose of your part and we will quote the job in writing. We serve the UAE, Coimbatore, Tamil Nadu and the rest of India.
+cta_href: contact.html
 wa_msg: Hi VShark, I need 3D scanning in the UAE for:
 service_ld: 3D scanning and reverse engineering for the UAE
 service_type: 3D scanning, reverse engineering and scan to CAD
@@ -51,11 +51,11 @@ We offer on-site 3D scanning in the UAE. Send a photo of the part in place, its 
 - Most reports and models are ready 2 to 3 days after scanning
 
 ### Related pages
-- [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=uae-hub)
-- [Reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=uae-rel)
-- [Spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=uae-rel)
-- [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=uae-rel)
-- [What decides 3D scanning cost](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=uae-rel)
+- [3D scanning services in India](/3d-scanning-services-india)
+- [Reverse engineering services in India](/reverse-engineering-services-india)
+- [Spare part with no drawing](/spare-part-no-drawing-reverse-engineering)
+- [CMM inspection services](/cmm-inspection-services)
+- [What decides 3D scanning cost](/3d-scanning-cost-india)
 
 ### Why VShark Solutions
 - Serving the UAE: ship parts to our Coimbatore workshop, or book on-site scanning in the UAE.
@@ -63,7 +63,7 @@ We offer on-site 3D scanning in the UAE. Send a photo of the part in place, its 
 - Operating since December 2019.
 - Office hours 9 AM to 7 PM IST.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-12-s53&utm_content=3d-scanning-services-uae) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **Where do you work from for UAE customers?**

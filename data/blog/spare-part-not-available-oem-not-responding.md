@@ -70,7 +70,7 @@ A drawing from careful measuring is enough when the part is simple, unworn and s
 | Wear-versus-design note | States where the part was worn and what shape we rebuilt, so the fit is your decision, not a guess |
 | STL or PLY mesh (on request) | Reference and visual checks |
 
-Our inspection reports are normally delivered in 2 to 3 days. We do not state a delivery time for the drawing and STEP until we have seen the part. Fits and tolerances are agreed with you per part. We also offer CMM arm inspection for checking the made part. We quote per job and do not publish a price list. For the full process see [how we rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=blog-s29).
+Our inspection reports are normally delivered in 2 to 3 days. We do not state a delivery time for the drawing and STEP until we have seen the part. Fits and tolerances are agreed with you per part. We also offer CMM arm inspection for checking the made part. We quote per job and do not publish a price list. For the full process see [how we rebuild a spare part with no drawing](/spare-part-no-drawing-reverse-engineering).
 
 ![Scan-to-CAD overlay of a pump valve assembly, showing how a rebuilt model is checked against the scan](blog-images/spare-part-not-available-oem-not-responding/pump-valve-assembly-scan-to-cad-overlay.webp)
 
@@ -86,10 +86,10 @@ For a spare part, send this:
 Small parts can be sent to our Coimbatore facility; larger parts are scanned where they stand, in India and the UAE, and our service areas include Chennai, Coimbatore and Dubai.
 
 ### Part of a wider service
-This is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=blog-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=blog-re).
+This is one use of our [3D scanning services in India](/3d-scanning-services-india) and [reverse engineering services in India](/reverse-engineering-services-india).
 
 ### Machine waiting?
-Send a photo of the part and the part it fits to for a quote. [Send the photos](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s70&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
+Send a photo of the part and the part it fits to for a quote. [Send the photos](/contact?service=reverse-engineering) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us) so we can improve this page.
 
 ### FAQ
 **What can I do if a spare part is not available and the OEM is not responding?**

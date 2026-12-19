@@ -66,10 +66,10 @@ A common case is a cast or machined part that must be both sound and in toleranc
 ### What do we offer in India and the UAE?
 VShark Solutions Pvt Ltd offers 3D scan inspection, CMM arm inspection, reverse engineering and scan-to-CAD in India and the UAE, and our service areas include Chennai, Coimbatore and Dubai. Parts can be scanned at your site or sent to our workshop in Coimbatore. If what you describe needs NDT instead, we say so in the reply, so you do not pay for the wrong test.
 
-For method details see our [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94) page, our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94) page, and the related guide [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94). To get a quote, see [what to send](/blog/what-to-send-for-a-quote?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94).
+For method details see our [CMM inspection services](/cmm-inspection-services) page, our [3D scanning services in India](/3d-scanning-services-india) page, and the related guide [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection). To get a quote, see [what to send](/blog/what-to-send-for-a-quote).
 
 ### Send the part for an opinion
-**Have a part to scan, model or inspect? Send photos or drawings for a quote.** [Get a quote](/contact?service=digital-metrology&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s94&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. VShark Solutions Pvt Ltd, Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062, Tamil Nadu, India. Distributor of JINUOSH Vertex 3D scanners in India.
+**Have a part to scan, model or inspect? Send photos or drawings for a quote.** [Get a quote](/contact?service=digital-metrology) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. VShark Solutions Pvt Ltd, Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062, Tamil Nadu, India. Distributor of JINUOSH Vertex 3D scanners in India.
 
 ### FAQ
 

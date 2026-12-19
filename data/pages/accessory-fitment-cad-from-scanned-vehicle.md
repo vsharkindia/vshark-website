@@ -5,14 +5,14 @@ description: Accessory or body kit not fitting? We scan your vehicle and give bo
 h1: Accessory or Body Kit Not Fitting? <em>Get Body and Mount-Point CAD From a Scan of the Actual Vehicle</em>
 tag: ( Service ) — accessory fitment CAD
 lead: If you make bumpers, racks, body kits, roll cages or bike accessories and your first part never lines up, design it against the real vehicle. We scan the car or bike, or the zone you are working on, and give you CAD of the body surfaces and mount points. We then check your brackets, cut-outs and sensor clearances against the scan with a deviation check, so you find clashes on screen, not on the car. We do the scanning and CAD work in India and the UAE.
-image: img/portfolio/car-body-in-white-scan.webp
-image_alt: 3D scan of a car body in white, the base for designing accessory mount points against the real vehicle
+image: img/services/grey-3d-scan-of-car-body-in-white-for-accessory-design.webp
+image_alt: Grey 3D scan of a car body in white, the base for designing accessory mount points against the real vehicle
 crumb_label: 3D scanning services
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send the vehicle model and what you want to fit.
 cta_text: Send the model, year, variant, and a sketch or photos of the accessory, and we tell you what is needed and give a written quote. We serve India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s69&utm_content=hero-cta
+cta_href: contact.html
 wa_msg: Hi VShark, I need fitment CAD from a vehicle scan for: 
 service_ld: Accessory fitment CAD from a scanned vehicle
 service_type: Body surface and mount-point CAD from a 3D scan, with fit check
@@ -26,7 +26,7 @@ ad_landing: true
 - A fit-check report: your bracket or part model against the scan, with a deviation colour map and a list of clashes and gaps.
 - Flat patterns (DXF) of brackets and plates for laser cutting where your part needs them.
 
-![Bumper and lip modelled in CAD from a 3D scan of the vehicle, the base for designing mounts that line up](img/services/bumper-lip-cad-from-vehicle-scan.webp)
+![Front bumper lip designed in CAD, shown in red on a grey 3D scan of the car's front bumper, the base for mounts that line up](img/services/front-bumper-lip-design-on-grey-3d-scan.webp)
 
 ### Who is this for?
 - Makers of bumpers, bonnet scoops, fender flares, roof racks, side steps and body kits.
@@ -61,7 +61,7 @@ ad_landing: true
 - Any parts that must keep clear: sensors, cameras, lamps, tow points, hinges, bonnet and boot movement.
 - How many parts you plan to make, and whether other variants follow.
 
-![Coupe body panels rebuilt as CAD surfaces from a 3D scan, used to check an accessory against the real body](img/services/coupe-body-panels-scan-to-cad.webp)
+![Rear spoiler designed in CAD, shown in green on a grey 3D scan of the car's boot lid, to check the part against the body](img/services/rear-spoiler-design-on-grey-3d-scan.webp)
 
 ### What you receive
 | Deliverable | What it is for |
@@ -72,9 +72,9 @@ ad_landing: true
 | DXF flat patterns of brackets and plates (where relevant) | Laser or waterjet cutting |
 | STL or PLY mesh (on request) | Reference and visual checks |
 
-Fits and tolerances are agreed with you per job. We quote per job and do not publish a price list. For a flat pattern of vinyl or wrap film from a panel, see our [wrap and PPF pattern page](/wrap-ppf-pattern-from-scan?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s69&utm_content=body-s68). The same rebuild method for worn or missing parts is on our [drawings from existing parts page](/machine-plant-drawings-from-existing-parts?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s69&utm_content=body-s67).
+Fits and tolerances are agreed with you per job. We quote per job and do not publish a price list. For a flat pattern of vinyl or wrap film from a panel, see our [wrap and PPF pattern page](/wrap-ppf-pattern-from-scan). The same rebuild method for worn or missing parts is on our [drawings from existing parts page](/machine-plant-drawings-from-existing-parts).
 
-![Tube chassis scan compared with its CAD model using a deviation check](img/services/tube-chassis-scan-vs-cad.webp)
+![Grey 3D scan of a tubular roll cage and chassis frame laid over its CAD model, shown in red, to compare the two](img/services/tube-chassis-grey-scan-over-cad-model.webp)
 
 ### What we can and cannot do
 **We can:**
@@ -95,9 +95,9 @@ Fits and tolerances are agreed with you per job. We quote per job and do not pub
 Design your own accessory against the data we give you. Do not use our work to reproduce another maker's part unless you have the right to. We may ask you to confirm this. The CAD files we deliver to you are yours.
 
 ### Part of a wider service
-This page is one use of our [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s69&utm_content=body-s28), and the same work is open to businesses in the UAE.
+This page is one use of our [3D scanning services in India](/3d-scanning-services-india), and the same work is open to businesses in the UAE.
 
-**Send the vehicle model and what you want to fit.** Send the model, year, variant, and a sketch or photos of the accessory, and we tell you what is needed and give a written quote. [Send the vehicle model and what you want to fit](/contact?service=reverse-engineering&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s69&utm_content=cta-end) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us).
+**Send the vehicle model and what you want to fit.** Send the model, year, variant, and a sketch or photos of the accessory, and we tell you what is needed and give a written quote. [Send the vehicle model and what you want to fit](/contact?service=reverse-engineering) or WhatsApp / call +91 95142 48525, info@vsharksolutions.com. Please say how you found us (what you typed in Google or where you saw us).
 
 ### FAQ
 **My body kit or accessory does not fit properly. Can a scan help?**

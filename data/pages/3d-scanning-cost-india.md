@@ -4,15 +4,15 @@ title_tag: 3D Scanning Cost in India: What Sets the Price | VShark
 description: 3D scanning cost in India depends on part size, accuracy, surface finish, file type and delivery location. Send a photo of your part for a written quote.
 h1: <em>3D Scanning Cost</em> in India: What Decides the Quote
 tag: ( Guide ) — 3D scanning cost
-lead: The cost of 3D scanning in India depends on the size and complexity of the part, the accuracy you need, the surface, the output you want (mesh, CAD model or inspection report), how many parts there are, and whether we work at our Coimbatore facility or at your site. VShark Solutions Pvt Ltd quotes each job in writing and does not publish a price list, because no two parts are alike. Send a photo and a short description and we reply with a written quote.
+lead: There is no single rate for 3D scanning in India. The cost depends on part size and complexity, the accuracy you need, the surface, the output (mesh, CAD model or inspection report), the number of parts and where the work is done. VShark Solutions Pvt Ltd, based in Coimbatore, quotes each job in writing after seeing a photo and a short description.
 image: img/portfolio/3d-scan-of-a-pump-valve-assembly.webp
 image_alt: 3D scan data of a pump valve assembly, the kind of output a 3D scanning quote is built around
 crumb_label: 3D scanning services
 crumb_href: 3d-scanning-services-india.html
 active: services
 cta_title: Send us your part.
-cta_text: Send a photo and a short description of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=3d-scanning-cost-india
+cta_text: Send photos, size, material and purpose of your part and we will quote the job in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
+cta_href: contact.html
 wa_msg: Hi VShark, I would like a quote for 3D scanning of:
 service_ld: 3D scanning in India: how the cost is decided
 service_type: 3D scanning
@@ -30,12 +30,12 @@ A small part that needs only an STL mesh is a lighter job than a large cast hous
 | Accuracy and tolerance | The tighter the tolerance you need, the more careful the set-up and checking. We confirm the expected accuracy for your part before we start. |
 | Surface | Shiny, dark or transparent surfaces can change the method and add preparation. Tell us the material and finish. |
 | Output | A mesh (STL, PLY) is quicker than a full CAD model. A STEP model rebuilt from sections and features takes more work than a mesh. An inspection report adds the comparison and the PDF. |
-| Scan only, scan to CAD or inspection | Scanning, reverse engineering (scan to CAD) and inspection are different jobs with different effort. See the [3D scanning services](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-services) we offer. |
+| Scan only, scan to CAD or inspection | Scanning, reverse engineering (scan to CAD) and inspection are different jobs with different effort. See the [3D scanning services](/3d-scanning-services-india) we offer. |
 | Number of parts | Several parts of the same kind, scanned in one visit, are planned differently from a single part. |
 | Turnaround | Inspection reports are normally delivered in 2 to 3 days. If you need a job faster than usual, say so when you ask. |
 | File formats | STL or PLY mesh, STEP, IGES or Parasolid CAD, PDF report, or point cloud for buildings. The more finished the file, the more work behind it. |
 | Location and travel | Work at our Coimbatore facility is quoted without travel. On-site work adds travel and accommodation, which are quoted separately. |
-| Extras | A portable CMM arm for datum-based features or tight dimensions, or a 3D print of the scanned part, are quoted with the job (see [CMM inspection services](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-cmm)). |
+| Extras | A portable CMM arm for datum-based features or tight dimensions, or a 3D print of the scanned part, are quoted with the job (see [CMM inspection services](/cmm-inspection-services)). |
 
 ![Editable CAD model of a pump valve assembly rebuilt from a 3D scan](img/portfolio/cad-model-of-a-pump-valve-assembly.webp)
 
@@ -47,11 +47,11 @@ Sample work shown on our website.
 | Job | What mainly sets the effort |
 |---|---|
 | 3D scan of a part to an STL mesh | Part size, surface and number of parts |
-| Reverse engineering to STEP CAD | Complexity of the shape and how editable the model must be; see [reverse engineering in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-re) |
-| Spare part with no drawing | Part complexity, fits and whether it is one part or a set; see [spare part reverse engineering](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-spare) |
+| Reverse engineering to STEP CAD | Complexity of the shape and how editable the model must be; see [reverse engineering in India](/reverse-engineering-services-india) |
+| Spare part with no drawing | Part complexity, fits and whether it is one part or a set; see [spare part reverse engineering](/spare-part-no-drawing-reverse-engineering) |
 | Inspection report | Number of features, the CAD or master to compare with, and the tolerances to report |
 | On-site scan at your plant | Size and position of the equipment, access, travel and accommodation |
-| 3D print from a scan | The scan comes first; printing is quoted as part of that job; see [3D printing from your scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-print) |
+| 3D print from a scan | The scan comes first; printing is quoted as part of that job; see [3D printing from your scan](/3d-printing-from-scan-india) |
 
 ![3D scan data of a pump valve assembly, the mesh output of a scanning job](img/portfolio/3d-scan-of-a-pump-valve-assembly.webp)
 
@@ -76,7 +76,7 @@ A complete enquiry makes the quote exact instead of approximate. Send:
 - The tolerance or fit that matters, if you know it.
 - How many parts, and where they are (our Coimbatore facility or your site; the city).
 - When you need the result.
-[Send a photo and these details](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-quote) or email info@vsharksolutions.com.
+[Send a photo and these details](/contact) or email info@vsharksolutions.com.
 
 ### How to keep the cost sensible
 - Tell us the output you actually need. If a mesh is enough, you do not need a full CAD model.
@@ -86,7 +86,7 @@ A complete enquiry makes the quote exact instead of approximate. Send:
 - Say if an on-site visit can cover more than one part at your plant.
 
 ### Industries and related pages
-The same drivers apply across sectors. See [automotive 3D scanning and reverse engineering](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-auto), [mould and die scanning](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-mould), [casting and foundry scanning](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-casting) and [industrial machinery and spare parts](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-machinery). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-tn). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-local). Comparing providers? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-choose). For all services, see [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-hub) and [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cost-re-hub).
+The same drivers apply across sectors. See [automotive 3D scanning and reverse engineering](/automotive-reverse-engineering-india), [mould and die scanning](/mould-die-3d-scanning-india), [casting and foundry scanning](/casting-foundry-3d-scanning-india) and [industrial machinery and spare parts](/industrial-machinery-spare-parts-3d-scanning-india). In Tamil Nadu? See [reverse engineering in Tamil Nadu](/reverse-engineering-services-tamil-nadu). In Coimbatore? See [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore). Comparing providers? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore). For all services, see [3D scanning services in India](/3d-scanning-services-india) and [reverse engineering services in India](/reverse-engineering-services-india).
 
 ### About us
 - Operating since December 2019, based in Coimbatore, Tamil Nadu; we travel to your site across India and serve the UAE as a service area.
@@ -94,7 +94,7 @@ The same drivers apply across sectors. See [automotive 3D scanning and reverse e
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
-[Send a photo and a short description of your part for a quote](/contact?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=3d-scanning-cost-india) or email info@vsharksolutions.com.
+[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
 **How much does 3D scanning cost in India?**

@@ -16,7 +16,7 @@ Handheld 3D scanner accuracy is the measurement error the maker states for the s
 
 *Last reviewed: November 2026*
 
-For the general explainer on accuracy, precision and resolution, read [how accurate is 3D scanning](/blog/how-accurate-is-3d-scanning?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=blog-howaccurate). This page is about handheld scanners and the JINUOSH Vertex models.
+For the general explainer on accuracy, precision and resolution, read [how accurate is 3D scanning](/blog/how-accurate-is-3d-scanning). This page is about handheld scanners and the JINUOSH Vertex models.
 
 ### What does the maker state for each Vertex model?
 Resolution, accuracy and volumetric accuracy are different numbers, and the general differences are covered in the explainer above. Here is what the maker states for each handheld model. These are the maker's stated values (JINUOSH brochure, received 2026-10-22), not VShark guarantees and not a promise for a given job.
@@ -37,7 +37,7 @@ For large parts the maker also states a figure with photogrammetry, where a fram
 ### What changes accuracy on a real part?
 The stated figures come from test conditions. On your part, these decide the outcome:
 - **Part size:** a bigger part means more accumulated error, unless photogrammetry or a tracking system is used.
-- **Surface:** shiny, dark or transparent surfaces scatter or absorb light. Blue-laser scanners handle many of them. Our Vertex3D and Vertex3D Pro scan shiny and polished steel, and a light, removable matte spray is used on the hardest cases. For the full workflow, read [how to 3D scan shiny, reflective and dark parts](/blog/scanning-shiny-reflective-parts?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=blog-accuracy-shiny).
+- **Surface:** shiny, dark or transparent surfaces scatter or absorb light. Blue-laser scanners handle many of them. Our Vertex3D and Vertex3D Pro scan shiny and polished steel, and a light, removable matte spray is used on the hardest cases. For the full workflow, read [how to 3D scan shiny, reflective and dark parts](/blog/scanning-shiny-reflective-parts).
 - **Temperature:** parts and scanners expand and contract. The maker states an operating range of -10 degrees C to 40 degrees C, and the best results need a stable temperature inside it.
 - **Markers:** reflective markers placed well keep the alignment steady. A poor layout lets error creep in.
 - **Calibration:** the scanner must be calibrated, and the calibration board is part of the Vertex3D kit.
@@ -58,7 +58,7 @@ A common metrology rule is that the measuring system should be several times mor
 | About +/-0.1 mm (machined parts, precision mouldings) | Usually, with a good setup |
 | Around +/-0.01 to 0.02 mm (bearing seats, precision fits) | Use a CMM for those features and scan the rest |
 
-This table is a rule of thumb, not a guarantee. The right answer comes from your drawing and part size. For the scan versus CMM choice, read [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=blog-cmm), or see our [CMM inspection services in Coimbatore](/cmm-inspection-services?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=cmm-page).
+This table is a rule of thumb, not a guarantee. The right answer comes from your drawing and part size. For the scan versus CMM choice, read [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection), or see our [CMM inspection services in Coimbatore](/cmm-inspection-services).
 
 ![JINUOSH Vertex3D handheld blue laser 3D scanner, front view](blog-images/handheld-3d-scanner-accuracy/jinuosh-vertex3d-handheld-blue-laser-3d-scanner-front.webp)
 
@@ -67,14 +67,14 @@ This table is a rule of thumb, not a guarantee. The right answer comes from your
 - **Vertex Tracker:** large or long parts where a tracking system keeps the error from accumulating, and a wider scanning field is useful.
 - **CMM arm instead:** features held to about +/-0.01 to 0.02 mm.
 
-Source: JINUOSH brochure, as the maker's stated values. VShark is a distributor of JINUOSH. Full details are on our [JINUOSH Vertex 3D scanner page](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=vertex-page). If you are still choosing a provider, read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=choose) and [how the JINUOSH Vertex compares with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=compare).
+Source: JINUOSH brochure, as the maker's stated values. VShark is a distributor of JINUOSH. Full details are on our [JINUOSH Vertex 3D scanner page](/jinuosh-vertex-3d-scanner-india). If you are still choosing a provider, read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore) and [how the JINUOSH Vertex compares with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom).
 
 ![JINUOSH Vertex3D Series scanner with a colour deviation map of a cast part and 0.020 mm accuracy claim](blog-images/handheld-3d-scanner-accuracy/jinuosh-vertex3d-series-accuracy-poster.webp)
 
 ### Where can you get a handheld scan with a proof report?
-VShark Solutions scans from Coimbatore, India, and serves clients in the UAE as a service area. We cover [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=hub-scanning), [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=hub-re) [mould and die 3D scanning](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=blog-accuracy-mould) and [how we rebuild a spare part that has no drawing](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=spare-part). Ask: "Can you measure my part, at this size, to this tolerance, and show me the proof?" A good partner answers with a setup and a report. Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=blog-accuracy-print). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=blog-accuracy-scan-cad).
+VShark Solutions scans from Coimbatore, India, and serves clients in the UAE as a service area. We cover [3D scanning services in India](/3d-scanning-services-india), [reverse engineering services in India](/reverse-engineering-services-india) [mould and die 3D scanning](/mould-die-3d-scanning-india) and [how we rebuild a spare part that has no drawing](/spare-part-no-drawing-reverse-engineering). Ask: "Can you measure my part, at this size, to this tolerance, and show me the proof?" A good partner answers with a setup and a report. Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).
 
-Have a part and a tolerance? Send a drawing or a photo through the [contact form](/contact?service=3d-scanning&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s36&utm_content=cta-end) or email info@vsharksolutions.com.
+Have a part and a tolerance? Send a drawing or a photo through the [contact form](/contact?service=3d-scanning) or email info@vsharksolutions.com.
 
 ### FAQ
 

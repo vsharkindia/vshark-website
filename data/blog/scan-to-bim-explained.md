@@ -12,6 +12,8 @@ service: /services/scan-to-bim
 
 ![Terrestrial laser scanning of a pump room for Scan to BIM](blog-images/scan-to-bim-explained/terrestrial-laser-scanning-of-a-pump-room-for-scan-to-bim.webp)
 
+Scan to BIM is also called scan to Revit, and the model is built to an agreed Level of Development (LOD). VShark Solutions Pvt Ltd, based in Coimbatore, offers it for projects in India and the UAE.
+
 Most buildings and plants don't match their drawings. Pipes get rerouted, equipment is replaced, walls move, and the "as-built" drawings were never updated, if they existed at all. When it's time to **renovate, expand, retrofit or manage** the facility, designers end up working from guesses.
 
 **Scan to BIM** fixes this by capturing the real site with laser scanners and converting that data into an accurate **Building Information Model (BIM)**. VShark handles both parts: we laser-scan the site, or work from your existing point cloud, and turn it into a clean, usable **Revit model**.

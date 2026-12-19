@@ -12,7 +12,7 @@ crumb_href: services/digital-metrology.html
 active: services
 cta_title: Send us your drawing.
 cta_text: Send the drawing and a photo of your part and we will quote the inspection in writing. We serve Coimbatore, Tamil Nadu, India and the UAE.
-cta_href: contact.html?service=cmm-inspection&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-cta
+cta_href: contact.html?service=cmm-inspection
 wa_msg: Hi VShark, I need CMM inspection for: 
 service_ld: CMM inspection services in Coimbatore
 service_type: CMM arm inspection
@@ -42,9 +42,9 @@ ad_landing: true
 
 ### CMM arm or 3D scan: which should you choose?
 
-Choose **CMM arm measurement** for datum-based features, bores, hole positions, tight tolerances and a drawing that asks for specific dimensions. Choose a **3D scan** for castings, moulded parts, sheet metal and freeform shapes where you need to see the whole surface, or when there is no CAD. Use **both** when a part has a few critical dimensions and a complex form: the scan shows overall form, and the arm checks the features that matter most. We confirm the method before we quote. For the full comparison, read [3D Scanning vs CMM Inspection: Which Method Fits Your Part?](/blog/3d-scanning-vs-cmm-inspection) and, for scanner specifications, [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-accuracy).
+Choose **CMM arm measurement** for datum-based features, bores, hole positions, tight tolerances and a drawing that asks for specific dimensions. Choose a **3D scan** for castings, moulded parts, sheet metal and freeform shapes where you need to see the whole surface, or when there is no CAD. Use **both** when a part has a few critical dimensions and a complex form: the scan shows overall form, and the arm checks the features that matter most. We confirm the method before we quote. For the full comparison, read [3D Scanning vs CMM Inspection: Which Method Fits Your Part?](/blog/3d-scanning-vs-cmm-inspection) and, for scanner specifications, [handheld 3D scanner accuracy](/blog/handheld-3d-scanner-accuracy).
 
-If you need a CAD model of a part first, see [reverse engineering services in India](/reverse-engineering-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-re). For moulds and dies, see [mould and die 3D scanning and reverse engineering in India](/mould-die-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s32&utm_content=cmm-mould). For cast parts and patterns, see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s33&utm_content=cmm-casting). For machine parts and spares, see [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s34&utm_content=cmm-machinery). For car parts and tooling, see [automotive 3D scanning and reverse engineering in India](/automotive-reverse-engineering-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s31&utm_content=cmm-auto). If a worn spare has no drawing, see [spare part with no drawing: how we rebuild it](/spare-part-no-drawing-reverse-engineering?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-spare). Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-print). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-scan-cad).
+If you need a CAD model of a part first, see [reverse engineering services in India](/reverse-engineering-services-india). For moulds and dies, see [mould and die 3D scanning and reverse engineering in India](/mould-die-3d-scanning-india). For cast parts and patterns, see [casting and foundry 3D scanning and inspection in India](/casting-foundry-3d-scanning-india). For machine parts and spares, see [industrial machinery 3D scanning and spare parts in India](/industrial-machinery-spare-parts-3d-scanning-india). For car parts and tooling, see [automotive 3D scanning and reverse engineering in India](/automotive-reverse-engineering-india). If a worn spare has no drawing, see [spare part with no drawing: how we rebuild it](/spare-part-no-drawing-reverse-engineering). Need a printed copy or fit-check of a scanned part? See [3D printing from your 3D scan](/3d-printing-from-scan-india). For how a scan becomes an editable model, read [scan to CAD in SolidWorks](/blog/scan-to-cad-in-solidworks).
 
 ![3D scan data of a car wheel on a laptop screen next to the physical wheel](img/services/3d-scan-data-car-wheel-on-screen.webp)
 
@@ -78,19 +78,19 @@ Send the drawing and a photo and we reply with a written quote.
 
 ### Where do we work?
 
-We inspect at our Coimbatore facility, or travel to your plant in Coimbatore and across India, with travel and accommodation extra for on-site jobs. This suits large castings, fixtures and installed parts that cannot be moved. Clients in the UAE are served as a service area. We also scan and reverse engineer: see [3D scanning services in India](/3d-scanning-services-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-hub) and [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-local).
+We inspect at our Coimbatore facility, or travel to your plant in Coimbatore and across India, with travel and accommodation extra for on-site jobs. This suits large castings, fixtures and installed parts that cannot be moved. Clients in the UAE are served as a service area. We also scan and reverse engineer: see [3D scanning services in India](/3d-scanning-services-india) and [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore).
 
 ### Why VShark Solutions
 
 - Based in Coimbatore since December 2019
 - One team for CMM arm inspection, 3D scanning, reverse engineering and CAD
-- We are a distributor of JINUOSH Vertex 3D scanners in India, so we know scanning equipment well ([JINUOSH Vertex 3D scanners](/jinuosh-vertex-3d-scanner-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-vertex))
-- Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s17&utm_content=cmm-cost).
-- Choosing a provider? Read [how to choose a 3D scanning service in Coimbatore](/best-3d-scanning-service-coimbatore?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-choose) and [JINUOSH Vertex compared with Creaform, Shining 3D and GOM](/jinuosh-vertex-vs-creaform-shining-3d-gom?utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-compare)
+- We are a distributor of JINUOSH Vertex 3D scanners in India, so we know scanning equipment well ([JINUOSH Vertex 3D scanners](/jinuosh-vertex-3d-scanner-india))
+- Wondering what it will cost? Read [3D scanning cost in India: what decides the quote](/3d-scanning-cost-india).
+- Choosing a provider? Read [how to choose a 3D scanning service in Coimbatore](/best-3d-scanning-service-coimbatore) and [JINUOSH Vertex compared with Creaform, Shining 3D and GOM](/jinuosh-vertex-vs-creaform-shining-3d-gom)
 
 ### Get a quote
 
-Have a part to inspect? Send the drawing and a photo through the [contact form](/contact?service=cmm-inspection&utm_source=website&utm_medium=seo&utm_campaign=2026-11-s18&utm_content=cmm-cta-end) or email info@vsharksolutions.com.
+Have a part to inspect? Send the drawing and a photo through the [contact form](/contact?service=cmm-inspection) or email info@vsharksolutions.com.
 
 ### FAQ
 
