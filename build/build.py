@@ -299,7 +299,7 @@ def footer(P, msg=WA_DEFAULT, direct_call=False):
         <span class="mono muted">Services</span>
         {svc_links}
         <span class="mono muted">Locations</span>
-        <a href="{P}3d-scanning-services-hyderabad.html">Hyderabad</a><a href="{P}3d-scanning-services-chennai.html">Chennai</a><a href="{P}3d-scanning-services-bengaluru.html">Bengaluru</a><a href="{P}3d-scanning-services-pune.html">Pune</a><a href="{P}3d-scanning-cost-india.html">3D scanning cost in India</a>
+        <a href="{P}3d-scanning-services-coimbatore.html">Coimbatore</a><a href="{P}3d-scanning-services-chennai.html">Chennai</a><a href="{P}3d-scanning-services-bengaluru.html">Bengaluru</a><a href="{P}3d-scanning-services-hyderabad.html">Hyderabad</a><a href="{P}3d-scanning-services-pune.html">Pune</a><a href="{P}3d-scanning-services-uae.html">UAE</a><a href="{P}3d-scanning-cost-india.html">3D scanning cost in India</a>
       </div>
       <div class="footer__contact">
         <span class="mono muted">Contact</span>
