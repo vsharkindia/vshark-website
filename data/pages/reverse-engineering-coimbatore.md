@@ -17,7 +17,7 @@ wa_msg: Hi VShark, I need reverse engineering in Coimbatore for:
 service_ld: Reverse engineering in Coimbatore
 service_type: Reverse engineering
 area_cities:
-reviewed: 2026-11-08
+reviewed: 2026-12-22
 ad_landing: true
 ---
 ### Where we are and how to reach us
@@ -64,6 +64,21 @@ Typical Coimbatore jobs:
 - Vehicle parts. See [automotive reverse engineering](/automotive-reverse-engineering-india).
 - A one-off part you also want printed from the scan. See [3D printing from your scan](/3d-printing-from-scan-india).
 
+### How a spare-part rebuild runs in Coimbatore
+1. Send a photo of the worn or broken part, the mating part if you have it, and what the part does.
+2. We reply in writing with the route (bring-in, plant visit or courier) and a quote.
+3. We scan the part and build an editable STEP model, with 2D drawings if you need them.
+4. We check the model against the scan and send the files, so your tool room or local shop can make the part.
+
+### What you can ask for
+| Need | Output |
+|---|---|
+| Make a new part like the old one | STEP model and 2D drawings (PDF or DXF) |
+| Improve a part that keeps failing | Model of the original plus a note on the wear points, redesign agreed with you |
+| Prove the new part fits | Deviation report of the made part against the model |
+
+For the shape-only job with no CAD, see [3D scanning in Coimbatore](/3d-scanning-services-coimbatore).
+
 ### Inspection and 3D scanning in Coimbatore
 If you need a part checked against a drawing or CAD instead of rebuilt, see [CMM arm inspection in Coimbatore](/cmm-inspection-services). For scanning alone, see [3D scanning services in Coimbatore](/3d-scanning-services-coimbatore) and [3D scanning services in India](/3d-scanning-services-india). Choosing between providers? Read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore) or [compare JINUOSH Vertex with other scanner brands](/jinuosh-vertex-vs-creaform-shining-3d-gom). Outside Coimbatore? See [reverse engineering services in Tamil Nadu](/reverse-engineering-services-tamil-nadu).
 
@@ -75,7 +90,12 @@ If you need a part checked against a drawing or CAD instead of rebuilt, see [CMM
 - Office hours 9 AM to 7 PM.
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 
-[Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
+### Get a written quote
+**Send photos, size, material and purpose.** We reply with the route and a written quote.
+
+[Request a quote](/contact) · [What to send for a quote](/blog/what-to-send-for-a-quote/)
+
+Or email info@vsharksolutions.com.
 
 VShark Solutions Pvt Ltd, Rajiv Gandhi Nagar, Neelambur, Coimbatore 641062, Tamil Nadu, India.
 
@@ -103,3 +123,9 @@ An editable STEP model that opens in your own CAD software, and on request IGES 
 
 **Do you also do 3D scanning and CMM inspection in Coimbatore?**
 Yes. We offer 3D scanning, scan to CAD and CMM arm inspection from the same Coimbatore facility. See our Coimbatore 3D scanning and CMM inspection pages for details.
+
+**Can you make the part itself?**
+We deliver the model and drawings. Your own shop or a local tool room can make the part from them, and we check the made part against the model if you want.
+
+**Do I need a drawing to start?**
+No. A part and a photo are enough. Any old drawing or CAD file still helps us check the result.
