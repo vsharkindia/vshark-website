@@ -94,6 +94,8 @@ The same drivers apply across sectors. See [automotive 3D scanning and reverse e
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
+Sending parts from Maharashtra? See [3D scanning services in Pune](/3d-scanning-services-pune).
+
 [Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ

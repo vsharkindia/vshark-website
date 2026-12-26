@@ -69,6 +69,8 @@ This is one use of our [3D scanning services in India](/3d-scanning-services-ind
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
+Run a tool room in Maharashtra? See [3D scanning services in Pune](/3d-scanning-services-pune) for worn inserts and dies.
+
 [Send a photo and a short description of your tool for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ
