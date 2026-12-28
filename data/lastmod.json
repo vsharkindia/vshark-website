@@ -68,12 +68,12 @@
   "hash": "39fa0ec37a3045590813fec94081cc2406427d8b"
  },
  "blog/3d-scanning-vs-cmm-inspection/index.html": {
-  "date": "2026-12-19",
-  "hash": "daaf640518a50b7779c2df2d3390e50e12047839"
+  "date": "2026-12-28",
+  "hash": "1a209a12e9e5dbd5fbc658c75bc8610018c5043b"
  },
  "blog/ai-scan-to-cad-vs-engineer-checked-cad/index.html": {
-  "date": "2026-12-19",
-  "hash": "263fb2d5f6c892922f48b91d2d22ee254e850d0c"
+  "date": "2026-12-28",
+  "hash": "bdc4bc9c972869754108bfaeb6a3ef1017d25878"
  },
  "blog/category/3d-printing/index.html": {
   "date": "2026-12-19",
@@ -96,20 +96,28 @@
   "hash": "fe77908b3f568c4b31dfe718fdd44c66eebb080f"
  },
  "blog/category/reverse-engineering/index.html": {
-  "date": "2026-12-19",
-  "hash": "fe7a889bd636ca4b2d8754fd24948d9260794e19"
+  "date": "2026-12-28",
+  "hash": "4b85e560ec0b968c1f8eaa2af6e2ce540c696438"
+ },
+ "blog/category/reverse-engineering/page/2/index.html": {
+  "date": "2026-12-28",
+  "hash": "3705d9d34adae268e37e2296fe03573561bfedc0"
  },
  "blog/category/scan-to-bim/index.html": {
   "date": "2026-12-19",
   "hash": "e20d308f4e1ca972b4843bc449353d16fd36e761"
  },
  "blog/choosing-a-handheld-3d-scanner-india/index.html": {
-  "date": "2026-12-19",
-  "hash": "005629cc20a61d84a66a3ee16bf20d3cc6666538"
+  "date": "2026-12-28",
+  "hash": "c667c17b6cb7e18da4fa23bc42030586827b64cb"
+ },
+ "blog/excavator-jcb-parts-scan-to-cad-no-drawing/index.html": {
+  "date": "2026-12-28",
+  "hash": "900c0527dbbf33ab8f6a8cc9330f46268c6b7fd0"
  },
  "blog/from-3d-scan-to-3d-print/index.html": {
-  "date": "2026-12-19",
-  "hash": "74f05fe36e76a5f87766d47ce8cabafc3ef62867"
+  "date": "2026-12-28",
+  "hash": "b1d0eb64c0dd419459660bf38843ee6675fd7eba"
  },
  "blog/handheld-3d-scanner-accuracy/index.html": {
   "date": "2026-12-19",
@@ -124,64 +132,68 @@
   "hash": "54322b82b5baa593821df646eb027652229b3351"
  },
  "blog/index.html": {
-  "date": "2026-12-19",
-  "hash": "03d9cc3a8082eee4689e3fe1556e18fa11711c51"
+  "date": "2026-12-28",
+  "hash": "d377a90aa184b88b3a197cae5c3f9fc5ec772d49"
+ },
+ "blog/mesh-to-step-what-to-do-next/index.html": {
+  "date": "2026-12-28",
+  "hash": "1b61232c8146a226cd10ef6ffd7e569c4706adab"
  },
  "blog/ndt-vs-3d-inspection-crack-detection/index.html": {
-  "date": "2026-12-19",
-  "hash": "685e72b6f552ffd02ba5f1c6d22d6f7d011c2eaf"
+  "date": "2026-12-28",
+  "hash": "bac50d835621262fb3e1ad845100c6dbdc3e1f25"
  },
  "blog/old-car-spare-part-no-drawing/index.html": {
-  "date": "2026-12-19",
-  "hash": "23378078c0279daff17bbb580731567a44457bb3"
+  "date": "2026-12-28",
+  "hash": "23ca2dec646e48c8576fff901914b9d6d13ee282"
  },
  "blog/page/2/index.html": {
-  "date": "2026-12-19",
-  "hash": "0e53989ce30f74976425c850c564f3ac87a4bdf8"
+  "date": "2026-12-28",
+  "hash": "339d71407e3abb10c05b011628503177b727af64"
  },
  "blog/page/3/index.html": {
-  "date": "2026-12-19",
-  "hash": "397644917d309da520be63efcfa2971504d3903f"
+  "date": "2026-12-28",
+  "hash": "0921af6b89b5bf02e30e7e64eb37f1b0ccf40c4f"
  },
  "blog/reverse-engineering-crusher-wear-parts/index.html": {
-  "date": "2026-12-19",
-  "hash": "846dda611705b75031b05a9602b4bfa0ab73a75b"
+  "date": "2026-12-28",
+  "hash": "8c565d8592ee408a30677d299cad2b67c8bac6ec"
  },
  "blog/reverse-engineering-obsolete-spare-parts/index.html": {
-  "date": "2026-12-19",
-  "hash": "743d76b9b5bdd038305122f4175f0cba9750ea6f"
+  "date": "2026-12-28",
+  "hash": "261181a31d0542db9484ca87e937629fc1027460"
  },
  "blog/scan-to-bim-explained/index.html": {
-  "date": "2026-12-19",
-  "hash": "9156767efd2452997212b8339cd8f268e2e8e3c0"
+  "date": "2026-12-28",
+  "hash": "3c97d55426b83542f4901a8011653633152d9281"
  },
  "blog/scan-to-cad-in-solidworks/index.html": {
-  "date": "2026-12-19",
-  "hash": "0078a965847f52face0a82d5b0f5f9d83ac3fbe3"
+  "date": "2026-12-28",
+  "hash": "8f5fd6cbd29119b3e264c298c64d6a87e15796b1"
  },
  "blog/scanning-shiny-reflective-parts/index.html": {
   "date": "2026-12-19",
   "hash": "6fb0692157921054b367366ecd5043a1340063a4"
  },
  "blog/spare-part-not-available-oem-not-responding/index.html": {
-  "date": "2026-12-19",
-  "hash": "8e43ade220a622c1e24ae91e0aa2a46645d94c47"
+  "date": "2026-12-28",
+  "hash": "09d3e6771c31f7683837b4100aba4c56c369d9dd"
  },
  "blog/stl-is-not-cad-brief-checklist/index.html": {
-  "date": "2026-12-19",
-  "hash": "6663a77dd2e4d2c9111564eaaf0142916d518799"
+  "date": "2026-12-28",
+  "hash": "303d77860db347850b6c09bebf198c5e0f95314a"
  },
  "blog/what-is-class-a-surfacing/index.html": {
-  "date": "2026-12-19",
-  "hash": "ed3a1ca7107012c9c12f2200a1694e90517f3102"
+  "date": "2026-12-28",
+  "hash": "2d5bd4662b3fcfff3a29362924be14578eb32b23"
  },
  "blog/what-is-reverse-engineering/index.html": {
-  "date": "2026-12-19",
-  "hash": "c3160da127b4f84bcd5fd9e00b07d3250a827b1d"
+  "date": "2026-12-28",
+  "hash": "be04620a18637a25292a8af04808f81f551c460d"
  },
  "blog/what-to-send-for-a-quote/index.html": {
-  "date": "2026-12-19",
-  "hash": "731d9f12952338904678c385577ec4c5341f7642"
+  "date": "2026-12-28",
+  "hash": "212fa1babe5e290a7c0931b92dee42cfdaca73fb"
  },
  "casting-foundry-3d-scanning-india.html": {
   "date": "2026-12-19",
@@ -208,8 +220,8 @@
   "hash": "d96915dbaf1cb0852212230814c031f393afba2e"
  },
  "industries/automobile.html": {
-  "date": "2026-12-19",
-  "hash": "f562c9d6dbc3f75556bf034afa31cfd4a8e23101"
+  "date": "2026-12-28",
+  "hash": "b93f8f5e927972c430db279bd4b0f0252da61cbe"
  },
  "industries/construction.html": {
   "date": "2026-12-19",
@@ -288,16 +300,16 @@
   "hash": "de1e8107b9bda0e862903e45b4276c10a187c2f4"
  },
  "services/3d-scanning.html": {
-  "date": "2026-12-19",
-  "hash": "90b72a3be20d197093d3b9a350b5d38b4c43a098"
+  "date": "2026-12-28",
+  "hash": "4ecaa78de3b2f54fd8ce7262a6e9f164d49088bf"
  },
  "services/class-a-surfacing.html": {
   "date": "2026-12-19",
   "hash": "9d027ee1ecc5f4935f28fd2094a8f299e3fa0980"
  },
  "services/digital-metrology.html": {
-  "date": "2026-12-19",
-  "hash": "4a30b0fdd130c4a843f43f7fa2de94b6edbe6fb9"
+  "date": "2026-12-28",
+  "hash": "2b54d6c20ab13baf47788c33c340cc3ccd27206a"
  },
  "services/index.html": {
   "date": "2026-12-19",
@@ -308,8 +320,8 @@
   "hash": "7e266c6d1871480fc8aa6abaf1b065412108f98a"
  },
  "services/reverse-engineering.html": {
-  "date": "2026-12-19",
-  "hash": "c051009af2a156a2c19be1a3f51c0584d60fe1de"
+  "date": "2026-12-28",
+  "hash": "4802823b8991fcf2ccb7ce50f8b966ea6c873bd5"
  },
  "services/scan-to-bim.html": {
   "date": "2026-12-19",
