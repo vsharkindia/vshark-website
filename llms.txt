@@ -69,6 +69,8 @@
 ## Blog
 
 - [All articles](https://www.vsharksolutions.com/blog/)
+- [Excavator and JCB Parts With No Drawing? How Scan to CAD Works for Buckets, Track Links and Undercarriage Parts](https://www.vsharksolutions.com/blog/excavator-jcb-parts-scan-to-cad-no-drawing/): Need a bucket, track link or undercarriage part and have no drawing? We 3D scan the worn part and rebuild it as STEP and drawing. India and UAE.
+- [Mesh to STEP: Why You Cannot Machine From a Mesh, and Three Things to Do Next](https://www.vsharksolutions.com/blog/mesh-to-step-what-to-do-next/): Have a mesh or STL but need a STEP file? Why a mesh cannot be dimensioned or machined, what free converters give you, and three things to do next.
 - [Old Car Spare Part Not Available? How a Grille or AC Vent Is Remade Without a Drawing](https://www.vsharksolutions.com/blog/old-car-spare-part-no-drawing/): Old or imported car part not available and no drawing? See how a grille or AC vent is 3D scanned, rebuilt as CAD and made again. India and the UAE.
 - [STL Is Not CAD: The Scan-to-CAD Brief Checklist](https://www.vsharksolutions.com/blog/stl-is-not-cad-brief-checklist/): Brief a scan-to-CAD job in ten lines: scan format, datums, tolerances, mating parts, deliverables, NDA. What to send so the STEP is right first time.
 - [Do You Do NDT or Crack Detection? What 3D Inspection Can and Cannot Find](https://www.vsharksolutions.com/blog/ndt-vs-3d-inspection-crack-detection/): Do you do NDT or crack detection? 3D scanning and CMM check shape and size, not internal cracks. See what each method finds and when you need NDT.
