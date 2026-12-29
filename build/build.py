@@ -1019,14 +1019,50 @@ def coimbatore_page():
         ('CAD design from scan data or sketches', 'Quote on request. Tell us the part and scope.'),
         ('Building, facade and heritage structure scanning', 'Quote on request. Tell us the part and scope.')]))
     faqs = [
-        ('Do you offer 3D scanning in Coimbatore?', 'Yes. VShark Solutions offers 3D scanning in Coimbatore, at our facility or at your plant, and delivers STL meshes or editable CAD files.'),
-        ('Can you scan at my factory?', 'Yes. We travel to your plant in Coimbatore and across India. This suits large parts, heavy castings and tooling that cannot be moved.'),
-        ('Can you turn a scanned part into editable CAD?', 'Yes. We provide reverse engineering and scan-to-CAD, delivered as STEP files and other neutral formats such as IGES and Parasolid.'),
-        ('How long does a 3D scanning job take?', 'Small parts can be scanned in under a day. Larger parts and bigger quantities take more time, and CAD modelling adds time depending on the part. We give a delivery date with the quote.'),
-        ('How much does 3D scanning cost in Coimbatore?', 'The price depends on the part size, surface, accuracy and location, so we quote per job. Quote on request: tell us the part and the scope (scanning, CMM inspection, CAD, or a site scan) and we send a written quote. On-site travel and accommodation are charged extra.'),
-        ('What file formats do you deliver?', 'STL and PLY meshes, and STEP, IGES or Parasolid CAD files. Inspection results come as deviation colour maps and reports.'),
-        ('Do you offer CMM inspection in Coimbatore?', 'Yes. We offer CMM arm inspection for dimensional checks against a drawing or CAD model.'),
+        ('Do you offer 3D scanning in Coimbatore?', 'Yes. We scan parts at our Coimbatore facility or at your plant and send an STL or PLY mesh, an editable CAD model or an inspection report.'),
+        ('Can you scan at my factory?', 'Yes. Large parts, heavy tooling and anything fixed to a machine or vehicle are scanned where they stand. Send the part size, where it sits and the surface, and we confirm the visit.'),
+        ('How long does a scan take?', 'Small parts can often be scanned in under a day. Bigger parts or larger batches take longer, and we give the time with the quote.'),
+        ('What do I send to get a quote?', 'Photos from several sides, the approximate size, the material and what you need back. Send the CAD file too if you want a check against it.'),
+        ('What files will I get?', 'An STL or PLY mesh, a STEP, IGES or Parasolid model, 2D drawings or a PDF report with a deviation colour map.'),
+        ('Can you check a made part against my CAD or drawing?', 'Yes. We do scan-based deviation reports and CMM arm inspection. Reports usually arrive in 2 to 3 days.'),
+        ('How much does 3D scanning cost in Coimbatore?', 'It depends on part size, surface, the accuracy you need, where the work is done and the output. We quote each job in writing after seeing photos, and there is no public price list.'),
     ]
+    # S125 B (marketing/seo, 2026-12-22): answer blocks, related pages and one quote block
+    more_md = '''### Which parts Coimbatore buyers send us
+- **Castings and forgings** with no pattern or drawing, scanned so a foundry can repeat or check them.
+- **Moulds, dies and fixtures** that were made years ago and have no data, scanned to find wear or to rebuild them.
+- **Worn machine spares** from a unit where the maker has stopped supplying.
+- **Vehicle parts and body panels**, scanned where they sit on the vehicle.
+- **Large or fixed items** such as heavy tooling and plant equipment, scanned where they stand.
+
+### What decides the scanning method
+Size, surface and the accuracy you need decide the method. Shiny, dark or oily surfaces change how we scan, so mention the finish when you write. Small parts can often be scanned in under a day; bigger parts or larger batches take longer, and we give the time with the quote.
+
+### Scan only, or scan and check
+| You need | We deliver |
+|---|---|
+| The shape of the part as it is | STL or PLY mesh |
+| A model you can edit | STEP, IGES or Parasolid, built from the scan |
+| To know if a made part matches the drawing | Deviation colour map in a PDF report, or CMM arm inspection for tight dimensions. Inspection reports usually arrive in 2 to 3 days |
+
+For a rebuild from the scan, see [reverse engineering in Coimbatore](/reverse-engineering-coimbatore).
+
+### Why VShark Solutions
+One team handles scanning, scan to CAD, drawings and inspection. We are a Distributor of JINUOSH Vertex scanners and use the equipment daily. We have operated since December 2019 from Coimbatore and scan in India and the UAE.
+
+### Related pages
+- [Reverse engineering in Coimbatore](/reverse-engineering-coimbatore)
+- [CMM arm inspection](/cmm-inspection-services)
+- [3D scanning services in India](/3d-scanning-services-india)
+- [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection/)
+- [How accurate is 3D scanning?](/blog/how-accurate-is-3d-scanning/)
+
+### Get a written quote
+**Send photos, size, material and purpose.** Tell us what the part is for and what you need back, and we reply with a written quote.
+
+[Request a quote](/contact) · [What to send for a quote](/blog/what-to-send-for-a-quote/)'''
+    page_ld = json.dumps({'@context': 'https://schema.org', '@type': 'WebPage', 'url': SITE_URL + '3d-scanning-services-coimbatore.html',
+                          'name': META['3d-scanning-services-coimbatore.html'][0], 'dateModified': '2026-12-22'}, ensure_ascii=False)
     svc_ld = json.dumps({'@context': 'https://schema.org', '@type': 'Service', 'serviceType': '3D scanning',
                          'name': '3D scanning services in Coimbatore',
                          'description': 'On-site and in-house 3D scanning of parts, moulds, castings and tooling, delivered as STL meshes or editable STEP CAD files.',
@@ -1078,7 +1114,7 @@ def coimbatore_page():
           <h2 class="h2" data-reveal>Scan to CAD, <em>inspect, or buy the scanner.</em></h2>
           <p class="lead-lg" data-reveal>Many buyers need a CAD model of a part that has no drawing. We turn the scan into an editable model so a tool room or foundry can make, repair or improve the part. We also offer CMM arm inspection for dimensional checks against a drawing or CAD model, and we are a Distributor of JINUOSH Vertex 3D scanners.</p>
           <p data-reveal><a class="sec-head__link" href="services/reverse-engineering.html">Reverse engineering {A}</a> &nbsp; <a class="sec-head__link" href="services/digital-metrology.html">Digital metrology and inspection {A}</a> &nbsp; <a class="sec-head__link" href="products/index.html">JINUOSH Vertex scanners {A}</a></p>
-          <p data-reveal>Need CAD from the part? See <a class="u-link" href="reverse-engineering-coimbatore.html">reverse engineering in Coimbatore</a>. We also serve <a class="u-link" href="3d-scanning-southern-tamil-nadu.html">southern Tamil Nadu</a>, <a class="u-link" href="3d-scanning-services-chennai.html">Chennai</a>, <a class="u-link" href="3d-scanning-services-bengaluru.html">Bengaluru</a> and <a class="u-link" href="3d-scanning-services-hyderabad.html">Hyderabad</a>.</p>
+          <p data-reveal>Need CAD from the part? See <a class="u-link" href="reverse-engineering-coimbatore.html">reverse engineering in Coimbatore</a>. We also serve <a class="u-link" href="3d-scanning-southern-tamil-nadu.html">southern Tamil Nadu</a>, <a class="u-link" href="3d-scanning-services-chennai.html">Chennai</a>, <a class="u-link" href="3d-scanning-services-bengaluru.html">Bengaluru</a>, <a class="u-link" href="3d-scanning-services-hyderabad.html">Hyderabad</a> and <a class="u-link" href="3d-scanning-services-pune.html">Pune</a>.</p>
           <figure class="svc-fig" data-reveal><img src="{img}cmm-arm-scanning-splined-shaft.webp" alt="CMM arm scanning a splined shaft on a granite table" loading="lazy"></figure>
         </div>
         <aside class="split__side" data-reveal>
@@ -1098,6 +1134,12 @@ def coimbatore_page():
       </div>
     </section>
 
+    <article class="section blk">
+      <div class="prose prose--post">
+{blog_md(more_md, P)}{reviewed_p({'reviewed': '2026-12-22'})}
+      </div>
+    </article>
+
 {faq_section(faqs, '3D scanning in Coimbatore <em>FAQ.</em>')}
 
     <section class="section blk blk--alt">
@@ -1105,6 +1147,7 @@ def coimbatore_page():
       <p class="lead-lg" data-reveal>Rajiv Gandhi Nagar, Neelambur, Coimbatore, Tamil Nadu 641062. WhatsApp or call {E(C['phones'][0]['display'])}, or email {E(C['email'])}.</p>
     </section>
     <script type="application/ld+json">{svc_ld}</script>
+    <script type="application/ld+json">{page_ld}</script>
 {quote_checklist()}
 {cta(P, msg="Hi VShark, I need 3D scanning in Coimbatore for: ", kind=None)}"""
     return page(P, '3d-scanning-services-coimbatore.html', 'services', body, wa_msg="Hi VShark, I need 3D scanning in Coimbatore for: ",

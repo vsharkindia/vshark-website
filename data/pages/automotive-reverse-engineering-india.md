@@ -66,6 +66,8 @@ This is one use of our [3D scanning services in India](/3d-scanning-services-ind
 - One team for scanning, reverse engineering, scan to CAD and inspection.
 - Office hours 9 AM to 7 PM.
 
+Making vehicle parts or fixtures in Maharashtra? See [3D scanning services in Pune](/3d-scanning-services-pune).
+
 [Send a photo and a short description of your part for a quote](/contact) or email info@vsharksolutions.com.
 
 ### FAQ

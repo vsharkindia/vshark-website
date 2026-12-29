@@ -79,7 +79,7 @@ Ask for answers in writing. A good seller answers with a setup, not a slogan.
 Not sure? Send us the part details and we will say which route fits. [Talk to us about your parts](/contact?service=3d-scanning) or read [how to choose a 3D scanning service](/best-3d-scanning-service-coimbatore). Related: [3D scanning services in India](/3d-scanning-services-india), [reverse engineering services in India](/reverse-engineering-services-india), [3D scanning vs CMM inspection](/blog/3d-scanning-vs-cmm-inspection), [CMM inspection services](/cmm-inspection-services) and [rebuilding a spare part with no drawing](/spare-part-no-drawing-reverse-engineering).
 
 ### Contact
-Send a drawing or a photo of your part. [Get a quote](/contact?service=3d-scanning) or WhatsApp +91 95142 48525. Email: info@vsharksolutions.com.
+Working from Maharashtra? See [3D scanning services in Pune](/3d-scanning-services-pune). Send a drawing or a photo of your part. [Get a quote](/contact?service=3d-scanning) or WhatsApp +91 95142 48525. Email: info@vsharksolutions.com.
 
 Comparing makers? See how the JINUOSH Vertex stacks up in [Vertex vs Creaform, Shining 3D and GOM](/jinuosh-vertex-vs-creaform-shining-3d-gom), and the [Vertex Tracker](/vertex-tracker) page for large parts.
 
